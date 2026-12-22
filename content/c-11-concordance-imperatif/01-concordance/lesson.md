@@ -2,6 +2,7 @@
 title: "Согласование времён индикатива"
 book: [720]
 sources:
+  - {title: "Lingolia · Discours indirect", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/le-discours-indirect/exercices"}
   - {title: "Le Point du FLE — Discours rapporté", url: "https://www.lepointdufle.net/p/discoursrapporte.htm"}
   - {title: "Tex's French Grammar — Plus-que-parfait", url: "https://www.laits.utexas.edu/tex/gr/tap9.html"}
 ---
@@ -104,4 +105,13 @@ explain: "Общеизвестная истина может оставатьс�
 ```
 
 ```exercise c11-concordance-error
+```
+
+```exercise c11-01-concordance-contrast
+```
+
+```exercise c11-01-concordance-recall
+```
+
+```exercise c11-01-concordance-editor
 ```

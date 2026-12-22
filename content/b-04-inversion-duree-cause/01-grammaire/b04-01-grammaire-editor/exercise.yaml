@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Anne a-t-il appelé ?"
+    answers: ["Anne a-t-elle appelé ?"]
+    explain: "В сложной инверсии повторяем имя подходящим местоимением."
+  - q: "Pourquoi riez vous ?"
+    answers: ["Pourquoi riez-vous ?"]
+    explain: "Инверсия требует дефиса."
+  - q: "Est ce clair ?"
+    answers: ["Est-ce clair ?"]
+    explain: "Инверсия с ce тоже пишется через дефис."
+  - q: "Faut-t-il réserver ?"
+    answers: ["Faut-il réserver ?"]
+    explain: "После конечного t не вставляем ещё одно t."
+  - q: "Ira-on loin ?"
+    answers: ["Ira-t-on loin ?"]
+    explain: "После гласной перед il, elle или on вставляем -t-."

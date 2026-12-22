@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Tout la classe parle."
+    answers: ["Toute la classe parle."]
+    explain: "Перед la ставим toute."
+  - q: "Il rentre a Nice."
+    answers: ["Il rentre à Nice."]
+    explain: "Исходный город вводит de, направление — à."
+  - q: "Toute le quartier chante."
+    answers: ["Tout le quartier chante."]
+    explain: "Перед le выбираем tout."
+  - q: "J'aime la thé vert."
+    answers: ["J'aime le thé vert."]
+    explain: "Общее предпочтение выражаем с определённым артиклем."
+  - q: "Tout les garçons jouent."
+    answers: ["Tous les garçons jouent."]
+    explain: "Мужское множественное — tous."

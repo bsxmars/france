@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ libre ?"
+    options: ["Es tu","Es-tu"]
+    answer: 1
+    explain: "При инверсии глагол и местоимение соединяет дефис."
+  - q: "___ russe ?"
+    options: ["Parle-t-il","Parle-il"]
+    answer: 0
+    explain: "Между двумя гласными при инверсии вставляем -t-."
+  - q: "Est-ce ___ tu lis ?"
+    options: ["qu'","que"]
+    answer: 1
+    explain: "Перед согласной в est-ce que сохраняем que."
+  - q: "Est-ce ___elle vient ?"
+    options: ["qu'","que"]
+    answer: 0
+    explain: "Перед гласной que превращается в qu'."
+  - q: "___ vite ?"
+    options: ["Lit-t-elle","Lit-elle"]
+    answer: 1
+    explain: "Если глагол заканчивается на t, второе t не добавляем."

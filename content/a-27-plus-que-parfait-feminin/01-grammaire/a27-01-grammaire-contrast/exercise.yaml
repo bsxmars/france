@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elle ___ fini. (plus-que-parfait)"
+    options: ["étais","avait"]
+    answer: 1
+    explain: "В plus-que-parfait вспомогательный ставим в imparfait."
+  - q: "Ils étaient ___."
+    options: ["parti","partis"]
+    answer: 1
+    explain: "После être согласуем причастие с подлежащим."
+  - q: "Nous ___ ce texte."
+    options: ["traduisons","traduissons"]
+    answer: 0
+    explain: "У traduire появляется одинарное s."
+  - q: "Il a ___ hier à Brest."
+    options: ["plu","pleuvé"]
+    answer: 0
+    explain: "Причастие pleuvoir — plu."
+  - q: "Il ___ agir."
+    options: ["falait","fallait"]
+    answer: 1
+    explain: "Сохраняем двойное l в fallait и fallu."

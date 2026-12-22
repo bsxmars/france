@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Ni toi ___ moi !"
+    options: ["ou","ni"]
+    answer: 1
+    explain: "При перечислении повторяем ni."
+  - q: "Il ___ veut ni lire ni écrire."
+    options: ["n'","ne"]
+    answer: 1
+    explain: "В письменной речи ni … ni при сказуемом сопровождает ne."
+  - q: "Sans bruit ___ lumière."
+    options: ["ni","ne"]
+    answer: 0
+    explain: "После sans вторую группу можно ввести через ni."
+  - q: "Ni l'un ___ l'autre ne répond."
+    options: ["ni","ne"]
+    answer: 0
+    explain: "В паре l'un и l'autre повторяем ni."
+  - q: "Elle n'a ___ faim ni soif."
+    options: ["ni","ne"]
+    answer: 0
+    explain: "После ne отрицательные члены соединяем через ni."

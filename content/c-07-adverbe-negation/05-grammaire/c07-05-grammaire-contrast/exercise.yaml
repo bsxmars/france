@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je n'ai ___ trois euros."
+    options: ["qui","que"]
+    answer: 1
+    explain: "Ограничение вводится через ne … que."
+  - q: "Il ne fait ___ lire."
+    options: ["qui","que"]
+    answer: 1
+    explain: "Ne faire que перед инфинитивом значит «только и делать, что»."
+  - q: "Il n'y a ___ toi qui saches."
+    options: ["qui","que"]
+    answer: 1
+    explain: "В обороте il n'y a que ставим que перед выделяемым лицом."
+  - q: "Elle n'aime pas ___ le jazz. (не только)"
+    options: ["qui","que"]
+    answer: 1
+    explain: "Pas que отменяет ограничение."
+  - q: "Je n'ai ___une heure."
+    options: ["qu'","que"]
+    answer: 0
+    explain: "Ограничительное que сокращается перед гласной."

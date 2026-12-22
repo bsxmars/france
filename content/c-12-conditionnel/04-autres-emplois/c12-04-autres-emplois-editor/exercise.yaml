@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "J'aimerait comprendre cette décision."
+    answers: ["J'aimerais comprendre cette décision."]
+    explain: "Желание в первом и втором лице имеет окончание -ais."
+  - q: "La presse affirme qu'il aurais menti."
+    answers: ["La presse affirme qu'il aurait menti."]
+    explain: "Неподтверждённое событие прошлого допускает conditionnel passé."
+  - q: "On dirais mon frère."
+    answers: ["On dirait mon frère."]
+    explain: "On dirait передаёт впечатление."
+  - q: "Pourrait-tu confirmer ?"
+    answers: ["Pourrais-tu confirmer ?"]
+    explain: "Вежливый вопрос использует conditionnel с инверсией."
+  - q: "D'après lui, elle serais malade."
+    answers: ["D'après lui, elle serait malade."]
+    explain: "Непроверенные сведения можно передать через conditionnel."

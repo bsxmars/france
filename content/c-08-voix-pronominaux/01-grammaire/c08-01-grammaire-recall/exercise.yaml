@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ils ___ devenus amis. (вспомогательный)"
+    answers: ["sont"]
+    explain: "Devenir и rester образуют passé composé с être."
+  - q: "Il ___ monté la valise. (вспомогательный, passé composé)"
+    answers: ["a"]
+    explain: "С прямым дополнением эти глаголы берут avoir."
+  - q: "Elle a ___ aux règles. (obéir)"
+    answers: ["obéi"]
+    explain: "Косвенное дополнение с à не вызывает согласования причастия."
+  - q: "Il ___ parti hier. (вспомогательный)"
+    answers: ["est"]
+    explain: "Непереходные sortir, partir и rentrer здесь требуют être."
+  - q: "Ils ___ couru. (вспомогательный, passé composé)"
+    answers: ["ont"]
+    explain: "Само движение не определяет выбор être, эти глаголы требуют avoir."

@@ -2,6 +2,7 @@
 title: "Артикль перед именами собственными. Отсутствие артикля"
 book: [203]
 sources:
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Definite articles", url: "https://www.laits.utexas.edu/tex/gr/det2.html"}
   - {title: "Tex's French Grammar — Indefinite articles", url: "https://www.laits.utexas.edu/tex/gr/det4.html"}
   - {title: "Le Point du FLE — Les articles", url: "https://www.lepointdufle.net/p/articles.htm"}
@@ -98,4 +99,13 @@ explain: "Город с определяющим дополнением (*de ma 
 ```
 
 ```exercise c02-omission-error
+```
+
+```exercise c02-03-noms-propres-omission-contrast
+```
+
+```exercise c02-03-noms-propres-omission-recall
+```
+
+```exercise c02-03-noms-propres-omission-editor
 ```

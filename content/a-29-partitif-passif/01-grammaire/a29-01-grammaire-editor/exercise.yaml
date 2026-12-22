@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "On achète du farine."
+    answers: ["On achète de la farine."]
+    explain: "Женский род перед согласной требует de la."
+  - q: "Les murs sont peint par Paul."
+    answers: ["Les murs sont peints par Paul."]
+    explain: "В пассиве par вводит исполнителя, причастие согласуется с объектом действия."
+  - q: "Je prends de la pain."
+    answers: ["Je prends du pain."]
+    explain: "Мужской род требует частичного du."
+  - q: "On ajoute du eau."
+    answers: ["On ajoute de l'eau."]
+    explain: "Перед гласной ставим de l'."
+  - q: "La fenêtre est fermé par Anne."
+    answers: ["La fenêtre est fermée par Anne."]
+    explain: "В пассиве причастие согласуем с подлежащим."

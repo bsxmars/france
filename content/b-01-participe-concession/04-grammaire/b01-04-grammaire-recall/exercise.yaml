@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Dès ___ Marie arrive, on part. (союз)"
+    answers: ["que"]
+    explain: "Dès que означает «как только» и требует элизии перед гласной."
+  - q: "Avant ___ signer, lis tout. (предлог)"
+    answers: ["de"]
+    explain: "При общем субъекте используем avant de с инфинитивом."
+  - q: "Après qu'elle ___ payé, elle est partie. (avoir, présent)"
+    answers: ["a"]
+    explain: "По нормативному правилу после après que ставим indicatif."
+  - q: "Avant qu'il ___ (venir), prépare tout."
+    answers: ["vienne","ne vienne"]
+    explain: "Avant que требует subjonctif, возможно факультативное ne."
+  - q: "Pendant ___ Luc court, je marche. (союз)"
+    answers: ["que"]
+    explain: "Pendant que связывает одновременные действия."

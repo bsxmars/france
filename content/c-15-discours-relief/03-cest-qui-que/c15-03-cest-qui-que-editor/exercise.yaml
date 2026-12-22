@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "C'est toi qui est invité."
+    answers: ["C'est toi qui es invité."]
+    explain: "За toi следует второе лицо, за moi первое."
+  - q: "Ce sont eux qui vient."
+    answers: ["Ce sont eux qui viennent."]
+    explain: "Подлежащее присоединяем через qui с глаголом во множественном числе."
+  - q: "C'est là que il habite."
+    answers: ["C'est là qu'il habite."]
+    explain: "Выделенное обстоятельство присоединяем через que."
+  - q: "C'est nous qui ont signé."
+    answers: ["C'est nous qui avons signé."]
+    explain: "После qui ориентируемся на лицо выделенного подлежащего."
+  - q: "C'est à elle qui je réponds."
+    answers: ["C'est à elle que je réponds."]
+    explain: "Выделяем дополнение вместе с предлогом, затем ставим que."

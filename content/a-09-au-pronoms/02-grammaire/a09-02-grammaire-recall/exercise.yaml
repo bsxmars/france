@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "La clé, je ___ cherche. (её)"
+    answers: ["la"]
+    explain: "Для женского рода ставим la перед глаголом."
+  - q: "Mes amis, tu ___ vois ? (их)"
+    answers: ["les"]
+    explain: "Прямое дополнение во множественном числе заменяет les."
+  - q: "« Salut », ___ (dire, elle, инверсия)."
+    answers: ["dit-elle"]
+    explain: "После конечного t у dit сразу идёт дефис."
+  - q: "Ce livre, tu ___ lis. (его)"
+    answers: ["le"]
+    explain: "Мужской род прямого дополнения заменяем на le."
+  - q: "Il écrit ___ (хорошо)."
+    answers: ["bien"]
+    explain: "Действие характеризует наречие bien."

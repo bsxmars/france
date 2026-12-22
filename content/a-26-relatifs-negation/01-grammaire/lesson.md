@@ -3,6 +3,7 @@ title: "Qui и que; глаголы группы mettre"
 book: [2601, 2603]
 also: {book-grammar: [408]}
 sources:
+  - {title: "Lingolia · Pronoms relatifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-relatifs/exercices"}
   - {title: "Tex's French Grammar — Relative pronouns qui and que", url: "https://www.laits.utexas.edu/tex/gr/pror1.html"}
   - {title: "Tex's French Grammar — -re verbs like mettre", url: "https://www.laits.utexas.edu/tex/gr/vre3.html"}
   - {title: "Le Point du FLE — Pronoms relatifs", url: "https://www.lepointdufle.net/p/pronomsrelatifs.htm"}
@@ -93,4 +94,13 @@ explain: "Во множественном числе — две *t*: **ils mette
 ```
 
 ```exercise a26-mettre-gap
+```
+
+```exercise a26-01-grammaire-contrast
+```
+
+```exercise a26-01-grammaire-recall
+```
+
+```exercise a26-01-grammaire-editor
 ```

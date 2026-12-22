@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Nous ___ le temps. (avoir, futur simple)"
+    answers: ["aurons"]
+    explain: "Будущая основа avoir — aur-."
+  - q: "Elles ___ à Nice. (aller, futur simple)"
+    answers: ["iront"]
+    explain: "Будущее aller строится от ir-."
+  - q: "Si tu ___, on ira au lac. (venir, présent)"
+    answers: ["viens"]
+    explain: "В условии с будущим результатом после si ставим présent."
+  - q: "Tu ___ lundi. (partir, futur simple)"
+    answers: ["partiras"]
+    explain: "У tu в futur simple окончание -as."
+  - q: "Je ___ médecin. (être, futur simple)"
+    answers: ["serai"]
+    explain: "Будущая основа être — ser-."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ entrer ?"
+    options: ["Peut-on","Peut-t-on"]
+    answer: 0
+    explain: "После конечного t не вставляем ещё одно t."
+  - q: "___ seule ?"
+    options: ["Viendra-t-elle","Viendra-elle"]
+    answer: 0
+    explain: "После гласной перед il, elle или on вставляем -t-."
+  - q: "Zoé ___ fini ?"
+    options: ["a-t-il","a-t-elle"]
+    answer: 1
+    explain: "В сложной инверсии повторяем имя подходящим местоимением."
+  - q: "Quand ___ ?"
+    options: ["partez-vous","partez vous"]
+    answer: 0
+    explain: "Инверсия требует дефиса."
+  - q: "___ vrai ?"
+    options: ["Est-ce","Est ce"]
+    answer: 0
+    explain: "Инверсия с ce тоже пишется через дефис."

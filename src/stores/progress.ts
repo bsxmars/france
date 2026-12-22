@@ -51,7 +51,7 @@ export const useProgress = defineStore('progress', () => {
     },
     saveAttempt(ex: string, answers: string[], results: boolean[], passed: boolean) {
       const a = P.saveAttempt(data.value, { ex, answers, results, passed, at: Date.now() });
-      void save(Promise.all([db.addAttempt(a), db.putDraft(ex, data.value.drafts[ex]!)]));
+      return save(Promise.all([db.addAttempt(a), db.putDraft(ex, data.value.drafts[ex]!)]));
     },
     saveDraft(ex: string, text: string) {
       if (data.value.drafts[ex] === text) return;

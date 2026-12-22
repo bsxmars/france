@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ___ téléphone."
+    options: ["lui","le"]
+    answer: 0
+    explain: "Téléphoner и répondre требуют косвенного дополнения с à."
+  - q: "Je ___ remercie. (её)"
+    options: ["la","lui"]
+    answer: 0
+    explain: "Remercier и féliciter управляют прямым дополнением."
+  - q: "Fais-___ savoir."
+    options: ["le-moi","moi-le"]
+    answer: 0
+    explain: "Утвердительный императив ставит le перед moi."
+  - q: "Je ___ venir. (его)"
+    options: ["fais le","le fais"]
+    answer: 1
+    explain: "В каузативе без другого дополнения местоимение предшествует faire."
+  - q: "Je ___ fais lire ce texte. (ему)"
+    options: ["lui","le"]
+    answer: 0
+    explain: "Если у инфинитива уже есть объект, исполнителя можно выразить через lui или leur."

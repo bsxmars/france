@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ courage impressionne."
+    options: ["Le","La"]
+    answer: 0
+    explain: "В общем значении перед мужским существительным употребляем le."
+  - q: "J'écoute ___ radio."
+    options: ["le","la"]
+    answer: 1
+    explain: "Женский род перед согласной требует la."
+  - q: "Voici ___ indice."
+    options: ["un","une"]
+    answer: 0
+    explain: "Перед гласной неопределённый артикль un не сокращается."
+  - q: "___histoire commence."
+    options: ["La","L'"]
+    answer: 1
+    explain: "Перед немым h нужна элизия."
+  - q: "___ apparences trompent."
+    options: ["Les","Le"]
+    answer: 0
+    explain: "Во множественном числе les сохраняется даже перед гласной."

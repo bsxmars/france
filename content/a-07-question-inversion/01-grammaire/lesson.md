@@ -3,6 +3,7 @@ title: "Артикль после c'est, национальность, глаг�
 book: [701, 702, 703, 705]
 also: {book-grammar: [203, 704, 1110, 1111, 1114, 1124, 1125, 1128, 1134]}
 sources:
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Indefinite articles", url: "https://www.laits.utexas.edu/tex/gr/det4.html"}
   - {title: "Tex's French Grammar — c'est vs. il/elle est", url: "https://www.laits.utexas.edu/tex/gr/pro3.html"}
   - {title: "Tex's French Grammar — dire, lire, écrire", url: "https://www.laits.utexas.edu/tex/gr/virr11.html"}
@@ -97,4 +98,13 @@ explain: "У глаголов III группы в форме *tu* окончан
 ```
 
 ```exercise a07-tu-gap
+```
+
+```exercise a07-01-grammaire-contrast
+```
+
+```exercise a07-01-grammaire-recall
+```
+
+```exercise a07-01-grammaire-editor
 ```

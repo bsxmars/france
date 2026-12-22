@@ -3,6 +3,7 @@ title: "Futur antérieur: что случится раньше в будущем
 book: [102, 105, 110]
 also: {book-grammar: [709, 705]}
 sources:
+  - {title: "Lingolia · Futur antérieur", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-futur-anterieur/exercices"}
   - {title: "Tex's French Grammar — Futur antérieur", url: "https://www.laits.utexas.edu/tex/gr/taf5.html"}
   - {title: "Tex's French Grammar — Future: usage", url: "https://www.laits.utexas.edu/tex/gr/taf4.html"}
   - {title: "Le Point du FLE — Futur simple, futur antérieur", url: "https://www.lepointdufle.net/p/futur.htm"}
@@ -96,4 +97,13 @@ explain: "Futur antérieur выражает **предположение** о п
 ```
 
 ```exercise b01-futur-anterieur-traduction
+```
+
+```exercise b01-02-grammaire-contrast
+```
+
+```exercise b01-02-grammaire-recall
+```
+
+```exercise b01-02-grammaire-editor
 ```

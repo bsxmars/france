@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il ___ si tu voulais. (venir, conditionnel)"
+    answers: ["viendrait"]
+    explain: "В результате с il или elle берём viendrait."
+  - q: "S'ils ___ libres, ils viendraient. (être, imparfait)"
+    answers: ["étaient"]
+    explain: "В условной части формы imparfait согласуем по числу."
+  - q: "Si tu ___ le temps, tu lirais. (avoir, imparfait)"
+    answers: ["avais"]
+    explain: "В гипотезе о настоящем после si нужен imparfait."
+  - q: "Vous ___ quoi ? (faire, conditionnel)"
+    answers: ["feriez"]
+    explain: "У faire в conditionnel основа fer-."
+  - q: "Tu ___ attendre. (devoir, conditionnel)"
+    answers: ["devrais"]
+    explain: "Для je и tu у devoir форма devrais."

@@ -3,6 +3,7 @@ title: "Au / aux, jusque, безличные глаголы"
 book: [901, 902, 905]
 also: {book-grammar: [201, 1125, 1126, 1133]}
 sources:
+  - {title: "Lingolia · Prépositions", url: "https://francais.lingolia.com/fr/grammaire/les-prepositions/exercices"}
   - {title: "Tex's French Grammar — Contractions of à and de with the definite article", url: "https://www.laits.utexas.edu/tex/gr/pre2.html"}
   - {title: "Tex's French Grammar — faire expressions", url: "https://www.laits.utexas.edu/tex/gr/virr6.html"}
   - {title: "Le Point du FLE — La météo", url: "https://www.lepointdufle.net/p/lexique_meteo.htm"}
@@ -91,4 +92,13 @@ explain: "Погода — безличный оборот с *faire*: **il fait
 ```
 
 ```exercise a09-impersonnel-traduction
+```
+
+```exercise a09-01-grammaire-contrast
+```
+
+```exercise a09-01-grammaire-recall
+```
+
+```exercise a09-01-grammaire-editor
 ```

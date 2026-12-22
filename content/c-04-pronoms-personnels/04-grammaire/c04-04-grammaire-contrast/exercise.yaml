@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "À ce projet ? J'___ tiens."
+    options: ["y","en"]
+    answer: 0
+    explain: "Y заменяет à с предметом или идеей."
+  - q: "À Luc ? Je ___ réponds."
+    options: ["lui","y"]
+    answer: 0
+    explain: "Для адресата-человека выбираем lui."
+  - q: "J'___ vais demain. (туда)"
+    options: ["y","en"]
+    answer: 0
+    explain: "Y заменяет место назначения или нахождения."
+  - q: "Il ___ a urgence."
+    options: ["en","y"]
+    answer: 1
+    explain: "Y входит в безличное il y a во всех временах."
+  - q: "Je n'___ arrive pas. (не получается)"
+    options: ["y","en"]
+    answer: 0
+    explain: "Y в arriver à faire отсылает к задаче."

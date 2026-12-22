@@ -3,6 +3,7 @@ title: "Условие: si, à condition que, pourvu que, à moins que, au cas o
 book: [601, 605, 610]
 also: {book-grammar: [724, 730]}
 sources:
+  - {title: "Lingolia · Proposition conditionnelle", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/proposition-conditionnelle/exercices"}
   - {title: "Tex's French Grammar — Si clauses: summary", url: "https://www.laits.utexas.edu/tex/gr/tac3.html"}
   - {title: "Tex's French Grammar — Conjunctions that take the subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas5.html"}
   - {title: "Le Point du FLE — Relations logiques", url: "https://www.lepointdufle.net/p/relationslogiques.htm"}
@@ -101,4 +102,13 @@ explain: "*À moins que* + subjonctif (*il y ait*), часто с «пустым
 ```
 
 ```exercise b06-condition-transform
+```
+
+```exercise b06-01-grammaire-contrast
+```
+
+```exercise b06-01-grammaire-recall
+```
+
+```exercise b06-01-grammaire-editor
 ```

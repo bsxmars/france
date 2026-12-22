@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il ___ ça. (recevoir, futur)"
+    answers: ["recevra"]
+    explain: "У recevoir основа будущего — recevr-."
+  - q: "Tu ___ (voir, futur) bientôt."
+    answers: ["verras"]
+    explain: "В основе verr- пишем двойное r."
+  - q: "Ils vont ___ (conclure)."
+    answers: ["conclure"]
+    explain: "После aller в futur proche нужен инфинитив."
+  - q: "Nous ___ agir. (pouvoir, futur)"
+    answers: ["pourrons"]
+    explain: "Будущая основа pouvoir — pourr-."
+  - q: "J'___ les notes. (envoyer, futur)"
+    answers: ["enverrai"]
+    explain: "У envoyer в будущем основа enverr-."

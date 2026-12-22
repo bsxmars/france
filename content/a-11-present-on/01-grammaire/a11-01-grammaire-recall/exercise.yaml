@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "On ___ ici ? (rester)"
+    answers: ["reste"]
+    explain: "On требует третьего лица единственного числа."
+  - q: "Nous ___ marcher. (aimer)"
+    answers: ["aimons"]
+    explain: "С nous обычное окончание -ons."
+  - q: "___ ici ! (entrer, vous)"
+    answers: ["Entrez"]
+    explain: "В императиве на vous сохраняем -ez, подлежащее опускаем."
+  - q: "Ce ___ des roses. (être, мн.)"
+    answers: ["sont"]
+    explain: "Перед множественным числом в письменной норме ставим ce sont."
+  - q: "___ Léa ! (écouter, ты)"
+    answers: ["Écoute"]
+    explain: "В команде на ты у écouter нет s."

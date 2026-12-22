@@ -2,6 +2,7 @@
 title: "Tout: местоимение, прилагательное, наречие"
 book: [414]
 sources:
+  - {title: "Lingolia · Pronoms et déterminants indéfinis", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-indefinis/exercices"}
   - {title: "Tex's French Grammar — Tout", url: "https://www.laits.utexas.edu/tex/gr/det9.html"}
   - {title: "Le Point du FLE — Tout, tous, toute, toutes", url: "https://www.lepointdufle.net/p/tout-tous-toute-toutes.htm"}
 ---
@@ -114,4 +115,13 @@ explain: "*Tout*-дополнение в сложном времени — ме�
 ```
 
 ```exercise c06-tout-transform
+```
+
+```exercise c06-04-grammaire-contrast
+```
+
+```exercise c06-04-grammaire-recall
+```
+
+```exercise c06-04-grammaire-editor
 ```

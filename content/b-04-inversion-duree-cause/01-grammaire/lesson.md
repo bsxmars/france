@@ -3,6 +3,7 @@ title: "Вопрос с инверсией: простая и сложная"
 book: [401, 405, 410]
 also: {book-grammar: [411]}
 sources:
+  - {title: "Lingolia · Phrase interrogative", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-phrase-interrogative/exercices"}
   - {title: "Tex's French Grammar — Questions with subject/verb inversion", url: "https://www.laits.utexas.edu/tex/gr/int3.html"}
   - {title: "Tex's French Grammar — Yes/no questions: est-ce que", url: "https://www.laits.utexas.edu/tex/gr/int2.html"}
   - {title: "Tex's French Grammar — Interrogative words: où, quand, comment…", url: "https://www.laits.utexas.edu/tex/gr/int7.html"}
@@ -94,4 +95,13 @@ explain: "Утвердительный ответ на отрицательны�
 ```
 
 ```exercise b04-inversion-error
+```
+
+```exercise b04-01-grammaire-contrast
+```
+
+```exercise b04-01-grammaire-recall
+```
+
+```exercise b04-01-grammaire-editor
 ```

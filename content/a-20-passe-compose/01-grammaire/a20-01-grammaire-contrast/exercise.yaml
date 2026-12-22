@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il a ___ hier."
+    options: ["parler","parlé"]
+    answer: 1
+    explain: "Причастие глагола на -er заканчивается на é."
+  - q: "Zoé est ___."
+    options: ["partie","parti"]
+    answer: 0
+    explain: "С être причастие согласуется с подлежащим женского рода."
+  - q: "Ils ___ dormi."
+    options: ["ont","sont"]
+    answer: 0
+    explain: "Dormir, lire и travailler образуют passé composé с avoir."
+  - q: "Il ___ fini."
+    options: ["déjà a","a déjà"]
+    answer: 1
+    explain: "Короткое déjà обычно ставим между вспомогательным и причастием."
+  - q: "Je ___ vu Luc."
+    options: ["n'ai pas","ne pas ai"]
+    answer: 0
+    explain: "В отрицании ne и pas окружают вспомогательный глагол."

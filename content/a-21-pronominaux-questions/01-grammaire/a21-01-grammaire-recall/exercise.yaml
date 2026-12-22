@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elles se ___ promenées. (вспомогательный)"
+    answers: ["sont"]
+    explain: "Местоименные глаголы в passé composé требуют être."
+  - q: "À ___ écris-tu ? (кому)"
+    answers: ["qui"]
+    explain: "После à о человеке спрашиваем через qui, глагол согласуем с tu."
+  - q: "___ lis-tu là ? (что)"
+    answers: ["Que"]
+    explain: "Вопрос к предмету начинается с que или qu'."
+  - q: "Léa s'est ___ le visage. (laver)"
+    answers: ["lavé"]
+    explain: "Прямое дополнение после глагола исключает согласование с se."
+  - q: "Julie s'est ___ (coucher)."
+    answers: ["couchée"]
+    explain: "Когда se служит прямым дополнением, причастие согласуется с ним."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il a dit qu'elles ___ payé. (avoir, imparfait)"
+    answers: ["avaient"]
+    explain: "Предшествование выражаем через plus-que-parfait."
+  - q: "Elle a dit qu'elle ___ libre. (être, imparfait)"
+    answers: ["était"]
+    explain: "Одновременность в прошлом передаёт imparfait."
+  - q: "Elle a promis qu'elle ___. (venir, будущее из прошлого)"
+    answers: ["viendrait"]
+    explain: "Будущее из прошлого использует окончание -ait с il."
+  - q: "Il disait que nous ___ à Rome. (aller, будущее из прошлого)"
+    answers: ["irions"]
+    explain: "К основе ir- добавляем окончание nous -ions."
+  - q: "Elle pensait que je ___ prêt. (être, futur dans le passé)"
+    answers: ["serais"]
+    explain: "С je у будущего в прошлом окончание -ais."

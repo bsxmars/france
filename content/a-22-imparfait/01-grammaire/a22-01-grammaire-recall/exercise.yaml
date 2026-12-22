@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elles ___ peur. (avoir, imparfait)"
+    answers: ["avaient"]
+    explain: "Окончание третьего лица множественного числа — -aient."
+  - q: "La page que tu as ___ (lire)."
+    answers: ["lue"]
+    explain: "Que заменяет предшествующее прямое дополнение женского рода."
+  - q: "Elle a ___ la photo. (prendre)"
+    answers: ["pris"]
+    explain: "С avoir нет согласования с последующим дополнением."
+  - q: "Tu ___ ici. (jouer, imparfait)"
+    answers: ["jouais"]
+    explain: "В imparfait у je и tu окончание -ais."
+  - q: "Vous ___ là. (être, imparfait)"
+    answers: ["étiez"]
+    explain: "У être в imparfait основа ét-."

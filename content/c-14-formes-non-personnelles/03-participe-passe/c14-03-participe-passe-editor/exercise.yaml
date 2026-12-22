@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Exceptée la fin, tout est clair."
+    answers: ["Excepté la fin, tout est clair."]
+    explain: "Перед группой существительного excepté выступает предлогом."
+  - q: "Une fois publié, la loi s'applique."
+    answers: ["Une fois publiée, la loi s'applique."]
+    explain: "Обособленное причастие согласуем с la loi."
+  - q: "Les charges sont compris dans le prix."
+    answers: ["Les charges sont comprises dans le prix."]
+    explain: "После существительного причастие compris подчиняется обычному согласованию."
+  - q: "Vus les délais, refusons."
+    answers: ["Vu les délais, refusons."]
+    explain: "В позиции предлога перед существительным vu неизменно."
+  - q: "Les fichiers joint sont vides."
+    answers: ["Les fichiers joints sont vides."]
+    explain: "После существительного joint согласуется с ним."

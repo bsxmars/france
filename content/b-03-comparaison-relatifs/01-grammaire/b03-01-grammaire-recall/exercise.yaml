@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Aussi précis ___ lui. (как)"
+    answers: ["que"]
+    explain: "Равенство признаков передаёт aussi … que."
+  - q: "Une ___ solution. (bon, лучше)"
+    answers: ["meilleure"]
+    explain: "Сравнивая качество предмета, согласуем meilleur с ним."
+  - q: "Tu lis ___ (лучше)."
+    answers: ["mieux"]
+    explain: "Сравнение действия требует наречия mieux."
+  - q: "J'ai moins ___ travail. (предлог)"
+    answers: ["de"]
+    explain: "Перед существительным количество вводим через de."
+  - q: "La ___ grande île. (самая)"
+    answers: ["la"]
+    explain: "В превосходной степени прилагательного артикль согласуется с предметом, plus неизменно."

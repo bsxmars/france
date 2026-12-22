@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Avec ___ ?"
+    options: ["je","moi"]
+    answer: 1
+    explain: "Предлог требует ударной формы."
+  - q: "Plus rapide ___ toi."
+    options: ["que","comme"]
+    answer: 0
+    explain: "Второй член неравного сравнения вводит que."
+  - q: "La ___ belle rue. (самая)"
+    options: ["plus","très"]
+    answer: 0
+    explain: "Артикль в превосходной степени согласуется с существительным, plus не меняется."
+  - q: "___ beaux jardins."
+    options: ["Du","De"]
+    answer: 1
+    explain: "В письменной речи перед прилагательным во множественном числе des обычно становится de."
+  - q: "Ce livre est ___ que ça."
+    options: ["mieux","meilleur"]
+    answer: 1
+    explain: "Сравнительная степень bon — meilleur с согласованием."

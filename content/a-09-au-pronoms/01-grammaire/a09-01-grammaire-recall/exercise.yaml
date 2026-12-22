@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ lundi. (вплоть до, jusque + à)"
+    answers: ["jusqu'à"]
+    explain: "Перед à конечное e в jusque выпадает."
+  - q: "Il ___ lire. (falloir)"
+    answers: ["faut"]
+    explain: "Безличная форма falloir пишется с t."
+  - q: "Il va ___ musée. (à + le)"
+    answers: ["au"]
+    explain: "À и le дают au."
+  - q: "Il écrit ___ amis de Luc. (à + les)"
+    answers: ["aux"]
+    explain: "À и les сливаются в aux."
+  - q: "___ neige souvent. (безличное)"
+    answers: ["Il"]
+    explain: "О погоде говорим с безличным il."

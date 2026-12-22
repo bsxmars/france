@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Une attitude ___ (provoquer, прилагательное)."
+    answers: ["provocante"]
+    explain: "У прилагательного provocant пишем c и согласуем окончание."
+  - q: "Des opinions ___ (diverger, прилагательное)."
+    answers: ["divergentes"]
+    explain: "У прилагательного divergent окончание -ent."
+  - q: "___ répondu, ils partent. (avoir, причастие)"
+    answers: ["Ayant"]
+    explain: "Сложное причастие с ayant выражает предшествование."
+  - q: "Étant ___ (venir) tôt, ils attendent."
+    answers: ["venus"]
+    explain: "В форме с étant второе причастие согласуется."
+  - q: "Les équipes ___ (produire, participe présent) ce film."
+    answers: ["produisant"]
+    explain: "Participe présent сохраняет глагольную основу и не согласуется."

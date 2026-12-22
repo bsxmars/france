@@ -2,6 +2,7 @@
 title: "Степени сравнения: тонкости и особые формы"
 book: [305]
 sources:
+  - {title: "Lingolia · Comparatif et superlatif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/le-comparatif-et-le-superlatif/exercices"}
   - {title: "Tex's French Grammar — Comparisons with adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj6.html"}
   - {title: "Tex's French Grammar — Superlative of adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj7.html"}
   - {title: "Tex's French Grammar — bon/meilleur vs. bien/mieux", url: "https://www.laits.utexas.edu/tex/gr/adj8.html"}
@@ -99,4 +100,13 @@ explain: "Книжное ***des plus*** + прил. мн. ч. = «очень, к
 ```
 
 ```exercise c03-superlatif-transform
+```
+
+```exercise c03-03-comparaison-contrast
+```
+
+```exercise c03-03-comparaison-recall
+```
+
+```exercise c03-03-comparaison-editor
 ```

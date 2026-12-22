@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il ___ quand on frappa."
+    options: ["lisait","lisais"]
+    answer: 0
+    explain: "Для фона выбираем imparfait с окончанием -ait."
+  - q: "Soudain, il ___ net. (событие, passé simple)"
+    options: ["tombait","tomba"]
+    answer: 1
+    explain: "Отдельное событие в книжном рассказе передаёт passé simple."
+  - q: "Il a ___ trois jours."
+    options: ["pleuvoir","plu"]
+    answer: 1
+    explain: "Даже длительное событие может быть завершённым и стоять в passé composé."
+  - q: "Je ___ déjà la vérité."
+    options: ["savait","savais"]
+    answer: 1
+    explain: "Знание как состояние в прошлом выражает imparfait."
+  - q: "J'ai ___ la nouvelle hier."
+    options: ["su","sus"]
+    answer: 0
+    explain: "В значении «узнать» возможен passé composé с причастием su."

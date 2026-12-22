@@ -3,6 +3,7 @@ title: "Неопределённые прилагательные и место�
 book: [603, 606, 610]
 also: {book-grammar: [412, 414]}
 sources:
+  - {title: "Lingolia · Pronoms et déterminants indéfinis", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-indefinis/exercices"}
   - {title: "Tex's French Grammar — Indefinite determiners", url: "https://www.laits.utexas.edu/tex/gr/det10.html"}
   - {title: "Tex's French Grammar — Indefinite pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro10.html"}
   - {title: "Tex's French Grammar — Tout", url: "https://www.laits.utexas.edu/tex/gr/det9.html"}
@@ -112,4 +113,13 @@ explain: "*Aucun… ne* без *pas*: ***Aucun** habitant **n'**est venu*."
 ```
 
 ```exercise b06-indefinis-traduction
+```
+
+```exercise b06-03-grammaire-contrast
+```
+
+```exercise b06-03-grammaire-recall
+```
+
+```exercise b06-03-grammaire-editor
 ```

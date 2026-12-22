@@ -3,6 +3,7 @@ title: "Un kilo de…, порядковые числа, finir, savoir"
 book: [1803, 1804, 1805, 1806]
 also: {book-grammar: [204, 1103, 1136]}
 sources:
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
   - {title: "Tex's French Grammar — Expressions of quantity", url: "https://www.laits.utexas.edu/tex/gr/det8.html"}
   - {title: "Tex's French Grammar — -ir verbs (regular)", url: "https://www.laits.utexas.edu/tex/gr/vir1.html"}
   - {title: "Tex's French Grammar — savoir vs. connaître", url: "https://www.laits.utexas.edu/tex/gr/virr10.html"}
@@ -125,4 +126,13 @@ explain: "В *neuf* перед *-ième* *f* меняется на *v*: ***neuvi�
 ```
 
 ```exercise a18-traduction
+```
+
+```exercise a18-02-grammaire-contrast
+```
+
+```exercise a18-02-grammaire-recall
+```
+
+```exercise a18-02-grammaire-editor
 ```

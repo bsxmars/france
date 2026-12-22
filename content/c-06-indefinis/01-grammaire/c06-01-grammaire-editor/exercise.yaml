@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il y avait quelques deux cents kilomètres à parcourir."
+    answers: ["Il y avait quelque deux cents kilomètres à parcourir."]
+    explain: "Перед числом в значении «около» quelque неизменно."
+  - q: "Aucune dossier ne manque."
+    answers: ["Aucun dossier ne manque."]
+    explain: "Aucun согласуем с существительным."
+  - q: "On doivent partir tôt."
+    answers: ["On doit partir tôt."]
+    explain: "После on глагол стоит в единственном числе."
+  - q: "Quiconque veulent aider peut rester."
+    answers: ["Quiconque veut aider peut rester."]
+    explain: "Quiconque требует единственного числа."
+  - q: "Chacun témoin répond."
+    answers: ["Chaque témoin répond."]
+    explain: "Каждый перед существительным — chaque."

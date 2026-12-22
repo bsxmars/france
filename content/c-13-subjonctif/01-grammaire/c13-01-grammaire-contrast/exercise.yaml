@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il faut que j'___ voir."
+    options: ["aille","va"]
+    answer: 0
+    explain: "У aller в единственном числе subjonctif основа aill-."
+  - q: "Que nous ___ ça ? (subjonctif)"
+    options: ["fassions","faisions"]
+    answer: 0
+    explain: "В subjonctif от faire к fass- добавляем -ions или -iez."
+  - q: "Je veux qu'ils ___."
+    options: ["savent","sachent"]
+    answer: 1
+    explain: "В subjonctif у savoir основа sach-."
+  - q: "Je doute qu'il ___ fini."
+    options: ["aie","ait"]
+    answer: 1
+    explain: "В прошедшем subjonctif вспомогательный стоит в présent du subjonctif."
+  - q: "Je regrette qu'elle soit ___."
+    options: ["partie","parti"]
+    answer: 0
+    explain: "С être причастие согласуется и в subjonctif passé."

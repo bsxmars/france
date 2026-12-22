@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ personnes refusent. (некоторые, certain)"
+    answers: ["Certaines"]
+    explain: "Certain согласуется с существительным."
+  - q: "___ solution ne convient. (ни одна)"
+    answers: ["Aucune"]
+    explain: "Перед женским родом нужна aucune."
+  - q: "___ invités manquent. (несколько, на P)"
+    answers: ["Plusieurs"]
+    explain: "У plusieurs всегда конечное s."
+  - q: "___ pays décide. (каждый)"
+    answers: ["Chaque"]
+    explain: "Chaque стоит перед существительным в единственном числе."
+  - q: "___ des garçons joue. (каждый)"
+    answers: ["Chacun"]
+    explain: "Самостоятельная форма мужского рода — chacun."

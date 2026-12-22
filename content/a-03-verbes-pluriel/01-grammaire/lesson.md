@@ -3,6 +3,9 @@ title: "Глаголы I группы, повелительное наклоне
 book: [301, 302]
 also: {book-grammar: [1101, 721, 103]}
 sources:
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
+  - {title: "Lingolia · Impératif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/imperatif/exercices"}
+  - {title: "Lingolia · Pluriel", url: "https://francais.lingolia.com/fr/grammaire/noms/pluriel/exercices"}
   - {title: "Tex's French Grammar — -er verbs (regular), present tense", url: "https://www.laits.utexas.edu/tex/gr/ver1.html"}
   - {title: "Tex's French Grammar — Imperative mood", url: "https://www.laits.utexas.edu/tex/gr/tai1.html"}
   - {title: "Tex's French Grammar — Number: singular, plural", url: "https://www.laits.utexas.edu/tex/gr/no2.html"}
@@ -103,4 +106,13 @@ explain: "Форма на **-ez** — и для нескольких людей,
 ```
 
 ```exercise a03-traduction
+```
+
+```exercise a03-01-grammaire-contrast
+```
+
+```exercise a03-01-grammaire-recall
+```
+
+```exercise a03-01-grammaire-editor
 ```

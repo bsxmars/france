@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Sans ___, rien ne marche."
+    options: ["eux","ils"]
+    answer: 0
+    explain: "После предлога нужна ударная форма."
+  - q: "C'est ___ qui décide."
+    options: ["moi","je"]
+    answer: 0
+    explain: "После c'est употребляем ударное местоимение."
+  - q: "Chacun pour ___."
+    options: ["soi","se"]
+    answer: 0
+    explain: "В обобщении к неопределённому субъекту отсылает soi."
+  - q: "Elles-___ l'ont dit."
+    options: ["mêmes","même"]
+    answer: 0
+    explain: "После множественного местоимения même получает s."
+  - q: "Entre toi et ___…"
+    options: ["je","moi"]
+    answer: 1
+    explain: "В сочинённой группе после предлога используем ударные формы."

@@ -3,6 +3,7 @@ title: "Притяжательные и «свой», элизия, артикл
 book: [501, 502, 503, 504]
 also: {book-grammar: [201, 203]}
 sources:
+  - {title: "Lingolia · Pronoms et déterminants possessifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms/exercices"}
   - {title: "Tex's French Grammar — Possessive determiners", url: "https://www.laits.utexas.edu/tex/gr/det6.html"}
   - {title: "Tex's French Grammar — Definite articles", url: "https://www.laits.utexas.edu/tex/gr/det2.html"}
   - {title: "Tex's French Grammar — c'est vs. il/elle est", url: "https://www.laits.utexas.edu/tex/gr/pro3.html"}
@@ -100,4 +101,13 @@ explain: "Профессия после *être* — **без артикля**: *
 ```
 
 ```exercise a05-article-error
+```
+
+```exercise a05-01-grammaire-contrast
+```
+
+```exercise a05-01-grammaire-recall
+```
+
+```exercise a05-01-grammaire-editor
 ```

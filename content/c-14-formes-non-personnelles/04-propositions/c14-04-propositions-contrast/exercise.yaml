@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "La nuit ___, on rentra."
+    options: ["tombé","tombée"]
+    answer: 1
+    explain: "В самостоятельном обороте причастие согласуется со своим субъектом."
+  - q: "Le temps le ___, nous partirons."
+    options: ["permettent","permettant"]
+    answer: 1
+    explain: "Настоящее причастие в самостоятельном обороте неизменно."
+  - q: "Je vois les enfants ___."
+    options: ["courir","courent"]
+    answer: 0
+    explain: "После глагола восприятия действие объекта выражает инфинитив."
+  - q: "J'entends ___ les oiseaux."
+    options: ["chanter","chantent"]
+    answer: 0
+    explain: "Субъект инфинитива может стоять до или после него."
+  - q: "Les invités ___, on rangea."
+    options: ["partis","parti"]
+    answer: 0
+    explain: "В завершённом обороте учитываем число и род его субъекта."

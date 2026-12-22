@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Nous ___ longtemps."
+    options: ["parlâmes","parlames"]
+    answer: 0
+    explain: "В passé simple у -er формы nous и vous получают â."
+  - q: "Ils ___ peur."
+    options: ["prirent","prendèrent"]
+    answer: 0
+    explain: "У prendre в passé simple основа pri-."
+  - q: "Il ___ enfin sortir. (passé simple)"
+    options: ["pût","put"]
+    answer: 1
+    explain: "В изъявительном passé simple пишем put без акцента."
+  - q: "Elle ___ parole."
+    options: ["tint","tenit"]
+    answer: 0
+    explain: "Tenir образует passé simple с in."
+  - q: "Il advint. → Il ___."
+    options: ["est advenu","a advenu"]
+    answer: 0
+    explain: "При замене книжной формы у venir и advenir нужен être."

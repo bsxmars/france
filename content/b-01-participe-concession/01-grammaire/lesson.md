@@ -3,6 +3,7 @@ title: "Participe présent, adjectif verbal, participe composé"
 book: [101, 105, 110]
 also: {book-grammar: [735, 737, 738, 736]}
 sources:
+  - {title: "Lingolia · Proposition participiale", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-proposition-participiale/exercices"}
   - {title: "Tex's French Grammar — Present participle", url: "https://www.laits.utexas.edu/tex/gr/vpp1.html"}
   - {title: "Tex's French Grammar — Participles as adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj9.html"}
   - {title: "Le Point du FLE — Participe présent, gérondif, adjectif verbal", url: "https://www.lepointdufle.net/p/participepresent.htm"}
@@ -98,4 +99,13 @@ explain: "Действие **раньше** главного и причина �
 ```
 
 ```exercise b01-participe-compose-transform
+```
+
+```exercise b01-01-grammaire-contrast
+```
+
+```exercise b01-01-grammaire-recall
+```
+
+```exercise b01-01-grammaire-editor
 ```

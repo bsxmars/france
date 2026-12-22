@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Est-ce ___il chante ? (союз)"
+    answers: ["qu'"]
+    explain: "Перед гласной que превращается в qu'."
+  - q: "___ ce roman ? (lire, elle, инверсия)"
+    answers: ["Lit-elle"]
+    explain: "Если глагол заканчивается на t, второе t не добавляем."
+  - q: "___ prête ? (être, tu, инверсия)"
+    answers: ["Es-tu"]
+    explain: "При инверсии глагол и местоимение соединяет дефис."
+  - q: "___ le thé ? (aimer, il, инверсия)"
+    answers: ["Aime-t-il"]
+    explain: "Между двумя гласными при инверсии вставляем -t-."
+  - q: "Est-ce ___ Paul travaille ? (союз)"
+    answers: ["que"]
+    explain: "Перед согласной в est-ce que сохраняем que."

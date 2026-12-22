@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Qu'est-ce ___ Léa lit ? (что)"
+    answers: ["que"]
+    explain: "Если подлежащее уже есть, прямое дополнение выражает que."
+  - q: "Il ___ avocat. (être)"
+    answers: ["est"]
+    explain: "Сравни профессию без артикля после il est и с артиклем после c'est."
+  - q: "Voici les sacs ___ enfants. (de + les)"
+    answers: ["des"]
+    explain: "De и les дают des."
+  - q: "___ fais-tu ici ? (что)"
+    answers: ["Que"]
+    explain: "Que спрашивает о предмете и сокращается перед гласной."
+  - q: "Voici la clé ___ garage. (de + le)"
+    answers: ["du"]
+    explain: "De и le сливаются в du."

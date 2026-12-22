@@ -3,6 +3,8 @@ title: "Гипотезы о прошлом: si + plus-que-parfait"
 book: [201, 205, 210]
 also: {book-grammar: [723, 724]}
 sources:
+  - {title: "Lingolia · Proposition conditionnelle", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/proposition-conditionnelle/exercices"}
+  - {title: "Lingolia · Plus-que-parfait", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-plus-que-parfait/exercices"}
   - {title: "Tex's French Grammar — Past conditional", url: "https://www.laits.utexas.edu/tex/gr/tac2.html"}
   - {title: "Tex's French Grammar — Si clauses: summary", url: "https://www.laits.utexas.edu/tex/gr/tac3.html"}
   - {title: "Le Point du FLE — Conditionnel et hypothèse", url: "https://www.lepointdufle.net/p/conditionnel.htm"}
@@ -111,4 +113,13 @@ explain: "Смешанная гипотеза: условие в прошлом 
 ```
 
 ```exercise b02-hypothese-error
+```
+
+```exercise b02-04-grammaire-contrast
+```
+
+```exercise b02-04-grammaire-recall
+```
+
+```exercise b02-04-grammaire-editor
 ```

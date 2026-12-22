@@ -2,6 +2,9 @@
 title: "Мой, наш, их; этот, эти"
 book: [1201, 1202]
 sources:
+  - {title: "Lingolia · Pronoms et déterminants démonstratifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-demonstratifs/exercices"}
+  - {title: "Lingolia · Pronoms et déterminants possessifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms/exercices"}
+  - {title: "Lingolia · Pronoms et déterminants", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/exercices"}
   - {title: "Tex's French Grammar — Possessive determiners", url: "https://www.laits.utexas.edu/tex/gr/det6.html"}
   - {title: "Tex's French Grammar — Demonstrative determiners", url: "https://www.laits.utexas.edu/tex/gr/det7.html"}
   - {title: "Le Point du FLE — Les adjectifs possessifs", url: "https://www.lepointdufle.net/p/possessifs.htm"}
@@ -95,4 +98,13 @@ explain: "*hôtel* — м. р., начинается с немого *h* → **c
 ```
 
 ```exercise a12-determinants-choice
+```
+
+```exercise a12-01-grammaire-contrast
+```
+
+```exercise a12-01-grammaire-recall
+```
+
+```exercise a12-01-grammaire-editor
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il faut ___ courage."
+    options: ["du","de la"]
+    answer: 0
+    explain: "Неопределённое количество мужского неисчисляемого обозначает du."
+  - q: "Il faut ___ rigueur."
+    options: ["de la","du"]
+    answer: 0
+    explain: "Перед женским родом на согласную ставим de la."
+  - q: "Elle a ___audace."
+    options: ["de l'","du"]
+    answer: 0
+    explain: "Перед гласной нужен частичный de l'."
+  - q: "Un brin ___ folie."
+    options: ["de","du"]
+    answer: 0
+    explain: "После единицы количества перед веществом употребляем de."
+  - q: "Il n'a pas ___ courage. (никакого)"
+    options: ["du","de"]
+    answer: 1
+    explain: "При полном отрицании частичный артикль меняется на de с возможной элизией."

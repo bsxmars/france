@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Après avoir rentrée, Anne a lu."
+    answers: ["Après être rentrée, Anne a lu."]
+    explain: "У venir, partir и rentrer без дополнения нужен être."
+  - q: "Il venait de arriver."
+    answers: ["Il venait d'arriver."]
+    explain: "Venir de в imparfait обозначает недавнее прошлое относительно прошлого."
+  - q: "Après être mangé, il part."
+    answers: ["Après avoir mangé, il part."]
+    explain: "У переходных lire и signer и у manger инфинитив прошедшего строим с avoir."
+  - q: "Nous avaient oublié la date."
+    answers: ["Nous avions oublié la date."]
+    explain: "Для plus-que-parfait выбираем форму imparfait по подлежащему."
+  - q: "Nous avions déjas payé."
+    answers: ["Nous avions déjà payé."]
+    explain: "Déjà неизменно и обычно следует за вспомогательным."

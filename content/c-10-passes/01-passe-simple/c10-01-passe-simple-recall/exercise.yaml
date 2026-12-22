@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il vint. → Il ___. (passé composé)"
+    answers: ["est venu"]
+    explain: "При замене книжной формы у venir и advenir нужен être."
+  - q: "Vous ___ (parler, passé simple)."
+    answers: ["parlâtes"]
+    explain: "В passé simple у -er формы nous и vous получают â."
+  - q: "Ils ___ (tenir, passé simple) bon."
+    answers: ["tinrent"]
+    explain: "Tenir образует passé simple с in."
+  - q: "Il ___ (prendre, passé simple) la fuite."
+    answers: ["prit"]
+    explain: "У prendre в passé simple основа pri-."
+  - q: "Ils ___ (pouvoir, passé simple) entrer."
+    answers: ["purent"]
+    explain: "В изъявительном passé simple пишем put без акцента."

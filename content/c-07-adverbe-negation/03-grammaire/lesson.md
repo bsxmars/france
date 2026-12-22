@@ -99,3 +99,12 @@ explain: "После *sans* слова *rien* и *personne* употребляю
 
 ```exercise c07-negation-choice
 ```
+
+```exercise c07-03-grammaire-contrast
+```
+
+```exercise c07-03-grammaire-recall
+```
+
+```exercise c07-03-grammaire-editor
+```

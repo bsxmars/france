@@ -2,6 +2,7 @@
 title: "Наречия на -ment, -amment, -emment и их исключения"
 book: [501, 502]
 sources:
+  - {title: "Lingolia · Dérivation des adverbes", url: "https://francais.lingolia.com/fr/grammaire/les-adverbes/la-derivation/exercices"}
   - {title: "Tex's French Grammar — Adverbs: formation and placement", url: "https://www.laits.utexas.edu/tex/gr/adv2.html"}
   - {title: "Le Point du FLE — Adverbes", url: "https://www.lepointdufle.net/p/adverbes.htm"}
 ---
@@ -119,4 +120,13 @@ explain: "*Poli* оканчивается на гласную → *-ment* при
 ```
 
 ```exercise c07-ment-error
+```
+
+```exercise c07-01-grammaire-contrast
+```
+
+```exercise c07-01-grammaire-recall
+```
+
+```exercise c07-01-grammaire-editor
 ```

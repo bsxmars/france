@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Des murs gris clairs entourent la cour."
+    answers: ["Des murs gris clair entourent la cour."]
+    explain: "Составные оттенки не согласуются."
+  - q: "Ces bels avions décollent."
+    answers: ["Ces beaux avions décollent."]
+    explain: "Во множественном числе перед гласной остаётся beaux."
+  - q: "Ces vestes sont oranges."
+    answers: ["Ces vestes sont orange."]
+    explain: "Цвета от названий предметов orange и marron неизменны."
+  - q: "Un nouveau hiver commence."
+    answers: ["Un nouvel hiver commence."]
+    explain: "Перед гласной или немым h нужен nouvel."
+  - q: "Un vieux arbre tombe."
+    answers: ["Un vieil arbre tombe."]
+    explain: "Перед гласной в мужском единственном числе употребляем vieil."

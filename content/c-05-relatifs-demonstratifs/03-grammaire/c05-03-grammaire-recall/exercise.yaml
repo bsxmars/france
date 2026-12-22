@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Mes notes et ___ de Paul. (те)"
+    answers: ["celles"]
+    explain: "Женское множественное — celles."
+  - q: "___ est verte. (та, с là)"
+    answers: ["Celle-là"]
+    explain: "Частицы -ci и -là присоединяем дефисом."
+  - q: "La rue de Luc et ___ de Jo. (та)"
+    answers: ["celle"]
+    explain: "Женский род единственного числа требует celle."
+  - q: "Tes plans et ___ de Luc. (те)"
+    answers: ["ceux"]
+    explain: "Мужское множественное — ceux."
+  - q: "Le livre de Luc et ___ de Marc. (тот)"
+    answers: ["celui"]
+    explain: "Мужской род единственного числа требует celui."

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ou est ma chambre ?"
+    answers: ["Où est ma chambre ?"]
+    explain: "Вопрос о месте требует où с акцентом."
+  - q: "Vous parler trop fort."
+    answers: ["Vous parlez trop fort."]
+    explain: "С vous глаголы на -er получают -ez."
+  - q: "Vous faisez le dîner."
+    answers: ["Vous faites le dîner."]
+    explain: "У faire особая форма faites."
+  - q: "Vous êtez en avance."
+    answers: ["Vous êtes en avance."]
+    explain: "У être форма vous êtes с акцентом."
+  - q: "Allez vous à Paris ?"
+    answers: ["Allez-vous à Paris ?"]
+    explain: "При инверсии перед vous нужен дефис."

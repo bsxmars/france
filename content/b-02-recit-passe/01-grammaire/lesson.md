@@ -3,6 +3,8 @@ title: "Passé composé или imparfait"
 book: [201, 205, 210]
 also: {book-grammar: [713, 714]}
 sources:
+  - {title: "Lingolia · Imparfait", url: "https://francais.lingolia.com/fr/grammaire/les-temps/limparfait/exercices"}
+  - {title: "Lingolia · Imparfait/Passé composé", url: "https://francais.lingolia.com/fr/grammaire/les-temps/imparfaitpasse-compose/exercices"}
   - {title: "Tex's French Grammar — Passé composé with avoir", url: "https://www.laits.utexas.edu/tex/gr/tap2.html"}
   - {title: "Tex's French Grammar — Passé composé with être", url: "https://www.laits.utexas.edu/tex/gr/tap3.html"}
   - {title: "Tex's French Grammar — Passé composé of pronominal verbs", url: "https://www.laits.utexas.edu/tex/gr/tap4.html"}
@@ -145,4 +147,13 @@ explain: "*sortir* с прямым дополнением (**le chien**) спр�
 ```
 
 ```exercise b02-auxiliaire-error
+```
+
+```exercise b02-01-grammaire-contrast
+```
+
+```exercise b02-01-grammaire-recall
+```
+
+```exercise b02-01-grammaire-editor
 ```

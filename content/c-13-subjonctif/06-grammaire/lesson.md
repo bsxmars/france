@@ -2,6 +2,7 @@
 title: "Qu'il entre ! Vive… ! Imparfait и plus-que-parfait du subjonctif"
 book: [731, 732, 733, 734]
 sources:
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Past subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas6.html"}
   - {title: "Tex's French Grammar — Subjunctive summary", url: "https://www.laits.utexas.edu/tex/gr/tas7.html"}
   - {title: "Le Point du FLE — Subjonctif", url: "https://www.lepointdufle.net/p/subjonctif.htm"}
@@ -106,4 +107,13 @@ explain: "*Bien que* требует subjonctif; imparfait du subjonctif ***fût*
 ```
 
 ```exercise c13-temps-gap
+```
+
+```exercise c13-06-grammaire-contrast
+```
+
+```exercise c13-06-grammaire-recall
+```
+
+```exercise c13-06-grammaire-editor
 ```

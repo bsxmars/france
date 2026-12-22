@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Nous feriez autrement."
+    answers: ["Nous ferions autrement."]
+    explain: "У faire в conditionnel основа fer-."
+  - q: "S'il étais ici, je rirais."
+    answers: ["S'il était ici, je rirais."]
+    explain: "В условной части формы imparfait согласуем по числу."
+  - q: "Je devrait négocier."
+    answers: ["Je devrais négocier."]
+    explain: "Для je и tu у devoir форма devrais."
+  - q: "Si elle savait, elle viendrais."
+    answers: ["Si elle savait, elle viendrait."]
+    explain: "В результате с il или elle берём viendrait."
+  - q: "Si j'avait faim, je mangerais."
+    answers: ["Si j'avais faim, je mangerais."]
+    explain: "В гипотезе о настоящем после si нужен imparfait."

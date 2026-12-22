@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle écrit la plus vite."
+    answers: ["Elle écrit le plus vite."]
+    explain: "У превосходной степени наречия артикль le неизменен."
+  - q: "Il joue plus qui moi."
+    answers: ["Il joue plus que moi."]
+    explain: "Сравнение двух действий связываем через que."
+  - q: "Je travaille plus bien ici."
+    answers: ["Je travaille mieux ici."]
+    explain: "Сравнение действия передаёт mieux."
+  - q: "Ils sont déjà parti."
+    answers: ["Ils sont déjà partis."]
+    explain: "Déjà обычно разделяет вспомогательный и согласованное причастие с être."
+  - q: "Elle a souvente raison."
+    answers: ["Elle a souvent raison."]
+    explain: "Souvent неизменно и обычно следует за вспомогательным."

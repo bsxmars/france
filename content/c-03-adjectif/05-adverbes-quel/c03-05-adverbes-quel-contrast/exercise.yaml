@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Ces billets coûtent ___."
+    options: ["cher","chers"]
+    answer: 0
+    explain: "После coûter слово cher характеризует действие."
+  - q: "Elles parlent ___."
+    options: ["fortes","fort"]
+    answer: 1
+    explain: "Наречное fort не согласуется."
+  - q: "Ces fleurs sentent ___."
+    options: ["bon","bonnes"]
+    answer: 0
+    explain: "В sentir bon слово bon неизменно."
+  - q: "___ audace !"
+    options: ["Quelle","Quel"]
+    answer: 0
+    explain: "Перед женским единственным нужно quelle."
+  - q: "___ détails ?"
+    options: ["Quel","Quels"]
+    answer: 1
+    explain: "Во множественном числе различаем quels и quelles."

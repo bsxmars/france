@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___-en deux ! (acheter, ты)"
+    answers: ["Achètes"]
+    explain: "В утвердительной команде перед en восстанавливаем s."
+  - q: "Apporte-___ trois ! (мне + en)"
+    answers: ["m'en"]
+    explain: "Перед en местоимение moi сокращается до m'."
+  - q: "___-y ! (penser, ты)"
+    answers: ["Penses"]
+    explain: "Перед y в этих формах появляется s."
+  - q: "Prête-___ ! (её + мне)"
+    answers: ["la-moi"]
+    explain: "В утвердительном приказе прямое дополнение идёт перед moi."
+  - q: "Ne ___ donne pas ! (мне + её)"
+    answers: ["me la"]
+    explain: "В отрицательной команде me стоит первым."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Un ___ hôtel. (beau)"
+    answers: ["bel"]
+    explain: "Перед гласной и немым h форма beau меняется на bel."
+  - q: "Les ___ mots. (те же)"
+    answers: ["mêmes"]
+    explain: "Même перед существительным согласуется в числе."
+  - q: "Tu ___ à huit heures ? (partir)"
+    answers: ["pars"]
+    explain: "С je и tu у partir пишем pars."
+  - q: "Vous ___ tôt ? (partir)"
+    answers: ["partez"]
+    explain: "У sortir и partir нет вставки -iss-."
+  - q: "___ mes parents rient. (даже)"
+    answers: ["Même"]
+    explain: "Наречие même неизменно."

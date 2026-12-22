@@ -2,6 +2,7 @@
 title: "Что было раньше: plus-que-parfait, venait de, passé antérieur"
 book: [715, 716, 717, 718, 719]
 sources:
+  - {title: "Lingolia · Plus-que-parfait", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-plus-que-parfait/exercices"}
   - {title: "Tex's French Grammar — Plus-que-parfait", url: "https://www.laits.utexas.edu/tex/gr/tap9.html"}
   - {title: "Tex's French Grammar — Passé immédiat", url: "https://www.laits.utexas.edu/tex/gr/tap1.html"}
   - {title: "Tex's French Grammar — Passé antérieur", url: "https://www.laits.utexas.edu/tex/gr/tap11.html"}
@@ -98,4 +99,13 @@ explain: "Пара *avait fini* — *allait* (imparfait привычки): ка�
 ```
 
 ```exercise c10-anteriorite-choice
+```
+
+```exercise c10-04-anteriorite-contrast
+```
+
+```exercise c10-04-anteriorite-recall
+```
+
+```exercise c10-04-anteriorite-editor
 ```

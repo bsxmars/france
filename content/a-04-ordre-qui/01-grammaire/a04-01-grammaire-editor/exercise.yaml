@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Luc aiment le café."
+    answers: ["Luc aime le café."]
+    explain: "После имени одного человека ставим глагол в третьем лице единственного числа."
+  - q: "Qui chantes ici ?"
+    answers: ["Qui chante ici ?"]
+    explain: "Qui как подлежащее требует третьего лица единственного числа."
+  - q: "Il lis une lettre."
+    answers: ["Il lit une lettre."]
+    explain: "У lire в единственном числе окончания -s, -s, -t."
+  - q: "Marc fais le café."
+    answers: ["Marc fait le café."]
+    explain: "В третьем лице faire имеет форму fait."
+  - q: "Je prend le bus."
+    answers: ["Je prends le bus."]
+    explain: "Prendre с je и tu сохраняет s."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ils ___ de Nice. (venir)"
+    answers: ["viennent"]
+    explain: "Во множественном числе viennent пишется с двумя n."
+  - q: "Elles ___ au bal. (aller)"
+    answers: ["vont"]
+    explain: "Третье лицо множественного числа aller — vont."
+  - q: "Je ___ à pied. (aller)"
+    answers: ["vais"]
+    explain: "Первая форма aller — vais."
+  - q: "Nous ___ loin. (aller)"
+    answers: ["allons"]
+    explain: "С nous у aller основа all- и окончание -ons."
+  - q: "Je ___ seul. (venir)"
+    answers: ["viens"]
+    explain: "С je и tu пишем viens."

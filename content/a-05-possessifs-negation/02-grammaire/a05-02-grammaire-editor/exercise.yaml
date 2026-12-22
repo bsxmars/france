@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je ne habite pas ici."
+    answers: ["Je n'habite pas ici."]
+    explain: "Перед гласной или немым h пишем n'."
+  - q: "La clé de Alice est là."
+    answers: ["La clé d'Alice est là."]
+    explain: "Принадлежность выражает de, перед гласной — d'."
+  - q: "Elle n'danse pas."
+    answers: ["Elle ne danse pas."]
+    explain: "Перед согласной сохраняем ne."
+  - q: "Je travailles à Nice."
+    answers: ["Je travaille à Nice."]
+    explain: "После je у travailler окончание -e."
+  - q: "Je vais a Nice."
+    answers: ["Je vais à Nice."]
+    explain: "Перед названием города предлог à пишется с акцентом."

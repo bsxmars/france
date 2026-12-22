@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Plus grand qui moi !"
+    answers: ["Plus grand que moi !"]
+    explain: "Второй член неравного сравнения вводит que."
+  - q: "Ce film est plus bon que le mien."
+    answers: ["Ce film est meilleur que le mien."]
+    explain: "Сравнительная степень bon — meilleur с согласованием."
+  - q: "Du belles fleurs poussent ici."
+    answers: ["De belles fleurs poussent ici."]
+    explain: "В письменной речи перед прилагательным во множественном числе des обычно становится de."
+  - q: "Viens avec je !"
+    answers: ["Viens avec moi !"]
+    explain: "Предлог требует ударной формы."
+  - q: "C'est le plus longue nuit de juin."
+    answers: ["C'est la plus longue nuit de juin."]
+    explain: "Артикль в превосходной степени согласуется с существительным, plus не меняется."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il y ___ du bruit."
+    options: ["a","est"]
+    answer: 0
+    explain: "Il y a не меняется по числам."
+  - q: "Voici ___ pont."
+    options: ["une","un"]
+    answer: 1
+    explain: "Мужской род требует un."
+  - q: "Il y a ___ banque."
+    options: ["une","un"]
+    answer: 0
+    explain: "Для женского рода нужен une."
+  - q: "Je vois ___ nuages."
+    options: ["un","des"]
+    answer: 1
+    explain: "Множественное число неопределённого артикля — des."
+  - q: "Il ___ un taxi."
+    options: ["a y","y a"]
+    answer: 1
+    explain: "В безличной конструкции y предшествует a."

@@ -2,6 +2,7 @@
 title: "Указательные местоимения: celui, celui-ci / celui-là, ce, cela, ça"
 book: [409]
 sources:
+  - {title: "Lingolia · Pronoms et déterminants démonstratifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-demonstratifs/exercices"}
   - {title: "Tex's French Grammar — Demonstrative pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro11.html"}
   - {title: "Tex's French Grammar — c'est vs. il/elle est", url: "https://www.laits.utexas.edu/tex/gr/pro3.html"}
   - {title: "Le Point du FLE — Démonstratifs", url: "https://www.lepointdufle.net/p/demonstratifs.htm"}
@@ -121,4 +122,13 @@ explain: "*Ce* — подлежащее только при *être*; при *inq
 ```
 
 ```exercise c05-demonstratifs-traduction
+```
+
+```exercise c05-03-grammaire-contrast
+```
+
+```exercise c05-03-grammaire-recall
+```
+
+```exercise c05-03-grammaire-editor
 ```

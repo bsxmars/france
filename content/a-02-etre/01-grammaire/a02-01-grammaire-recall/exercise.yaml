@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ Nina. (это)"
+    answers: ["C'est"]
+    explain: "Перед est местоимение ce теряет e."
+  - q: "___ gare est loin. (этот вокзал)"
+    answers: ["Cette"]
+    explain: "Для женского рода выбираем cette."
+  - q: "Léa ___ ici. (être)"
+    answers: ["est"]
+    explain: "Третье лицо единственного числа être — est."
+  - q: "Voici ___ stylo. (мой)"
+    answers: ["mon"]
+    explain: "Мужской род предмета требует mon."
+  - q: "Voici ___ robe. (моя)"
+    answers: ["ma"]
+    explain: "Перед согласной в женском роде ставим ma."

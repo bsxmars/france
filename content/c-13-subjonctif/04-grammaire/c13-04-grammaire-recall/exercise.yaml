@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Afin qu'il ___ mieux. (comprendre)"
+    answers: ["comprenne"]
+    explain: "Цель после pour que и afin que требует subjonctif."
+  - q: "Non qu'elle ___ triste. (être)"
+    answers: ["soit"]
+    explain: "Отвергаемую причину после non que выражаем в subjonctif."
+  - q: "Pourvu que tu ___ vite. (faire)"
+    answers: ["fasses"]
+    explain: "Условие с pourvu que требует subjonctif."
+  - q: "Assez tôt pour que tu ___ venir. (pouvoir)"
+    answers: ["puisses"]
+    explain: "После trop или assez с pour que употребляем subjonctif."
+  - q: "Jusqu'à ce que tu ___. (revenir)"
+    answers: ["reviennes"]
+    explain: "Ожидаемое событие после attendre que требует subjonctif."

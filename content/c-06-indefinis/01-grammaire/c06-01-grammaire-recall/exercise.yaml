@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ dix mille habitants. (около, quelque)"
+    answers: ["Quelque"]
+    explain: "Перед числом в значении «около» quelque неизменно."
+  - q: "On ___ attendre. (devoir, présent)"
+    answers: ["doit"]
+    explain: "После on глагол стоит в единственном числе."
+  - q: "___ le souhaite peut venir. (всякий, кто, одно слово на Q)"
+    answers: ["Quiconque"]
+    explain: "Quiconque требует единственного числа."
+  - q: "___ objection. (никакая)"
+    answers: ["Aucune"]
+    explain: "Aucun согласуем с существительным."
+  - q: "___ membre signe. (каждый)"
+    answers: ["Chaque"]
+    explain: "Каждый перед существительным — chaque."

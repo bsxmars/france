@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ils se sont ___ (téléphoner)."
+    answers: ["téléphoné"]
+    explain: "У этих глаголов se — косвенное дополнение с à."
+  - q: "La photo que tu as ___ (voir)."
+    answers: ["vue"]
+    explain: "Предшествующее прямое дополнение женского рода требует e."
+  - q: "Il a ___ (fermer) les portes."
+    answers: ["fermé"]
+    explain: "Дополнение после причастия не вызывает согласования с avoir."
+  - q: "Les cartes que j'ai ___ (recevoir)."
+    answers: ["reçues"]
+    explain: "Прямое дополнение женского множественного перед avoir даёт -es."
+  - q: "Mes sœurs sont ___ (venir)."
+    answers: ["venues"]
+    explain: "При être ориентируемся на род и число подлежащего."

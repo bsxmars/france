@@ -2,6 +2,7 @@
 title: "Возвратные и взаимные глаголы: согласование причастия"
 book: [703]
 sources:
+  - {title: "Lingolia · Verbes pronominaux", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/verbes-pronominaux/exercices"}
   - {title: "Tex's French Grammar — Pronominal verbs", url: "https://www.laits.utexas.edu/tex/gr/vpr1.html"}
   - {title: "Tex's French Grammar — Passé composé of pronominal verbs", url: "https://www.laits.utexas.edu/tex/gr/tap4.html"}
 ---
@@ -100,4 +101,13 @@ explain: "COD *que* = *les messages* (м. р. мн. ч.) стоит перед �
 ```
 
 ```exercise c08-pronominaux-error
+```
+
+```exercise c08-03-grammaire-contrast
+```
+
+```exercise c08-03-grammaire-recall
+```
+
+```exercise c08-03-grammaire-editor
 ```

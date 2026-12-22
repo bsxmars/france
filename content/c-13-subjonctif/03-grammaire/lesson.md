@@ -2,6 +2,7 @@
 title: "Subjonctif в относительном придаточном: «единственный, кто…», «нет никого, кто бы…»"
 book: [729]
 sources:
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Subjunctive summary", url: "https://www.laits.utexas.edu/tex/gr/tas7.html"}
   - {title: "Le Point du FLE — Subjonctif", url: "https://www.lepointdufle.net/p/subjonctif.htm"}
 ---
@@ -106,4 +107,13 @@ explain: "*Rares sont…* — скрытое отрицание → в хоро�
 ```
 
 ```exercise c13-relative-traduction
+```
+
+```exercise c13-03-grammaire-contrast
+```
+
+```exercise c13-03-grammaire-recall
+```
+
+```exercise c13-03-grammaire-editor
 ```

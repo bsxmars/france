@@ -104,3 +104,12 @@ explain: "После *sans* второй элемент присоединяет
 
 ```exercise b08-ni-traduction
 ```
+
+```exercise b08-04-grammaire-contrast
+```
+
+```exercise b08-04-grammaire-recall
+```
+
+```exercise b08-04-grammaire-editor
+```

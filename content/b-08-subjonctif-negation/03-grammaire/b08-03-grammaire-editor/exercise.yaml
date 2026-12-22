@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il est peu probable qu'elles fasse mieux."
+    answers: ["Il est peu probable qu'elles fassent mieux."]
+    explain: "Peu probable обычно вводит subjonctif."
+  - q: "Il est possible que Luc sois élu."
+    answers: ["Il est possible que Luc soit élu."]
+    explain: "Возможность требует subjonctif."
+  - q: "Il est probable que Luc viendras."
+    answers: ["Il est probable que Luc viendra."]
+    explain: "При утвердительном probable ожидается indicatif."
+  - q: "Il se peut que tu ait raison."
+    answers: ["Il se peut que tu aies raison."]
+    explain: "Il se peut que требует subjonctif."
+  - q: "Il est certain qu'elles son prêtes."
+    answers: ["Il est certain qu'elles sont prêtes."]
+    explain: "Уверенность передаёт indicatif."

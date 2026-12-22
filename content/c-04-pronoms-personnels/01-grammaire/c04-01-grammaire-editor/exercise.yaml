@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je lui remercie pour son aide."
+    answers: ["Je la remercie pour son aide."]
+    explain: "Remercier и féliciter управляют прямым дополнением."
+  - q: "Je fais les sortir."
+    answers: ["Je les fais sortir."]
+    explain: "В каузативе без другого дополнения местоимение предшествует faire."
+  - q: "Je leurs fais relire la note."
+    answers: ["Je leur fais relire la note."]
+    explain: "Если у инфинитива уже есть объект, исполнителя можно выразить через lui или leur."
+  - q: "Lis-moi-le encore !"
+    answers: ["Lis-le-moi encore !"]
+    explain: "Утвердительный императив ставит le перед moi."
+  - q: "Je la téléphone le soir."
+    answers: ["Je lui téléphone le soir."]
+    explain: "Téléphoner и répondre требуют косвенного дополнения с à."

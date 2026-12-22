@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ils ___ en route. (être, conditionnel)"
+    answers: ["seraient"]
+    explain: "Conditionnel позволяет дистанцироваться от сообщения."
+  - q: "Vous ___ dû appeler. (avoir, conditionnel)"
+    answers: ["auriez"]
+    explain: "Упрёк выражаем через conditionnel passé глагола devoir."
+  - q: "Nous ___ visiter. (vouloir, conditionnel)"
+    answers: ["voudrions"]
+    explain: "Вежливую просьбу смягчает conditionnel."
+  - q: "J'aurais ___ partir. (vouloir)"
+    answers: ["voulu"]
+    explain: "В conditionnel passé после avoir ставим причастие."
+  - q: "___-tu répéter ? (pouvoir, conditionnel)"
+    answers: ["Pourrais"]
+    explain: "К основе pourr- добавляем личные окончания."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il avait ___ mangé."
+    options: ["déjà","déjas"]
+    answer: 0
+    explain: "Déjà неизменно и обычно следует за вспомогательным."
+  - q: "Après ___ lu, je réponds."
+    options: ["avoir","être"]
+    answer: 0
+    explain: "У переходных lire и signer и у manger инфинитив прошедшего строим с avoir."
+  - q: "Après ___ venue, elle a appelé."
+    options: ["avoir","être"]
+    answer: 1
+    explain: "У venir, partir и rentrer без дополнения нужен être."
+  - q: "Elle venait ___ rentrer."
+    options: ["à","de"]
+    answer: 1
+    explain: "Venir de в imparfait обозначает недавнее прошлое относительно прошлого."
+  - q: "Nous ___ déjà lu ce texte."
+    options: ["avions","avaient"]
+    answer: 0
+    explain: "Для plus-que-parfait выбираем форму imparfait по подлежащему."

@@ -3,6 +3,8 @@ title: "Passé simple в рассказе и предлоги места"
 book: [203, 206, 210]
 also: {book-grammar: [711, 712, 714]}
 sources:
+  - {title: "Lingolia · Passé simple", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-passe-simple/exercices"}
+  - {title: "Lingolia · Prépositions", url: "https://francais.lingolia.com/fr/grammaire/les-prepositions/exercices"}
   - {title: "Tex's French Grammar — Passé simple", url: "https://www.laits.utexas.edu/tex/gr/tap10.html"}
   - {title: "Le Point du FLE — Passé simple", url: "https://www.lepointdufle.net/p/passesimple.htm"}
   - {title: "Tex's French Grammar — Common prepositions", url: "https://www.laits.utexas.edu/tex/gr/pre1a.html"}
@@ -105,4 +107,13 @@ explain: "Составной предлог **en face de** требует *de*: 
 ```
 
 ```exercise b02-lieu-gap
+```
+
+```exercise b02-05-grammaire-contrast
+```
+
+```exercise b02-05-grammaire-recall
+```
+
+```exercise b02-05-grammaire-editor
 ```

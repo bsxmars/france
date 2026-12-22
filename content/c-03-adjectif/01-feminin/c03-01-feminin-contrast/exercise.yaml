@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Une voix ___."
+    options: ["douce","doux"]
+    answer: 0
+    explain: "Женская форма doux — douce."
+  - q: "Une réponse ___. (искренняя)"
+    options: ["franche","franque"]
+    answer: 0
+    explain: "В значении искренности franc даёт franche."
+  - q: "Une remarque ___."
+    options: ["ambiguë","ambigu"]
+    answer: 0
+    explain: "В женском роде нужна трема, её место зависит от орфографической нормы."
+  - q: "Une salle ___."
+    options: ["publique","public"]
+    answer: 0
+    explain: "У public женская форма publique."
+  - q: "Une fleur ___."
+    options: ["sec","sèche"]
+    answer: 1
+    explain: "В женском роде sec меняет гласную и окончание."

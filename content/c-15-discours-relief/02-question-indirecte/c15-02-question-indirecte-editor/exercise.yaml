@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il demande où vit-elle."
+    answers: ["Il demande où elle vit."]
+    explain: "Внутри косвенного вопроса нет инверсии с личным местоимением."
+  - q: "Je me demande quant il reviendra."
+    answers: ["Je me demande quand il reviendra."]
+    explain: "О времени спрашиваем через quand."
+  - q: "Il ignore si il viendra."
+    answers: ["Il ignore s'il viendra."]
+    explain: "Косвенный общий вопрос вводим через si, перед il и ils используем s'."
+  - q: "On cherche ce que fait défaut."
+    answers: ["On cherche ce qui fait défaut."]
+    explain: "В косвенном вопросе ce qui служит подлежащим."
+  - q: "Elle précise ce que elle veut."
+    answers: ["Elle précise ce qu'elle veut."]
+    explain: "Прямое дополнение выражает ce que с возможной элизией."

@@ -2,6 +2,7 @@
 title: "Разряды существительных и женский род одушевлённых имён"
 book: [101, 102]
 sources:
+  - {title: "Lingolia · Noms", url: "https://francais.lingolia.com/fr/grammaire/noms/exercices"}
   - {title: "Tex's French Grammar — Introduction to nouns", url: "https://www.laits.utexas.edu/tex/gr/no1.html"}
   - {title: "Tex's French Grammar — Gender: masculine, feminine", url: "https://www.laits.utexas.edu/tex/gr/no3.html"}
   - {title: "Le Point du FLE — Les noms", url: "https://www.lepointdufle.net/p/noms.htm"}
@@ -117,4 +118,13 @@ explain: "Существительные на *-an* обычно не удваи
 ```
 
 ```exercise c01-feminin-transform
+```
+
+```exercise c01-01-feminin-contrast
+```
+
+```exercise c01-01-feminin-recall
+```
+
+```exercise c01-01-feminin-editor
 ```

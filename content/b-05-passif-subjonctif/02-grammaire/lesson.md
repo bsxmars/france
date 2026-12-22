@@ -3,6 +3,7 @@ title: "Subjonctif, чтобы занять позицию"
 book: [502, 505, 510]
 also: {book-grammar: [726, 727, 728]}
 sources:
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Subjunctive: will, emotion, desire", url: "https://www.laits.utexas.edu/tex/gr/tas4.html"}
   - {title: "Tex's French Grammar — Subjunctive: summary", url: "https://www.laits.utexas.edu/tex/gr/tas7.html"}
   - {title: "Tex's French Grammar — Ways to avoid the subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas8.html"}
@@ -115,4 +116,13 @@ explain: "Одно подлежащее → инфинитив: *J'aimerais **pa
 ```
 
 ```exercise b05-subjonctif-error
+```
+
+```exercise b05-02-grammaire-contrast
+```
+
+```exercise b05-02-grammaire-recall
+```
+
+```exercise b05-02-grammaire-editor
 ```

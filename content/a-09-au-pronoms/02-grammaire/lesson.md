@@ -3,6 +3,8 @@ title: "Le, la, les; место наречия; dit-il"
 book: [903, 904, 906]
 also: {book-grammar: [401]}
 sources:
+  - {title: "Lingolia · Place des adverbes", url: "https://francais.lingolia.com/fr/grammaire/les-adverbes/la-place-des-adverbes/exercices"}
+  - {title: "Lingolia · Pronoms personnels", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels/exercices"}
   - {title: "Tex's French Grammar — Direct object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro5.html"}
   - {title: "Tex's French Grammar — Adverbs: formation and placement", url: "https://www.laits.utexas.edu/tex/gr/adv2.html"}
   - {title: "Le Point du FLE — Les pronoms compléments", url: "https://www.lepointdufle.net/p/pronomscomplements.htm"}
@@ -88,4 +90,13 @@ explain: "*vite* относится к глаголу → после *lit*; *tr�
 ```
 
 ```exercise a09-ordre
+```
+
+```exercise a09-02-grammaire-contrast
+```
+
+```exercise a09-02-grammaire-recall
+```
+
+```exercise a09-02-grammaire-editor
 ```

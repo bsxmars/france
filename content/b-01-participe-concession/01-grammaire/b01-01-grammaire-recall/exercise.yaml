@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Étant ___ (partir), ils ne répondent plus."
+    answers: ["partis"]
+    explain: "С étant согласуем второе причастие с субъектом."
+  - q: "Les gens ___ (parler, participe présent) italien."
+    answers: ["parlant"]
+    explain: "Причастие с дополнением или обстоятельством неизменно."
+  - q: "___ compris, elle accepte. (avoir, причастие)"
+    answers: ["Ayant"]
+    explain: "В сложном причастии ayant неизменно."
+  - q: "Des journées ___ (fatiguer, прилагательное)."
+    answers: ["fatigantes"]
+    explain: "В прилагательном fatigant нет u, окончание зависит от рода и числа."
+  - q: "Une preuve ___ (convaincre, прилагательное)."
+    answers: ["convaincante"]
+    explain: "В прилагательном convaincant пишем c."

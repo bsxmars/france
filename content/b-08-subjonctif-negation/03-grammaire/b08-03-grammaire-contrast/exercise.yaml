@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il est possible qu'il ___ malade."
+    options: ["sois","soit"]
+    answer: 1
+    explain: "Возможность требует subjonctif."
+  - q: "Il est probable qu'il ___ demain."
+    options: ["viendras","viendra"]
+    answer: 1
+    explain: "При утвердительном probable ожидается indicatif."
+  - q: "Il se peut que tu ___ tort."
+    options: ["aies","ait"]
+    answer: 0
+    explain: "Il se peut que требует subjonctif."
+  - q: "Il est certain qu'ils ___ là. (факт)"
+    options: ["sont","soient"]
+    answer: 0
+    explain: "Уверенность передаёт indicatif."
+  - q: "Il est peu probable qu'ils ___ ça."
+    options: ["fassent","fasse"]
+    answer: 0
+    explain: "Peu probable обычно вводит subjonctif."

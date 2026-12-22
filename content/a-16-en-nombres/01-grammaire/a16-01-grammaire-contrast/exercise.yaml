@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il ___ veut deux. (из них)"
+    options: ["en","y"]
+    answer: 0
+    explain: "При количестве en заменяет существительное."
+  - q: "___ euros. (16)"
+    options: ["Seize","Soixante"]
+    answer: 0
+    explain: "Различай seize и soixante по написанию и значению."
+  - q: "___ places."
+    options: ["Vingt-deux","Vingt-deuxs"]
+    answer: 0
+    explain: "Числа от двадцати до шестидесяти девяти строим от названия десятка."
+  - q: "Nous ___ prêts."
+    options: ["sommes","êtes"]
+    answer: 0
+    explain: "У être разные основы для nous и vous."
+  - q: "Elle ___ son pull."
+    options: ["mets","met"]
+    answer: 1
+    explain: "В третьем лице единственного числа mettre теряет второе t и s."

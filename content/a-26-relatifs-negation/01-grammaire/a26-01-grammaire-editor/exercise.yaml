@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Le film qui tu regardes commence."
+    answers: ["Le film que tu regardes commence."]
+    explain: "Прямое дополнение выражает que."
+  - q: "Ils promètent de payer."
+    answers: ["Ils promettent de payer."]
+    explain: "Во множественном числе сохраняем двойное t."
+  - q: "Tu permet tout."
+    answers: ["Tu permets tout."]
+    explain: "У permettre с je и tu пишем -ts."
+  - q: "La fille que chante est ici."
+    answers: ["La fille qui chante est ici."]
+    explain: "Относительное подлежащее — qui."
+  - q: "Le bus que on attend arrive."
+    answers: ["Le bus qu'on attend arrive."]
+    explain: "Перед гласной que сокращаем."

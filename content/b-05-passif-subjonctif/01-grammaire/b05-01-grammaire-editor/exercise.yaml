@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il est suivi à Paul."
+    answers: ["Il est suivi par Paul."]
+    explain: "Исполнителя действия вводит par."
+  - q: "La porte a été ouvert."
+    answers: ["La porte a été ouverte."]
+    explain: "Согласуем пассивное причастие с женским подлежащим."
+  - q: "Ces fruits se mange crus."
+    answers: ["Ces fruits se mangent crus."]
+    explain: "В местоимённом пассиве глагол согласуется с предметом."
+  - q: "On ont ouvert les portes."
+    answers: ["On a ouvert les portes."]
+    explain: "Неопределённое on требует третьего лица единственного числа."
+  - q: "Les murs sont lavé."
+    answers: ["Les murs sont lavés."]
+    explain: "Мужской род во множественном числе получает s."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Bien que tu ___ raison, attends."
+    options: ["aies","as"]
+    answer: 0
+    explain: "Bien que и quoique требуют subjonctif."
+  - q: "___ tu fasses, préviens-moi. (что бы ни)"
+    options: ["Quoique","Quoi que"]
+    answer: 1
+    explain: "В значении «что бы ни» пишем два слова и ставим subjonctif."
+  - q: "___ que soient les raisons, écoute."
+    options: ["Quels","Quelles"]
+    answer: 1
+    explain: "Quel перед que согласуется с последующим подлежащим."
+  - q: "___ que tu ailles, écris."
+    options: ["Ou","Où"]
+    answer: 1
+    explain: "В уступке о месте où пишется с акцентом."
+  - q: "Si riche qu'il ___, il travaille."
+    options: ["sois","soit"]
+    answer: 1
+    explain: "В уступке si + признак + que возможен subjonctif."

@@ -3,6 +3,7 @@ title: "Qui / qu'est-ce qui, числа до 1000, -endre, voir"
 book: [1701, 1702, 1703, 1704]
 also: {book-grammar: [411, 1105, 1142]}
 sources:
+  - {title: "Lingolia · Phrase interrogative", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-phrase-interrogative/exercices"}
   - {title: "Tex's French Grammar — Interrogative pronouns", url: "https://www.laits.utexas.edu/tex/gr/int5.html"}
   - {title: "Tex's French Grammar — -re verbs (regular)", url: "https://www.laits.utexas.edu/tex/gr/vre1.html"}
   - {title: "Tex's French Grammar — boire, croire, voir", url: "https://www.laits.utexas.edu/tex/gr/virr9.html"}
@@ -154,4 +155,13 @@ explain: "У глаголов на *-endre, -ondre* в 3-м лице ед. ч. �
 ```
 
 ```exercise a17-traduction
+```
+
+```exercise a17-01-grammaire-contrast
+```
+
+```exercise a17-01-grammaire-recall
+```
+
+```exercise a17-01-grammaire-editor
 ```

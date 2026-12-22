@@ -3,6 +3,7 @@ title: "Je cherche quelqu'un qui puisse… — subjonctif в относител�
 book: [801, 805, 810]
 also: {book-grammar: [729, 726, 727]}
 sources:
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Subjunctive usage: doubt", url: "https://www.laits.utexas.edu/tex/gr/tas3b.html"}
   - {title: "Le Point du FLE — Subjonctif", url: "https://www.lepointdufle.net/p/subjonctif.htm"}
 ---
@@ -105,4 +106,13 @@ explain: "Отрицание существования (*il n'y a personne qui*
 ```
 
 ```exercise b08-relatives-traduction
+```
+
+```exercise b08-01-grammaire-contrast
+```
+
+```exercise b08-01-grammaire-recall
+```
+
+```exercise b08-01-grammaire-editor
 ```

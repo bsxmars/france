@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elle va ___ Lille. (в)"
+    answers: ["à"]
+    explain: "Перед названием города предлог à пишется с акцентом."
+  - q: "Le livre ___ Léa est ici. (чей, с de)"
+    answers: ["de"]
+    explain: "Принадлежность выражает de, перед гласной — d'."
+  - q: "Je ___ chez moi. (travailler)"
+    answers: ["travaille"]
+    explain: "После je у travailler окончание -e."
+  - q: "Il ___ chante pas. (отрицание)"
+    answers: ["ne"]
+    explain: "Перед согласной сохраняем ne."
+  - q: "Il ___écoute pas. (отрицание)"
+    answers: ["n'"]
+    explain: "Перед гласной или немым h пишем n'."

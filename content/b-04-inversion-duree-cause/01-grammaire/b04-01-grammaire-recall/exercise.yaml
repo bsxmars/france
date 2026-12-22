@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Luc ___ répondu ? (avoir, il, инверсия)"
+    answers: ["a-t-il"]
+    explain: "В сложной инверсии повторяем имя подходящим местоимением."
+  - q: "___ possible ? (être + ce, инверсия)"
+    answers: ["Est-ce"]
+    explain: "Инверсия с ce тоже пишется через дефис."
+  - q: "Où ___ ce soir ? (aller, vous, инверсия)"
+    answers: ["allez-vous"]
+    explain: "Инверсия требует дефиса."
+  - q: "___ demain ? (parler, futur, il, инверсия)"
+    answers: ["Parlera-t-il"]
+    explain: "После гласной перед il, elle или on вставляем -t-."
+  - q: "___ partir ? (devoir, on, инверсия)"
+    answers: ["Doit-on"]
+    explain: "После конечного t не вставляем ещё одно t."

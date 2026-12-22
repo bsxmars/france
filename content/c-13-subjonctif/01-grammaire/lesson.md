@@ -2,6 +2,7 @@
 title: "Présent и passé du subjonctif: формы без пробелов"
 book: [726, 727]
 sources:
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Regular subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas1.html"}
   - {title: "Tex's French Grammar — Irregular subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas2.html"}
   - {title: "Tex's French Grammar — Past subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas6.html"}
@@ -93,4 +94,13 @@ explain: "Passé du subjonctif: *que vous **soyez** venus*. У *être* в *vous*
 ```
 
 ```exercise c13-formes-error
+```
+
+```exercise c13-01-grammaire-contrast
+```
+
+```exercise c13-01-grammaire-recall
+```
+
+```exercise c13-01-grammaire-editor
 ```

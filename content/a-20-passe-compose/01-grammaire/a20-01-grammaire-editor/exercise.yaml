@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je ne pas ai entendu."
+    answers: ["Je n'ai pas entendu."]
+    explain: "В отрицании ne и pas окружают вспомогательный глагол."
+  - q: "Ils sont travaillé."
+    answers: ["Ils ont travaillé."]
+    explain: "Dormir, lire и travailler образуют passé composé с avoir."
+  - q: "Paul déjà a payé."
+    answers: ["Paul a déjà payé."]
+    explain: "Короткое déjà обычно ставим между вспомогательным и причастием."
+  - q: "Tu as danser ici."
+    answers: ["Tu as dansé ici."]
+    explain: "Причастие глагола на -er заканчивается на é."
+  - q: "Lucie est parti tôt."
+    answers: ["Lucie est partie tôt."]
+    explain: "С être причастие согласуется с подлежащим женского рода."

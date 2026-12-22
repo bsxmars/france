@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il annonça qu'il ___."
+    options: ["partirais","partirait"]
+    answer: 1
+    explain: "При подлежащем il или elle будущее из прошлого заканчивается на -ait."
+  - q: "Ils pensaient que nous ___ là."
+    options: ["serions","seriez"]
+    answer: 0
+    explain: "К ser- добавляем -ions или -iez."
+  - q: "J'___ répondre quand il partit."
+    options: ["allait","allais"]
+    answer: 1
+    explain: "Недавнее намерение в прошлом выражает aller в imparfait с инфинитивом."
+  - q: "Ils allaient ___."
+    options: ["conclu","conclure"]
+    answer: 1
+    explain: "После allait и allaient нужен инфинитив."
+  - q: "Il croyait que j'___ le temps."
+    options: ["aurait","aurais"]
+    answer: 1
+    explain: "Для je и tu берём основу aur- с окончанием -ais."

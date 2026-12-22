@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "De telles gestes rassurent."
+    answers: ["De tels gestes rassurent."]
+    explain: "Tel принимает род и число определяемого слова."
+  - q: "Certains erreurs persistent."
+    answers: ["Certaines erreurs persistent."]
+    explain: "Certain получает -es в женском множественном."
+  - q: "Divers solutions restent possibles."
+    answers: ["Diverses solutions restent possibles."]
+    explain: "Divers согласуется с существительным."
+  - q: "Un autres souci apparaît."
+    answers: ["Un autre souci apparaît."]
+    explain: "В единственном числе autre не получает s."
+  - q: "Ces autre faits comptent."
+    answers: ["Ces autres faits comptent."]
+    explain: "Во множественном числе пишем autres."

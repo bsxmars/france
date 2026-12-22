@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ce que me plaît, c'est le calme."
+    answers: ["Ce qui me plaît, c'est le calme."]
+    explain: "Ce qui служит подлежащим."
+  - q: "Si je viens, c'est parce que il insiste."
+    answers: ["Si je viens, c'est parce qu'il insiste."]
+    explain: "Причину вводит c'est parce que с элизией перед гласной."
+  - q: "C'est Paul qui je remercie."
+    answers: ["C'est Paul que je remercie."]
+    explain: "Для прямого дополнения ставим que."
+  - q: "C'est moi qui est responsable."
+    answers: ["C'est moi qui suis responsable."]
+    explain: "Лицо глагола определяется словом перед qui."
+  - q: "C'est toi que gagnes."
+    answers: ["C'est toi qui gagnes."]
+    explain: "Выделенное подлежащее присоединяем через qui."

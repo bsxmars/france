@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Une ___ méthode."
+    options: ["meilleure","plus bonne"]
+    answer: 0
+    explain: "Сравнительная степень bon имеет собственную основу."
+  - q: "Le ___ doute subsiste. (малейший)"
+    options: ["moindre","moindres"]
+    answer: 0
+    explain: "Moindre в переносном значении указывает на минимальную степень."
+  - q: "Une situation ___."
+    options: ["pire","plus pire"]
+    answer: 0
+    explain: "Pire уже выражает сравнение, plus избыточно."
+  - q: "Ce modèle est supérieur ___ celui-ci."
+    options: ["que","à"]
+    answer: 1
+    explain: "Прилагательные supérieur и inférieur требуют à."
+  - q: "Elle est aussi fiable ___ lui."
+    options: ["que","de"]
+    answer: 0
+    explain: "Равенство признаков передаёт aussi … que."

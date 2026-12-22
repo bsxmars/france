@@ -3,6 +3,8 @@ title: "Passé composé и место наречий"
 book: [2001, 2002]
 also: {book-grammar: [739, 1104]}
 sources:
+  - {title: "Lingolia · Place des adverbes", url: "https://francais.lingolia.com/fr/grammaire/les-adverbes/la-place-des-adverbes/exercices"}
+  - {title: "Lingolia · Passé composé", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-passe-compose/exercices"}
   - {title: "Tex's French Grammar — Passé composé with avoir", url: "https://www.laits.utexas.edu/tex/gr/tap2.html"}
   - {title: "Tex's French Grammar — Passé composé with être", url: "https://www.laits.utexas.edu/tex/gr/tap3.html"}
   - {title: "Tex's French Grammar — Placement of adverbs with the passé composé", url: "https://www.laits.utexas.edu/tex/gr/adv3.html"}
@@ -140,4 +142,13 @@ explain: "Местоимение — перед вспомогательным �
 ```
 
 ```exercise a20-pc-order
+```
+
+```exercise a20-01-grammaire-contrast
+```
+
+```exercise a20-01-grammaire-recall
+```
+
+```exercise a20-01-grammaire-editor
 ```

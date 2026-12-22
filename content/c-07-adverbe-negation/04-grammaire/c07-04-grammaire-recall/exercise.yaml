@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Je n'ose ___ (dire) cela."
+    answers: ["dire"]
+    explain: "Oser допускает книжное ne без pas перед инфинитивом."
+  - q: "Je crains qu'il ne ___ tard. (être)"
+    answers: ["soit"]
+    explain: "После craindre возможен ne explétif с subjonctif."
+  - q: "Avant ___elle ne sorte… (союз)"
+    answers: ["qu'"]
+    explain: "Перед il и elle союз que сокращается даже при факультативном ne."
+  - q: "Je ne veux ___ céder. (книжное отрицание на P, пять букв)"
+    answers: ["point"]
+    explain: "Книжное point заменяет pas и не меняется."
+  - q: "Je ne dors ___. (почти не)"
+    answers: ["guère"]
+    explain: "Guère означает «почти не» и не получает s."

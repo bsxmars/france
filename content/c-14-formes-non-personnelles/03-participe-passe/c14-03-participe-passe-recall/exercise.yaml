@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Les frais ___ (comprendre)."
+    answers: ["compris"]
+    explain: "После существительного причастие compris подчиняется обычному согласованию."
+  - q: "___ les circonstances, attendons. (vu, предлог)"
+    answers: ["Vu"]
+    explain: "В позиции предлога перед существительным vu неизменно."
+  - q: "___ la préface, tout est prêt. (excepté перед существительным)"
+    answers: ["Excepté"]
+    explain: "Перед группой существительного excepté выступает предлогом."
+  - q: "Une fois ___ (voter), la loi paraît."
+    answers: ["votée"]
+    explain: "Обособленное причастие согласуем с la loi."
+  - q: "Les pièces ___ (joindre) sont prêtes."
+    answers: ["jointes"]
+    explain: "После существительного joint согласуется с ним."

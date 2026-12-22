@@ -3,6 +3,7 @@ title: "Длительность: depuis, il y a, ça fait… que, pendant, en, 
 book: [402, 405, 410]
 also: {book-grammar: [704, 713]}
 sources:
+  - {title: "Lingolia · Prépositions", url: "https://francais.lingolia.com/fr/grammaire/les-prepositions/exercices"}
   - {title: "Tex's French Grammar — depuis vs. il y a … que, ça fait … que", url: "https://www.laits.utexas.edu/tex/gr/pred1.html"}
   - {title: "Tex's French Grammar — depuis with imperfect", url: "https://www.laits.utexas.edu/tex/gr/pred2.html"}
   - {title: "Tex's French Grammar — depuis, pendant, pour: 'for'", url: "https://www.laits.utexas.edu/tex/gr/prep1.html"}
@@ -100,4 +101,13 @@ explain: "Промежуток в начале + *que* → **Ça fait** (или 
 ```
 
 ```exercise b04-duree-traduction
+```
+
+```exercise b04-02-grammaire-contrast
+```
+
+```exercise b04-02-grammaire-recall
+```
+
+```exercise b04-02-grammaire-editor
 ```

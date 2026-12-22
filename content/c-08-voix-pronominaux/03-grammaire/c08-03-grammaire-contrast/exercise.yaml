@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elles se sont ___ hier."
+    options: ["vu","vues"]
+    answer: 1
+    explain: "Взаимное se служит прямым дополнением, поэтому причастие согласуется."
+  - q: "Elles se sont ___ en silence."
+    options: ["souries","souri"]
+    answer: 1
+    explain: "Sourire, parler и nuire управляют à, поэтому se косвенное."
+  - q: "Elle s'est ___ le bras."
+    options: ["cassée","cassé"]
+    answer: 1
+    explain: "Прямое дополнение следует за причастием, se косвенное."
+  - q: "Les lettres qu'elles se sont ___ restent."
+    options: ["écrit","écrites"]
+    answer: 1
+    explain: "Предшествующее прямое дополнение вызывает согласование независимо от se."
+  - q: "Elles se sont ___ compte du coût."
+    options: ["rendu","rendues"]
+    answer: 0
+    explain: "В se rendre compte объект compte идёт после причастия."

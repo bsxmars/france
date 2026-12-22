@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "C'est toi qui ___ gagné. (avoir)"
+    answers: ["as"]
+    explain: "Лицо глагола определяется словом перед qui."
+  - q: "Ce ___ manque, c'est du temps. (связка)"
+    answers: ["qui"]
+    explain: "Ce qui служит подлежащим."
+  - q: "C'est vous ___ je cherche. (связка)"
+    answers: ["que"]
+    explain: "Для прямого дополнения ставим que."
+  - q: "Si je pars, c'est ___ je dois travailler. (потому что)"
+    answers: ["parce que"]
+    explain: "Причину вводит c'est parce que с элизией перед гласной."
+  - q: "C'est Marc ___ décide. (связка)"
+    answers: ["qui"]
+    explain: "Выделенное подлежащее присоединяем через qui."

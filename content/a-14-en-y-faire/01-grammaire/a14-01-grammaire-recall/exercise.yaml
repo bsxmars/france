@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "De là ? Il ___ revient. (оттуда)"
+    answers: ["en"]
+    explain: "Группа с de заменяется на en."
+  - q: "___ arrive-t-il ? (когда)"
+    answers: ["Quand"]
+    explain: "Вопрос о времени пишется quand."
+  - q: "Ils ___ du vélo. (faire)"
+    answers: ["font"]
+    explain: "У faire различаем формы faisons и font."
+  - q: "Au parc ? On ___ va. (туда)"
+    answers: ["y"]
+    explain: "Место с à заменяем на y."
+  - q: "___ vas-tu ? (как)"
+    answers: ["Comment"]
+    explain: "О способе или состоянии спрашиваем через comment."

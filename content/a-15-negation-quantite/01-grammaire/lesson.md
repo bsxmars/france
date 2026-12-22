@@ -3,6 +3,7 @@ title: "Cela; de после отрицания и количества; combien;
 book: [1501, 1502, 1503, 1504, 1505]
 also: {book-grammar: [204, 409, 1104]}
 sources:
+  - {title: "Lingolia · Avoir/Être", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/avoir-etre/exercices"}
   - {title: "Tex's French Grammar — Indefinite articles", url: "https://www.laits.utexas.edu/tex/gr/det4.html"}
   - {title: "Tex's French Grammar — Expressions of quantity", url: "https://www.laits.utexas.edu/tex/gr/det8.html"}
   - {title: "Tex's French Grammar — avoir", url: "https://www.laits.utexas.edu/tex/gr/virr2.html"}
@@ -132,4 +133,13 @@ explain: "С глаголом *aimer* мы говорим о сыре вообщ
 ```
 
 ```exercise a15-traduction
+```
+
+```exercise a15-01-grammaire-contrast
+```
+
+```exercise a15-01-grammaire-recall
+```
+
+```exercise a15-01-grammaire-editor
 ```

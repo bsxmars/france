@@ -3,6 +3,8 @@ title: "Ce sont, on, présent и императив глаголов на -er"
 book: [1101, 1102, 1103, 1104]
 also: {book-grammar: [1101, 704, 721, 412]}
 sources:
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
+  - {title: "Lingolia · Impératif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/imperatif/exercices"}
   - {title: "Tex's French Grammar — -er verbs (regular)", url: "https://www.laits.utexas.edu/tex/gr/ver1.html"}
   - {title: "Tex's French Grammar — Imperative mood", url: "https://www.laits.utexas.edu/tex/gr/tai1.html"}
   - {title: "Tex's French Grammar — Subject pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro2.html"}
@@ -122,4 +124,13 @@ explain: "Глагол кончается на гласную *-e*, местои
 ```
 
 ```exercise a11-error
+```
+
+```exercise a11-01-grammaire-contrast
+```
+
+```exercise a11-01-grammaire-recall
+```
+
+```exercise a11-01-grammaire-editor
 ```

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Leur livres sont chers."
+    answers: ["Leurs livres sont chers."]
+    explain: "Перед множественным числом пишем leurs."
+  - q: "Leurs père travaille."
+    answers: ["Leur père travaille."]
+    explain: "У нескольких владельцев один предмет — leur."
+  - q: "Ce arbre est haut."
+    answers: ["Cet arbre est haut."]
+    explain: "В мужском роде перед гласной и немым h нужно cet."
+  - q: "Notre amis dansent."
+    answers: ["Nos amis dansent."]
+    explain: "Nos относится к нескольким предметам."
+  - q: "Nos train part."
+    answers: ["Notre train part."]
+    explain: "Notre определяет один предмет."

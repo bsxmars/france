@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il écrit couremment."
+    answers: ["Il écrit couramment."]
+    explain: "У courant меняем -ant на -amment."
+  - q: "Ils protestent bruyemment."
+    answers: ["Ils protestent bruyamment."]
+    explain: "Bruyant даёт bruyamment с a и двойным m."
+  - q: "Elle est vraiement douée."
+    answers: ["Elle est vraiment douée."]
+    explain: "После гласной в vrai сразу добавляем -ment."
+  - q: "Il conduit prudamment."
+    answers: ["Il conduit prudemment."]
+    explain: "От prudent образуем prudemment через -emment."
+  - q: "Il sourit gentillement."
+    answers: ["Il sourit gentiment."]
+    explain: "Особая форма от gentil теряет l."

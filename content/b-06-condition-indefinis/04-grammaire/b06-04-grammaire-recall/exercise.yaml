@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Cette salle, il l'a ___ (louer)."
+    answers: ["louée"]
+    explain: "Перед avoir местоимение l' здесь заменяет женское существительное."
+  - q: "Les murs que j'ai ___ (peindre)."
+    answers: ["peints"]
+    explain: "Прямое дополнение мужского множественного перед avoir требует s."
+  - q: "Les photos qu'il a ___ (prendre)."
+    answers: ["prises"]
+    explain: "Que перед avoir переносит женское множественное на причастие."
+  - q: "Les filles à qui j'ai ___ (écrire)."
+    answers: ["écrit"]
+    explain: "Косвенное дополнение с à не влияет на причастие."
+  - q: "Elle a ___ trois pages. (lire)"
+    answers: ["lu"]
+    explain: "Прямое дополнение после глагола не вызывает согласования."

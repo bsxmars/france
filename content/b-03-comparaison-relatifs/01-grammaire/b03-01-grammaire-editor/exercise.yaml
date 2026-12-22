@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle a autant du patience que moi."
+    answers: ["Elle a autant de patience que moi."]
+    explain: "Перед существительным количество вводим через de."
+  - q: "Il est aussi rapide qui sa sœur."
+    answers: ["Il est aussi rapide que sa sœur."]
+    explain: "Равенство признаков передаёт aussi … que."
+  - q: "Les rues le plus calmes sont ici."
+    answers: ["Les rues les plus calmes sont ici."]
+    explain: "В превосходной степени прилагательного артикль согласуется с предметом, plus неизменно."
+  - q: "Elle court plus bien que lui."
+    answers: ["Elle court mieux que lui."]
+    explain: "Сравнение действия требует наречия mieux."
+  - q: "Cette soupe est plus bonne que la mienne."
+    answers: ["Cette soupe est meilleure que la mienne."]
+    explain: "Сравнивая качество предмета, согласуем meilleur с ним."

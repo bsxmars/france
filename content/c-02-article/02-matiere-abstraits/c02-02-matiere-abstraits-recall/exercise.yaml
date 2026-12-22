@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il n'a plus ___ patience. (ни капли)"
+    answers: ["de"]
+    explain: "При полном отрицании частичный артикль меняется на de с возможной элизией."
+  - q: "Il montre ___enthousiasme. (частичный)"
+    answers: ["de l'"]
+    explain: "Перед гласной нужен частичный de l'."
+  - q: "Elle montre ___ talent. (частичный)"
+    answers: ["du"]
+    explain: "Неопределённое количество мужского неисчисляемого обозначает du."
+  - q: "Il montre ___ patience. (частичный)"
+    answers: ["de la"]
+    explain: "Перед женским родом на согласную ставим de la."
+  - q: "Un soupçon ___ cannelle. (количество)"
+    answers: ["de"]
+    explain: "После единицы количества перед веществом употребляем de."

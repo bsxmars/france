@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Le seul film qui je connaisse est court."
+    answers: ["Le seul film que je connaisse est court."]
+    explain: "При подлежащем je или tu прямое дополнение выражается через que."
+  - q: "Moins long qui prévu !"
+    answers: ["Moins long que prévu !"]
+    explain: "Второй член сравнения вводит que."
+  - q: "Il a plus du votes que moi."
+    answers: ["Il a plus de votes que moi."]
+    explain: "Количество существительных сравниваем с помощью de."
+  - q: "Je préfère que tu es prêt."
+    answers: ["Je préfère que tu sois prêt."]
+    explain: "Предпочтение требует subjonctif."
+  - q: "Plutôt qui de rire, aide-moi."
+    answers: ["Plutôt que de rire, aide-moi."]
+    explain: "Альтернативу с инфинитивом можно ввести через plutôt que de."

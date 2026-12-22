@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ météo change. (опред.)"
+    answers: ["La"]
+    explain: "Peau, météo и photo относятся к женскому роду."
+  - q: "___ poste proposé. (должность, опред.)"
+    answers: ["Le"]
+    explain: "Должность — le poste, почта — la poste."
+  - q: "___ lycée ferme. (опред.)"
+    answers: ["Le"]
+    explain: "Конечное -ée не мешает этим словам быть мужского рода."
+  - q: "___ mémoire universitaire. (неопред.)"
+    answers: ["Un"]
+    explain: "La mémoire — память, un mémoire — письменная работа."
+  - q: "___ tour mesure cent mètres. (башня, опред.)"
+    answers: ["La"]
+    explain: "В значении «башня» tour женского рода."

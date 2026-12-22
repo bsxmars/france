@@ -96,3 +96,12 @@ explain: "*Ne… pas que* = «не только»."
 
 ```exercise c07-restriction-traduction
 ```
+
+```exercise c07-05-grammaire-contrast
+```
+
+```exercise c07-05-grammaire-recall
+```
+
+```exercise c07-05-grammaire-editor
+```

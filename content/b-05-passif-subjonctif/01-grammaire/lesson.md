@@ -3,6 +3,7 @@ title: "Пассив и его заменители: выдвинуть нужн
 book: [501, 505, 510]
 also: {book-grammar: [702, 703, 742]}
 sources:
+  - {title: "Lingolia · Passif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/passif/exercices"}
   - {title: "Tex's French Grammar — Active voice vs. passive voice", url: "https://www.laits.utexas.edu/tex/gr/tav1.html"}
   - {title: "Tex's French Grammar — Causative faire", url: "https://www.laits.utexas.edu/tex/gr/virr7.html"}
   - {title: "Le Point du FLE — Passif, actif", url: "https://www.lepointdufle.net/p/passif.htm"}
@@ -121,4 +122,13 @@ explain: "*Couvrir* описывает состояние → **de**, а нео�
 ```
 
 ```exercise b05-passif-traduction
+```
+
+```exercise b05-01-grammaire-contrast
+```
+
+```exercise b05-01-grammaire-recall
+```
+
+```exercise b05-01-grammaire-editor
 ```

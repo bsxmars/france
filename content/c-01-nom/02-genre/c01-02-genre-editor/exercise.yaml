@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Un mémoire étonnante !"
+    answers: ["Une mémoire étonnante !"]
+    explain: "La mémoire — память, un mémoire — письменная работа."
+  - q: "Le tour médiévale est haute."
+    answers: ["La tour médiévale est haute."]
+    explain: "В значении «башня» tour женского рода."
+  - q: "La trophée est lourd."
+    answers: ["Le trophée est lourd."]
+    explain: "Конечное -ée не мешает этим словам быть мужского рода."
+  - q: "Le photo est nette."
+    answers: ["La photo est nette."]
+    explain: "Peau, météo и photo относятся к женскому роду."
+  - q: "La poste est supprimé."
+    answers: ["Le poste est supprimé."]
+    explain: "Должность — le poste, почта — la poste."

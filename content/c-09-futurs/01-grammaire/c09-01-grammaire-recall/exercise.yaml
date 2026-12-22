@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Je vous ___ (prier, présent) de patienter."
+    answers: ["prie"]
+    explain: "В речевой формуле глагол согласуется с je, vous здесь дополнение."
+  - q: "Il ___ (vivre, présent) ici depuis juin."
+    answers: ["vit"]
+    explain: "Продолжающееся состояние с depuis допускает présent."
+  - q: "L'eau ___ (geler, présent) à zéro degré."
+    answers: ["gèle"]
+    explain: "Общую закономерность выражает présent."
+  - q: "En 1804, il ___ empereur. (devenir, présent historique)"
+    answers: ["devient"]
+    explain: "Историческое настоящее сохраняет обычные окончания présent."
+  - q: "Ce soir, nous ___ (partir, présent)."
+    answers: ["partons"]
+    explain: "Настоящее может обозначать запланированное будущее."

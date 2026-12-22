@@ -2,6 +2,7 @@
 title: "Bel, nouvel, vieil; множественное число и трудные случаи согласования"
 book: [303, 304]
 sources:
+  - {title: "Lingolia · Terminaisons de l’adjectif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/les-terminaisons-de-ladjectif/exercices"}
   - {title: "Tex's French Grammar — Irregular adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj4.html"}
   - {title: "Tex's French Grammar — Adjectives: formation and placement", url: "https://www.laits.utexas.edu/tex/gr/adj2.html"}
   - {title: "Le Point du FLE — Les adjectifs", url: "https://www.lepointdufle.net/p/adjectifs.htm"}
@@ -92,4 +93,13 @@ explain: "*Naval* — исключение: мн. ч. ***navals***."
 ```
 
 ```exercise c03-accord-error
+```
+
+```exercise c03-02-masculin-pluriel-contrast
+```
+
+```exercise c03-02-masculin-pluriel-recall
+```
+
+```exercise c03-02-masculin-pluriel-editor
 ```

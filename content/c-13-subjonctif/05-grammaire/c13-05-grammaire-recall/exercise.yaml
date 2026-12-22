@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ tu dises, je reste. (что бы ни)"
+    answers: ["Quoi que"]
+    explain: "В значении «что бы ни» пишем два слова и ставим subjonctif."
+  - q: "___ qu'il soit, il appelle. (где бы ни)"
+    answers: ["Où"]
+    explain: "В уступке о месте où пишется с акцентом."
+  - q: "Si fort que tu ___, écoute. (être, subjonctif)"
+    answers: ["sois"]
+    explain: "В уступке si + признак + que возможен subjonctif."
+  - q: "___ que soit la cause. (quel)"
+    answers: ["Quelle"]
+    explain: "Quel перед que согласуется с последующим подлежащим."
+  - q: "Quoiqu'il ___ peur, il entre. (avoir)"
+    answers: ["ait"]
+    explain: "Bien que и quoique требуют subjonctif."

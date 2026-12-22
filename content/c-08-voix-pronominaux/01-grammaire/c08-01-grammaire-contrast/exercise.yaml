@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elle ___ sorti les dossiers."
+    options: ["est","a"]
+    answer: 1
+    explain: "С прямым дополнением эти глаголы берут avoir."
+  - q: "Elle ___ sortie tôt."
+    options: ["est","a"]
+    answer: 0
+    explain: "Непереходные sortir, partir и rentrer здесь требуют être."
+  - q: "Nous ___ voyagé."
+    options: ["sommes","avons"]
+    answer: 1
+    explain: "Само движение не определяет выбор être, эти глаголы требуют avoir."
+  - q: "Il a ___ à Paul."
+    options: ["répondu","répondit"]
+    answer: 0
+    explain: "Косвенное дополнение с à не вызывает согласования причастия."
+  - q: "Elle ___ devenue juge."
+    options: ["a","est"]
+    answer: 1
+    explain: "Devenir и rester образуют passé composé с être."

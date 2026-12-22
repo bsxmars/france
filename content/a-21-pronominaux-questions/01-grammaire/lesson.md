@@ -3,6 +3,8 @@ title: "Местоименные глаголы в passé composé; вопрос
 book: [2101, 2104, 2105]
 also: {book-grammar: [703, 411]}
 sources:
+  - {title: "Lingolia · Verbes pronominaux", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/verbes-pronominaux/exercices"}
+  - {title: "Lingolia · Passé composé", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-passe-compose/exercices"}
   - {title: "Tex's French Grammar — Passé composé of pronominal verbs", url: "https://www.laits.utexas.edu/tex/gr/tap4.html"}
   - {title: "Tex's French Grammar — Interrogative pronouns", url: "https://www.laits.utexas.edu/tex/gr/int5.html"}
 ---
@@ -118,4 +120,13 @@ explain: "*Penser **à*** + предмет → предлог + **quoi**: *À qu
 ```
 
 ```exercise a21-traduction
+```
+
+```exercise a21-01-grammaire-contrast
+```
+
+```exercise a21-01-grammaire-recall
+```
+
+```exercise a21-01-grammaire-editor
 ```

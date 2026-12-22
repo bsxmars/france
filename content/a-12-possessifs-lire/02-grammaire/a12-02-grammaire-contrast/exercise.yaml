@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Tu ___ vite."
+    options: ["lis","lit"]
+    answer: 0
+    explain: "У lire с je и tu окончание -s."
+  - q: "Nous ___ peu."
+    options: ["lisons","lissons"]
+    answer: 0
+    explain: "Основа множественного числа lire — lis-."
+  - q: "Vous ___ souvent."
+    options: ["écrivez","écritez"]
+    answer: 0
+    explain: "Во множественном числе écrire появляется v."
+  - q: "Ils ___ rarement."
+    options: ["écrient","écrivent"]
+    answer: 1
+    explain: "В форме écrivent сохраняем v и окончание -ent."
+  - q: "Elle ___ à Luc."
+    options: ["écris","écrit"]
+    answer: 1
+    explain: "У écrire в третьем лице единственного числа пишем t."

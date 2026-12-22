@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je cherche quelqu'un qui ___ coder. (subjonctif)"
+    options: ["sait","sache"]
+    answer: 1
+    explain: "Неопределённый искомый объект допускает subjonctif от savoir."
+  - q: "Il nous faut un lieu qui ___ calme. (subjonctif)"
+    options: ["est","soit"]
+    answer: 1
+    explain: "Для желаемого свойства используем soit."
+  - q: "Je cherche un outil qui ___ aider. (subjonctif)"
+    options: ["puisse","peut"]
+    answer: 0
+    explain: "У pouvoir в subjonctif основа puiss-."
+  - q: "Je connais un club qui ___ ça. (факт)"
+    options: ["fasse","fait"]
+    answer: 1
+    explain: "Когда известен конкретный объект, уместен indicatif."
+  - q: "Il nous faut des gens qui ___ du temps."
+    options: ["aient","ait"]
+    answer: 0
+    explain: "Множественный антецедент требует aient."

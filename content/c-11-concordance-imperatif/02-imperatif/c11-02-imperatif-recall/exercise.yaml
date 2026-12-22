@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ rentrés avant dix heures ! (être, vous, приказ)"
+    answers: ["Soyez"]
+    explain: "Прошедший императив требует императива вспомогательного и причастия."
+  - q: "___ attendre. (savoir, vous, impératif)"
+    answers: ["Sachez"]
+    explain: "В императиве savoir имеет основу sach-."
+  - q: "___ patients ! (être, impératif)"
+    answers: ["Soyez"]
+    explain: "У être в императиве формы sois, soyons и soyez."
+  - q: "___ patience ! (avoir, vous, impératif)"
+    answers: ["Ayez"]
+    explain: "В команде на ты у avoir пишем aie."
+  - q: "___ signer ici. (vouloir, vous, вежливая формула)"
+    answers: ["Veuillez"]
+    explain: "Формальную просьбу вводит veuillez с инфинитивом."

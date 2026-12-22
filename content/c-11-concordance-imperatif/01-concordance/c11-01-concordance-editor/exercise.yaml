@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle disait qu'il avais signé."
+    answers: ["Elle disait qu'il avait signé."]
+    explain: "Более ранний факт выражаем через plus-que-parfait."
+  - q: "On croyait qu'ils aurait signé avant nous."
+    answers: ["On croyait qu'ils auraient signé avant nous."]
+    explain: "Завершённое будущее в прошлом требует conditionnel passé."
+  - q: "Elle promit qu'elle écrirais vite."
+    answers: ["Elle promit qu'elle écrirait vite."]
+    explain: "Будущее после прошедшего передаёт conditionnel présent."
+  - q: "Il disait que tu était libre."
+    answers: ["Il disait que tu étais libre."]
+    explain: "Одновременность с прошлым передаёт imparfait."
+  - q: "Il dit qu'il sais lire."
+    answers: ["Il dit qu'il sait lire."]
+    explain: "При одновременности с настоящим берём présent."

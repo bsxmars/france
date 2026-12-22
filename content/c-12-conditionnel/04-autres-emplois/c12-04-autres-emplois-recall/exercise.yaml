@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___-vous préciser ? (pouvoir, conditionnel)"
+    answers: ["Pourriez"]
+    explain: "Вежливый вопрос использует conditionnel с инверсией."
+  - q: "On ___ un château. (dire, conditionnel)"
+    answers: ["dirait"]
+    explain: "On dirait передаёт впечатление."
+  - q: "Ils ___ démissionné. (avoir, conditionnel)"
+    answers: ["auraient"]
+    explain: "Неподтверждённое событие прошлого допускает conditionnel passé."
+  - q: "Tu ___ essayer ? (aimer, conditionnel)"
+    answers: ["aimerais"]
+    explain: "Желание в первом и втором лице имеет окончание -ais."
+  - q: "Ils ___ en route. (être, слух, conditionnel)"
+    answers: ["seraient"]
+    explain: "Непроверенные сведения можно передать через conditionnel."

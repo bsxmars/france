@@ -74,3 +74,12 @@ explain: "Перед существительным нужен предлог; �
 
 ```exercise b04-cause-transform
 ```
+
+```exercise b04-03-grammaire-contrast
+```
+
+```exercise b04-03-grammaire-recall
+```
+
+```exercise b04-03-grammaire-editor
+```

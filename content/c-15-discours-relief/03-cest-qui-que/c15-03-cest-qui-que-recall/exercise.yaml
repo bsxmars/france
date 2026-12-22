@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "C'est demain ___ tout commence. (связка)"
+    answers: ["que"]
+    explain: "Выделенное обстоятельство присоединяем через que."
+  - q: "C'est à toi ___ je parle. (связка)"
+    answers: ["que"]
+    explain: "Выделяем дополнение вместе с предлогом, затем ставим que."
+  - q: "C'est vous qui ___ raison. (avoir)"
+    answers: ["avez"]
+    explain: "После qui ориентируемся на лицо выделенного подлежащего."
+  - q: "Ce sont elles ___ répondent. (связка)"
+    answers: ["qui"]
+    explain: "Подлежащее присоединяем через qui с глаголом во множественном числе."
+  - q: "C'est moi qui ___ prêt. (être)"
+    answers: ["suis"]
+    explain: "За toi следует второе лицо, за moi первое."

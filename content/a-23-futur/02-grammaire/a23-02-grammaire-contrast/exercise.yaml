@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ pas prêt ?"
+    options: ["Ne est-il","N'est-il"]
+    answer: 1
+    explain: "Перед est форма ne сокращается."
+  - q: "Tu ne viens pas ? ___, je viens !"
+    options: ["Non","Si"]
+    answer: 1
+    explain: "Возражение на отрицательный вопрос вводим через si."
+  - q: "___ les nuits."
+    options: ["Toutes","Tous"]
+    answer: 0
+    explain: "Перед женским множественным ставим toutes."
+  - q: "Vous ___ oui ?"
+    options: ["disez","dites"]
+    answer: 1
+    explain: "У dire особая форма dites."
+  - q: "Ils ___ non."
+    options: ["disent","ditent"]
+    answer: 0
+    explain: "В третьем лице множественного числа основа dis-."

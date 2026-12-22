@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Dis-___ vite ! (это мне)"
+    answers: ["le-moi"]
+    explain: "Утвердительный императив ставит le перед moi."
+  - q: "Je ___ réponds. (ей)"
+    answers: ["lui"]
+    explain: "Téléphoner и répondre требуют косвенного дополнения с à."
+  - q: "Je ___ fais écrire un mot. (ей)"
+    answers: ["lui"]
+    explain: "Если у инфинитива уже есть объект, исполнителя можно выразить через lui или leur."
+  - q: "Je ___ félicite. (её)"
+    answers: ["la"]
+    explain: "Remercier и féliciter управляют прямым дополнением."
+  - q: "Je ___ entrer. (её, faire, présent)"
+    answers: ["la fais"]
+    explain: "В каузативе без другого дополнения местоимение предшествует faire."

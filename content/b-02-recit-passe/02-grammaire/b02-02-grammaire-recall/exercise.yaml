@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Après ___ partis, ils ont écrit. (вспомогательный)"
+    answers: ["être"]
+    explain: "У venir, partir и rentrer без дополнения нужен être."
+  - q: "Elle ___ fini. (avoir, imparfait + déjà)"
+    answers: ["avait déjà"]
+    explain: "Déjà неизменно и обычно следует за вспомогательным."
+  - q: "Elles ___ gagné. (avoir, imparfait)"
+    answers: ["avaient"]
+    explain: "Для plus-que-parfait выбираем форму imparfait по подлежащему."
+  - q: "Après ___ signé, elle sort. (вспомогательный)"
+    answers: ["avoir"]
+    explain: "У переходных lire и signer и у manger инфинитив прошедшего строим с avoir."
+  - q: "Ils venaient ___ finir. (только что)"
+    answers: ["de"]
+    explain: "Venir de в imparfait обозначает недавнее прошлое относительно прошлого."

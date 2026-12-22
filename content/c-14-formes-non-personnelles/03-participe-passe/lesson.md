@@ -81,3 +81,12 @@ explain: "Переходный глагол, предмет испытывает
 
 ```exercise c14-present-passe-choice
 ```
+
+```exercise c14-03-participe-passe-contrast
+```
+
+```exercise c14-03-participe-passe-recall
+```
+
+```exercise c14-03-participe-passe-editor
+```

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il disait qu'ils seraient ___ (arriver)."
+    answers: ["arrivés"]
+    explain: "С serait или seraient согласуем причастие с подлежащим."
+  - q: "Quand tu ___ fini, appelle. (avoir, futur)"
+    answers: ["auras"]
+    explain: "Будущее завершённое действие требует вспомогательного в futur simple."
+  - q: "Ils seront ___ (partir) avant lui."
+    answers: ["partis"]
+    explain: "В futur antérieur с être сохраняем согласование."
+  - q: "Elle aura ___ (perdre) sa clé. (догадка)"
+    answers: ["perdu"]
+    explain: "Futur antérieur может выражать предположение о прошлом."
+  - q: "Elle croyait qu'il ___ déjà signé. (avoir, conditionnel)"
+    answers: ["aurait"]
+    explain: "Завершённость к будущей точке прошлого передаём через aurait и причастие."

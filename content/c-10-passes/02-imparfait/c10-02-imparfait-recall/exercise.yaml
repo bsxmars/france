@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Vous ___ (étudier, imparfait) le droit."
+    answers: ["étudiiez"]
+    explain: "Основа étudi- перед -ions и -iez даёт два i."
+  - q: "Vous ___ (lancer, imparfait) le jeu."
+    answers: ["lanciez"]
+    explain: "У lancer перед a нужна ç, перед i достаточно c."
+  - q: "Je ___ vous voir. (souhaiter, imparfait)"
+    answers: ["souhaitais"]
+    explain: "Imparfait первого лица на -ais смягчает просьбу."
+  - q: "Si on ___ un taxi ? (prendre, предложение)"
+    answers: ["prenait"]
+    explain: "Мягкое предложение после si on допускает imparfait."
+  - q: "Nous ___ (manger, imparfait) tôt."
+    answers: ["mangions"]
+    explain: "У manger перед a сохраняем e, перед i оно излишне."

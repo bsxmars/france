@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "S'ils ___ venus, on aurait ri. (être, imparfait)"
+    answers: ["étaient"]
+    explain: "В условии с глаголами движения вспомогательный être ставим в imparfait."
+  - q: "Si tu ___ lu, tu aurais compris. (avoir, imparfait)"
+    answers: ["avais"]
+    explain: "В условии о несбывшемся прошлом после si нужен plus-que-parfait."
+  - q: "J'___ accepté si j'avais su. (avoir, conditionnel présent)"
+    answers: ["aurais"]
+    explain: "В результате с je вспомогательный avoir даёт aurais."
+  - q: "Léa serait ___ (partir) sans lui."
+    answers: ["partie"]
+    explain: "С serait причастие согласуем с подлежащим."
+  - q: "Nous ___ voté. (avoir, conditionnel présent)"
+    answers: ["aurions"]
+    explain: "После nous в conditionnel пишем -ions."

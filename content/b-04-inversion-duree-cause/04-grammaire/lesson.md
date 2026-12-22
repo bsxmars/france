@@ -77,3 +77,12 @@ explain: "Реальное следствие после главного → **
 
 ```exercise b04-cause-consequence-error
 ```
+
+```exercise b04-04-grammaire-contrast
+```
+
+```exercise b04-04-grammaire-recall
+```
+
+```exercise b04-04-grammaire-editor
+```

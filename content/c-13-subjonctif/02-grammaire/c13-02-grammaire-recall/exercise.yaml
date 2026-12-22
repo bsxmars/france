@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Je suis heureuse qu'il ___ libre. (être)"
+    answers: ["soit"]
+    explain: "Выражение эмоции требует subjonctif."
+  - q: "Il vaut mieux que tu ___ tôt. (partir)"
+    answers: ["partes"]
+    explain: "После оценки il vaut mieux que нужен subjonctif."
+  - q: "Il est essentiel que vous ___ le choix. (avoir)"
+    answers: ["ayez"]
+    explain: "Необходимость выражаем через ayons и ayez."
+  - q: "Je doute qu'ils ___ partir. (pouvoir, subjonctif)"
+    answers: ["puissent"]
+    explain: "Сомнение сочетается с основой puiss-."
+  - q: "J'exige que tu ___ vite. (répondre)"
+    answers: ["répondes"]
+    explain: "Требование с другим субъектом вводит subjonctif."

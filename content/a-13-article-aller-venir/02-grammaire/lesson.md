@@ -3,6 +3,7 @@ title: "Aller и глаголы типа venir"
 book: [1303, 1304]
 also: {book-grammar: [1114, 1113, 707]}
 sources:
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
   - {title: "Tex's French Grammar — aller", url: "https://www.laits.utexas.edu/tex/gr/virr4.html"}
   - {title: "Tex's French Grammar — venir", url: "https://www.laits.utexas.edu/tex/gr/virr8.html"}
   - {title: "Le Point du FLE — Le présent", url: "https://www.lepointdufle.net/p/present.htm"}
@@ -102,4 +103,13 @@ explain: "Движение к тому, кто зовёт, — **venir**: *Je vi
 ```
 
 ```exercise a13-phrase-order
+```
+
+```exercise a13-02-grammaire-contrast
+```
+
+```exercise a13-02-grammaire-recall
+```
+
+```exercise a13-02-grammaire-editor
 ```

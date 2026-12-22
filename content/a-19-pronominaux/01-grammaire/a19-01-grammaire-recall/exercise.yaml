@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Vous ___ reposez. (se reposer)"
+    answers: ["vous"]
+    explain: "При nous и vous повторяем соответствующее местоимение."
+  - q: "Nous ___ ici. (commencer)"
+    answers: ["commençons"]
+    explain: "Перед -ons нужна ç для звука [с]."
+  - q: "Elles ___ un taxi. (prendre)"
+    answers: ["prennent"]
+    explain: "В третьем лице множественного числа prendre удваивает n."
+  - q: "Nous ___ dehors. (manger)"
+    answers: ["mangeons"]
+    explain: "Перед -ons буква e сохраняет мягкое g."
+  - q: "Il ___ lave. (se laver)"
+    answers: ["se"]
+    explain: "Возвратное местоимение согласуется с подлежащим."

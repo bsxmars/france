@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "La plupart de les votes comptent."
+    answers: ["La plupart des votes comptent."]
+    explain: "С определённым множеством de и les дают des."
+  - q: "Beaucoup de élèves réussissent."
+    answers: ["Beaucoup d'élèves réussissent."]
+    explain: "После количества в общем значении ставим de или d'."
+  - q: "Du belles idées émergent."
+    answers: ["De belles idées émergent."]
+    explain: "Перед прилагательным во множественном числе в письменной норме ставим de."
+  - q: "Il dépend de le ministère."
+    answers: ["Il dépend du ministère."]
+    explain: "При управлении с de определённый артикль сохраняется в форме du."
+  - q: "Bien de les détails manquent."
+    answers: ["Bien des détails manquent."]
+    explain: "В значении «многие» закрепилось bien des."

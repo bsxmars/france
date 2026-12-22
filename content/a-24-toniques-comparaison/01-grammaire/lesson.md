@@ -3,6 +3,8 @@ title: "Moi, toi, lui…; plus… que, le plus…; de belles fleurs"
 book: [2401, 2402, 2403]
 also: {book-grammar: [403, 305, 204]}
 sources:
+  - {title: "Lingolia · Comparatif et superlatif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/le-comparatif-et-le-superlatif/exercices"}
+  - {title: "Lingolia · Pronoms personnels", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels/exercices"}
   - {title: "Tex's French Grammar — Disjunctive pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro4.html"}
   - {title: "Tex's French Grammar — Comparison of adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj6.html"}
   - {title: "Tex's French Grammar — Superlative of adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj7.html"}
@@ -127,4 +129,13 @@ explain: "Превосходная степень от *bon* — **le meilleur**
 ```
 
 ```exercise a24-grammaire-error
+```
+
+```exercise a24-01-grammaire-contrast
+```
+
+```exercise a24-01-grammaire-recall
+```
+
+```exercise a24-01-grammaire-editor
 ```

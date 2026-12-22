@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Vous ___ vite."
+    options: ["parlez","parler"]
+    answer: 0
+    explain: "С vous глаголы на -er получают -ez."
+  - q: "Vous ___ ici ?"
+    options: ["êtez","êtes"]
+    answer: 1
+    explain: "У être форма vous êtes с акцентом."
+  - q: "___ est le port ?"
+    options: ["Où","Ou"]
+    answer: 0
+    explain: "Вопрос о месте требует où с акцентом."
+  - q: "___ à pied ?"
+    options: ["Allez-vous","Allez vous"]
+    answer: 0
+    explain: "При инверсии перед vous нужен дефис."
+  - q: "Vous ___ quoi ?"
+    options: ["faites","faisez"]
+    answer: 0
+    explain: "У faire особая форма faites."

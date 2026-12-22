@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ fille joue."
+    options: ["Notre","Nos"]
+    answer: 0
+    explain: "Notre определяет один предмет."
+  - q: "___ voisins partent."
+    options: ["Notre","Nos"]
+    answer: 1
+    explain: "Nos относится к нескольким предметам."
+  - q: "___ chat dort."
+    options: ["Leur","Leurs"]
+    answer: 0
+    explain: "У нескольких владельцев один предмет — leur."
+  - q: "___ amis rient."
+    options: ["Leurs","Leur"]
+    answer: 0
+    explain: "Перед множественным числом пишем leurs."
+  - q: "___ homme lit."
+    options: ["Cet","Ce"]
+    answer: 0
+    explain: "В мужском роде перед гласной и немым h нужно cet."

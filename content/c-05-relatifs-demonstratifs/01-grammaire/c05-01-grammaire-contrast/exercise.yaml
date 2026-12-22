@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Le débat ___ je me souviens."
+    options: ["dont","que"]
+    answer: 0
+    explain: "Зависимое de заменяем на dont."
+  - q: "Le moment ___ tout bascule."
+    options: ["où","ou"]
+    answer: 0
+    explain: "Место и время вводит où с акцентом."
+  - q: "Ce ___ reste suffit."
+    options: ["qui","que"]
+    answer: 0
+    explain: "Место подлежащего занимает ce qui."
+  - q: "Ce ___ j'ai besoin coûte cher."
+    options: ["dont","que"]
+    answer: 0
+    explain: "Avoir besoin, rêver и avoir peur требуют de."
+  - q: "Ce à ___ je pense est simple."
+    options: ["que","quoi"]
+    answer: 1
+    explain: "После предлога при нейтральном ce используем quoi."

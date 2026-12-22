@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ils faisèrent demi-tour."
+    answers: ["Ils firent demi-tour."]
+    explain: "Сравни особые формы firent и virent."
+  - q: "Il entra en la pièce."
+    answers: ["Il entra dans la pièce."]
+    explain: "Dans ставим перед именной группой для движения внутрь."
+  - q: "Il est sortit tôt."
+    answers: ["Il est sorti tôt."]
+    explain: "Непереходные sortir и partir берут être."
+  - q: "Il sortit de le bois."
+    answers: ["Il sortit du bois."]
+    explain: "При обозначении исходной точки de и le сливаются."
+  - q: "Elle a ouvrir le coffre."
+    answers: ["Elle a ouvert le coffre."]
+    explain: "При переходе к passé composé у ouvrir и prendre ставим avoir с причастием."

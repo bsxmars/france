@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Vous disez bonjour."
+    answers: ["Vous dites bonjour."]
+    explain: "У dire особая форма dites."
+  - q: "Ils ditent la vérité."
+    answers: ["Ils disent la vérité."]
+    explain: "В третьем лице множественного числа основа dis-."
+  - q: "Ne est-il pas là ?"
+    answers: ["N'est-il pas là ?"]
+    explain: "Перед est форма ne сокращается."
+  - q: "Tu ne viens pas ? S'y, je viens !"
+    answers: ["Tu ne viens pas ? Si, je viens !"]
+    explain: "Возражение на отрицательный вопрос вводим через si."
+  - q: "Tous les fenêtres sont ouvertes."
+    answers: ["Toutes les fenêtres sont ouvertes."]
+    explain: "Перед женским множественным ставим toutes."

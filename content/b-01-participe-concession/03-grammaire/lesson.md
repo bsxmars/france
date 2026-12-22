@@ -86,3 +86,12 @@ explain: "Два разных факта сравниваются — **oppositi
 
 ```exercise b01-concession-error
 ```
+
+```exercise b01-03-grammaire-contrast
+```
+
+```exercise b01-03-grammaire-recall
+```
+
+```exercise b01-03-grammaire-editor
+```

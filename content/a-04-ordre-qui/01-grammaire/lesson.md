@@ -3,6 +3,8 @@ title: "Порядок слов, глаголы III группы, вопрос q
 book: [401, 402, 403, 404]
 also: {book-grammar: [203, 1111, 1124, 1125, 1128, 411]}
 sources:
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
+  - {title: "Lingolia · Phrase interrogative", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-phrase-interrogative/exercices"}
   - {title: "Tex's French Grammar — dire, lire, écrire", url: "https://www.laits.utexas.edu/tex/gr/virr11.html"}
   - {title: "Tex's French Grammar — faire", url: "https://www.laits.utexas.edu/tex/gr/virr5.html"}
   - {title: "Tex's French Grammar — Interrogative pronouns", url: "https://www.laits.utexas.edu/tex/gr/int5.html"}
@@ -96,4 +98,13 @@ explain: "*Qui* заменяет подлежащее, глагол — в 3-м 
 ```
 
 ```exercise a04-qui-transform
+```
+
+```exercise a04-01-grammaire-contrast
+```
+
+```exercise a04-01-grammaire-recall
+```
+
+```exercise a04-01-grammaire-editor
 ```

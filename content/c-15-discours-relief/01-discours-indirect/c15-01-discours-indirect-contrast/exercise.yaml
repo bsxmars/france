@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il annonça qu'il ___ le lendemain."
+    options: ["reviendrais","reviendrait"]
+    answer: 1
+    explain: "После глагола сообщения в прошлом будущее передаём через conditionnel."
+  - q: "Il ajouta qu'il ___ déjà signé."
+    options: ["avait","avais"]
+    answer: 0
+    explain: "Более раннее сообщение требует plus-que-parfait."
+  - q: "Le jour ___, elle revint."
+    options: ["suivant","suivante"]
+    answer: 0
+    explain: "При пересказе suivant согласуется со словом времени."
+  - q: "Il m'ordonna ___ sortir."
+    options: ["à","de"]
+    answer: 1
+    explain: "Косвенный приказ или совет передаётся инфинитивом с de."
+  - q: "Il se disait ___il fallait agir."
+    options: ["que","qu'"]
+    answer: 1
+    explain: "Перед гласной союз que теряет e."

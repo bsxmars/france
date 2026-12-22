@@ -3,6 +3,8 @@ title: "Plus-que-parfait, infinitif passé и выражение времени"
 book: [201, 205, 210]
 also: {book-grammar: [715, 716, 720]}
 sources:
+  - {title: "Lingolia · Infinitif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/infinitif/exercices"}
+  - {title: "Lingolia · Plus-que-parfait", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-plus-que-parfait/exercices"}
   - {title: "Tex's French Grammar — Plus-que-parfait", url: "https://www.laits.utexas.edu/tex/gr/tap9.html"}
   - {title: "Tex's French Grammar — Imparfait: idiomatic uses (depuis, venir de)", url: "https://www.laits.utexas.edu/tex/gr/tap7.html"}
   - {title: "Le Point du FLE — Plus-que-parfait / Passé composé / Imparfait", url: "https://www.lepointdufle.net/p/plus-que-parfait.htm"}
@@ -138,4 +140,13 @@ explain: "Действие началось в прошлом и продолж�
 ```
 
 ```exercise b02-depuis-choice
+```
+
+```exercise b02-02-grammaire-contrast
+```
+
+```exercise b02-02-grammaire-recall
+```
+
+```exercise b02-02-grammaire-editor
 ```

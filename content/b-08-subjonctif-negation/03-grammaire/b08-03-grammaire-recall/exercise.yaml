@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il est probable qu'elle ___ (gagner, futur simple)."
+    answers: ["gagnera"]
+    explain: "При утвердительном probable ожидается indicatif."
+  - q: "Il est peu probable qu'il ___ froid. (faire)"
+    answers: ["fasse"]
+    explain: "Peu probable обычно вводит subjonctif."
+  - q: "Il est sûr que tu ___ prêt. (être, présent)"
+    answers: ["es"]
+    explain: "Уверенность передаёт indicatif."
+  - q: "Il est possible qu'elle ___ là. (être)"
+    answers: ["soit"]
+    explain: "Возможность требует subjonctif."
+  - q: "Il se peut qu'il ___ peur. (avoir)"
+    answers: ["ait"]
+    explain: "Il se peut que требует subjonctif."

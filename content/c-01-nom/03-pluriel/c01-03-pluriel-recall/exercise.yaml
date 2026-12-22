@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Des ___ (prix)."
+    answers: ["prix"]
+    explain: "Слова на z и x во множественном числе не меняются."
+  - q: "Des ___ (bleu, синяк)."
+    answers: ["bleus"]
+    explain: "Pneu и bleu относятся к исключениям на -eus."
+  - q: "Deux ___ (œil, орган зрения)."
+    answers: ["yeux"]
+    explain: "Обычная форма множественного числа œil — yeux."
+  - q: "Des ___ (corail)."
+    answers: ["coraux"]
+    explain: "У vitrail и corail окончание -ail переходит в -aux."
+  - q: "Des ___ (éventail)."
+    answers: ["éventails"]
+    explain: "Обычно существительные на -ail получают s."

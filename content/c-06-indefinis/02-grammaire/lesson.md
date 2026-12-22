@@ -2,6 +2,7 @@
 title: "Autre, certain, plusieurs, divers, tel"
 book: [412]
 sources:
+  - {title: "Lingolia · Pronoms et déterminants indéfinis", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-indefinis/exercices"}
   - {title: "Tex's French Grammar — Indefinite determiners", url: "https://www.laits.utexas.edu/tex/gr/det10.html"}
   - {title: "Tex's French Grammar — Indefinite pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro10.html"}
 ---
@@ -95,4 +96,13 @@ explain: "*Se méfier **de*** → предлог между частями: **l'
 ```
 
 ```exercise c06-indefinis-error
+```
+
+```exercise c06-02-grammaire-contrast
+```
+
+```exercise c06-02-grammaire-recall
+```
+
+```exercise c06-02-grammaire-editor
 ```

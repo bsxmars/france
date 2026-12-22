@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ toucher ! (запрет с pas)"
+    answers: ["Ne pas"]
+    explain: "Перед простым инфинитивом обе части ne pas обычно стоят вместе."
+  - q: "Il n'a ___ dit. (ничего)"
+    answers: ["rien"]
+    explain: "Rien в сложном времени ставится перед причастием."
+  - q: "On ne va ___ part. (никуда)"
+    answers: ["nulle"]
+    explain: "Part женского рода, поэтому пишем nulle."
+  - q: "Elle n'a ___ fumé. (никогда)"
+    answers: ["jamais"]
+    explain: "В сложном времени jamais следует за вспомогательным."
+  - q: "Il n'a croisé ___. (никого)"
+    answers: ["personne"]
+    explain: "Personne как дополнение следует за причастием."

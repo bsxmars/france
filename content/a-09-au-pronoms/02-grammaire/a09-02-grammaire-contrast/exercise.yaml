@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Ce sac, je ___ prends."
+    options: ["le","la"]
+    answer: 0
+    explain: "Мужской род прямого дополнения заменяем на le."
+  - q: "La radio, tu ___ coupes ?"
+    options: ["la","le"]
+    answer: 0
+    explain: "Для женского рода ставим la перед глаголом."
+  - q: "Ces films, je ___ connais."
+    options: ["lui","les"]
+    answer: 1
+    explain: "Прямое дополнение во множественном числе заменяет les."
+  - q: "Elle parle ___ français."
+    options: ["bien","bon"]
+    answer: 0
+    explain: "Действие характеризует наречие bien."
+  - q: "« Oui », ___."
+    options: ["dit-t-il","dit-il"]
+    answer: 1
+    explain: "После конечного t у dit сразу идёт дефис."

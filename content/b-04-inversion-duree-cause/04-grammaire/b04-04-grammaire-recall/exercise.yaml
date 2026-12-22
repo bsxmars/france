@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "C'est ___ nous refusons. (поэтому, одно слово)"
+    answers: ["pourquoi"]
+    explain: "C'est pourquoi вводит следствие."
+  - q: "Tant ___ monde que je sors. (предлог)"
+    answers: ["de"]
+    explain: "Перед существительным после tant и tellement нужен de."
+  - q: "Il gèle, ___ je rentre. (поэтому, на D)"
+    answers: ["donc"]
+    explain: "Союз donc отличается от относительного dont."
+  - q: "Il est ___ tard que je pars. (так, на S)"
+    answers: ["si"]
+    explain: "Si усиливает признак перед que."
+  - q: "Si bien ___ nous partons. (союз)"
+    answers: ["que"]
+    explain: "Следствие вводит si bien que."

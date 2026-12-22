@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Vous ___ libre ? (être)"
+    answers: ["êtes"]
+    explain: "У être форма vous êtes с акцентом."
+  - q: "Vous ___ du sport ? (faire)"
+    answers: ["faites"]
+    explain: "У faire особая форма faites."
+  - q: "Vous ___ italien ? (parler)"
+    answers: ["parlez"]
+    explain: "С vous глаголы на -er получают -ez."
+  - q: "___ va Luc ? (куда)"
+    answers: ["Où"]
+    explain: "Вопрос о месте требует où с акцентом."
+  - q: "Où ___ ? (aller, vous, инверсия)"
+    answers: ["allez-vous"]
+    explain: "При инверсии перед vous нужен дефис."

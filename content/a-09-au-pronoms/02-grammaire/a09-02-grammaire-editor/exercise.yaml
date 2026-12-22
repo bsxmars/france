@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "« Non », dit-t-il."
+    answers: ["« Non », dit-il."]
+    explain: "После конечного t у dit сразу идёт дефис."
+  - q: "Ce train, elle la prend."
+    answers: ["Ce train, elle le prend."]
+    explain: "Мужской род прямого дополнения заменяем на le."
+  - q: "Cette porte, il le ferme."
+    answers: ["Cette porte, il la ferme."]
+    explain: "Для женского рода ставим la перед глаголом."
+  - q: "Tes clés, je lui garde."
+    answers: ["Tes clés, je les garde."]
+    explain: "Прямое дополнение во множественном числе заменяет les."
+  - q: "Tu chantes très bon."
+    answers: ["Tu chantes très bien."]
+    explain: "Действие характеризует наречие bien."

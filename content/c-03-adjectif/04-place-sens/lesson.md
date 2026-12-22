@@ -2,6 +2,7 @@
 title: "Место прилагательного и изменение смысла"
 book: [301]
 sources:
+  - {title: "Lingolia · Place de l’adjectif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/la-place-de-ladjectif/exercices"}
   - {title: "Tex's French Grammar — Adjectives that precede the noun", url: "https://www.laits.utexas.edu/tex/gr/adj3.html"}
   - {title: "Tex's French Grammar — Adjectives whose meaning varies with placement", url: "https://www.laits.utexas.edu/tex/gr/adj5.html"}
   - {title: "Le Point du FLE — Les adjectifs", url: "https://www.lepointdufle.net/p/adjectifs.htm"}
@@ -95,4 +96,13 @@ explain: "«Собственный» → *propre* **перед** существ�
 ```
 
 ```exercise c03-place-order
+```
+
+```exercise c03-04-place-sens-contrast
+```
+
+```exercise c03-04-place-sens-recall
+```
+
+```exercise c03-04-place-sens-editor
 ```

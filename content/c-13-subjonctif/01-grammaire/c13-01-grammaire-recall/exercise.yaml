@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Je doute que tu ___ compris. (avoir, subjonctif)"
+    answers: ["aies"]
+    explain: "В прошедшем subjonctif вспомогательный стоит в présent du subjonctif."
+  - q: "Je veux que tu ___ tout. (savoir)"
+    answers: ["saches"]
+    explain: "В subjonctif у savoir основа sach-."
+  - q: "Je regrette qu'ils soient ___ (venir)."
+    answers: ["venus"]
+    explain: "С être причастие согласуется и в subjonctif passé."
+  - q: "Que vous ___ mieux ! (faire, subjonctif)"
+    answers: ["fassiez"]
+    explain: "В subjonctif от faire к fass- добавляем -ions или -iez."
+  - q: "Il faut que tu ___ vérifier. (aller)"
+    answers: ["ailles"]
+    explain: "У aller в единственном числе subjonctif основа aill-."

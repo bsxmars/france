@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il est prêt, je ___ sais."
+    options: ["lui","le"]
+    answer: 1
+    explain: "Нейтральное le заменяет целое сообщение."
+  - q: "___ pars-tu ? (причина)"
+    options: ["Parce que","Pourquoi"]
+    answer: 1
+    explain: "О причине спрашиваем через pourquoi."
+  - q: "Je reste parce ___ tu insistes."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Перед гласной que в parce que сокращается."
+  - q: "Tu ___ entrer."
+    options: ["peux","peut"]
+    answer: 0
+    explain: "С je и tu пишем peux."
+  - q: "Il ___ sortir."
+    options: ["veux","veut"]
+    answer: 1
+    explain: "Третье лицо единственного числа — veut."

@@ -3,6 +3,8 @@ title: "Il est… heures; род, число и место прилагател�
 book: [601, 602]
 also: {book-grammar: [301, 302, 304]}
 sources:
+  - {title: "Lingolia · Terminaisons de l’adjectif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/les-terminaisons-de-ladjectif/exercices"}
+  - {title: "Lingolia · Place de l’adjectif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/la-place-de-ladjectif/exercices"}
   - {title: "Tex's French Grammar — Introduction to adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj1.html"}
   - {title: "Tex's French Grammar — Adjectives: formation and placement", url: "https://www.laits.utexas.edu/tex/gr/adj2.html"}
   - {title: "Tex's French Grammar — Adjectives that precede the noun", url: "https://www.laits.utexas.edu/tex/gr/adj3.html"}
@@ -99,4 +101,13 @@ explain: "Время — безличным оборотом **il est**; *heures
 ```
 
 ```exercise a06-traduction
+```
+
+```exercise a06-01-grammaire-contrast
+```
+
+```exercise a06-01-grammaire-recall
+```
+
+```exercise a06-01-grammaire-editor
 ```

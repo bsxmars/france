@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ce n'est pas ___ ça. (не только)"
+    answers: ["que"]
+    explain: "Pas que отменяет ограничение."
+  - q: "Il n'a ___ dix minutes. (только)"
+    answers: ["que"]
+    explain: "Ограничение вводится через ne … que."
+  - q: "Il ne reste ___un choix. (только)"
+    answers: ["qu'"]
+    explain: "Ограничительное que сокращается перед гласной."
+  - q: "Il n'y a ___ Luc ici. (только)"
+    answers: ["que"]
+    explain: "В обороте il n'y a que ставим que перед выделяемым лицом."
+  - q: "Elle ne fait ___ rire. (только)"
+    answers: ["que"]
+    explain: "Ne faire que перед инфинитивом значит «только и делать, что»."

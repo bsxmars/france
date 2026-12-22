@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Deux ___ courent."
+    options: ["chevals","chevaux"]
+    answer: 1
+    explain: "У cheval и journal окончание -al переходит в -aux."
+  - q: "Des ___ arrivent."
+    options: ["bateaux","bateaus"]
+    answer: 0
+    explain: "Слова на -eau получают x."
+  - q: "Ses ___ brillent."
+    options: ["bijoux","bijous"]
+    answer: 0
+    explain: "Bijou и genou входят в исключения на -oux."
+  - q: "Ces ___ sont célèbres."
+    options: ["baux","bals"]
+    answer: 1
+    explain: "Bal и festival образуют множественное число с s."
+  - q: "Je ___ bien Nice."
+    options: ["connais","connaît"]
+    answer: 0
+    explain: "С je и tu у connaître пишем connais."

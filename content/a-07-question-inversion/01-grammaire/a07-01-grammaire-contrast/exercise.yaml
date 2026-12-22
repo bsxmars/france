@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "C'est ___ acteur."
+    options: ["une","un"]
+    answer: 1
+    explain: "После c'est перед названием профессии нужен артикль."
+  - q: "C'est ___ actrice."
+    options: ["un","une"]
+    answer: 1
+    explain: "В женском роде ставим une."
+  - q: "Elle est ___."
+    options: ["français","française"]
+    answer: 1
+    explain: "Прилагательное национальности согласуется с подлежащим."
+  - q: "Il ___ à Tours."
+    options: ["habites","habite"]
+    answer: 1
+    explain: "У habiter с il или elle окончание -e, с tu — -es."
+  - q: "Tu ___ belge ?"
+    options: ["es","est"]
+    answer: 0
+    explain: "В единственном числе être меняет основу и окончание."

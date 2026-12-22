@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Les usines ___ ces pièces ferment."
+    options: ["fabricant","fabriquant"]
+    answer: 1
+    explain: "Participe présent сохраняет глагольную основу и не согласуется."
+  - q: "Des propos ___."
+    options: ["provoquants","provocants"]
+    answer: 1
+    explain: "У прилагательного provocant пишем c и согласуем окончание."
+  - q: "Des points de vue ___."
+    options: ["divergeants","divergents"]
+    answer: 1
+    explain: "У прилагательного divergent окончание -ent."
+  - q: "___ accepté, elles signent."
+    options: ["Ayant","Ayants"]
+    answer: 0
+    explain: "Сложное причастие с ayant выражает предшествование."
+  - q: "Étant ___, elles ont oublié la clé."
+    options: ["sorties","sorti"]
+    answer: 0
+    explain: "В форме с étant второе причастие согласуется."

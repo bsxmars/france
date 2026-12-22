@@ -2,6 +2,7 @@
 title: "Faire и laisser + infinitif: каузативные конструкции"
 book: [742]
 sources:
+  - {title: "Lingolia · Infinitif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/infinitif/exercices"}
   - {title: "Tex's French Grammar — Causative faire", url: "https://www.laits.utexas.edu/tex/gr/virr7.html"}
   - {title: "Tex's French Grammar — Infinitive constructions, including past", url: "https://www.laits.utexas.edu/tex/gr/vinf1.html"}
 ---
@@ -100,4 +101,13 @@ explain: "*Fait* + инфинитив никогда не согласуется
 ```
 
 ```exercise c14-causatif-traduction
+```
+
+```exercise c14-05-causatif-contrast
+```
+
+```exercise c14-05-causatif-recall
+```
+
+```exercise c14-05-causatif-editor
 ```

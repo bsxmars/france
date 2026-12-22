@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Six cent livres coûtent cher."
+    answers: ["Six cents livres coûtent cher."]
+    explain: "Умноженное cent получает s только в конце числительного."
+  - q: "Nous voions un phare."
+    answers: ["Nous voyons un phare."]
+    explain: "Перед -ons и -ez у voir пишем y."
+  - q: "Qui arrivent demain ?"
+    answers: ["Qui arrive demain ?"]
+    explain: "Qui как подлежащее требует единственного числа."
+  - q: "Marc attends dehors."
+    answers: ["Marc attend dehors."]
+    explain: "В третьем лице attendre заканчивается на d."
+  - q: "Qu'est-ce que bouge ?"
+    answers: ["Qu'est-ce qui bouge ?"]
+    explain: "О предмете-подлежащем спрашиваем через qui после qu'est-ce."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Des ___ bleus."
+    options: ["yeux","œils"]
+    answer: 0
+    explain: "Обычная форма множественного числа œil — yeux."
+  - q: "Des ___ anciens."
+    options: ["vitraux","vitrails"]
+    answer: 0
+    explain: "У vitrail и corail окончание -ail переходит в -aux."
+  - q: "Des ___ précis."
+    options: ["détails","détaux"]
+    answer: 0
+    explain: "Обычно существительные на -ail получают s."
+  - q: "Les ___ rouges."
+    options: ["nez","nezs"]
+    answer: 0
+    explain: "Слова на z и x во множественном числе не меняются."
+  - q: "Des ___ neufs."
+    options: ["pneux","pneus"]
+    answer: 1
+    explain: "Pneu и bleu относятся к исключениям на -eus."

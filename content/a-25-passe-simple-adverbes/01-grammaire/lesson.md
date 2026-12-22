@@ -3,6 +3,7 @@ title: "Passé simple"
 book: [2501]
 also: {book-grammar: [711, 712, 714]}
 sources:
+  - {title: "Lingolia · Passé simple", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-passe-simple/exercices"}
   - {title: "Tex's French Grammar — Passé simple", url: "https://www.laits.utexas.edu/tex/gr/tap10.html"}
   - {title: "Le Point du FLE — Passé simple", url: "https://www.lepointdufle.net/p/passesimple.htm"}
 ---
@@ -101,4 +102,13 @@ explain: "Это устная речь: событие прошлого в ра�
 ```
 
 ```exercise a25-passe-simple-error
+```
+
+```exercise a25-01-grammaire-contrast
+```
+
+```exercise a25-01-grammaire-recall
+```
+
+```exercise a25-01-grammaire-editor
 ```

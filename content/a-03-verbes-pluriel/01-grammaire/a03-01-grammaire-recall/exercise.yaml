@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Luc ___ à Zoé. (parler)"
+    answers: ["parle"]
+    explain: "В третьем лице единственного числа окончание -e."
+  - q: "Mes ___ (livre) sont là."
+    answers: ["livres"]
+    explain: "Обычный показатель множественного числа — s."
+  - q: "Tu ___ ici. (chanter)"
+    answers: ["chantes"]
+    explain: "У глаголов на -er с tu пишем -es."
+  - q: "Elles ___ à Paris. (danser)"
+    answers: ["dansent"]
+    explain: "С ils и elles окончание -ent обычно не слышно."
+  - q: "___ ce chat ! (regarder, ты)"
+    answers: ["Regarde"]
+    explain: "В команде на ты у глагола на -er убираем s."

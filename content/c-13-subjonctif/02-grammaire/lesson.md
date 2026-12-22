@@ -2,6 +2,8 @@
 title: "Subjonctif в дополнительном придаточном: воля, чувство, сомнение, оценка"
 book: [728]
 sources:
+  - {title: "Lingolia · Proposition complétive", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/propositions-completives/exercices"}
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Subjunctive usage: will, emotion, desire", url: "https://www.laits.utexas.edu/tex/gr/tas4.html"}
   - {title: "Tex's French Grammar — Subjunctive usage: doubt", url: "https://www.laits.utexas.edu/tex/gr/tas3b.html"}
   - {title: "Le Point du FLE — Indicatif ou subjonctif ?", url: "https://www.lepointdufle.net/ressources_fle/subjonctif_indicatif.htm"}
@@ -103,4 +105,13 @@ explain: "*Il semble que* (без *me*) выражает неувереннос�
 ```
 
 ```exercise c13-completive-transform
+```
+
+```exercise c13-02-grammaire-contrast
+```
+
+```exercise c13-02-grammaire-recall
+```
+
+```exercise c13-02-grammaire-editor
 ```

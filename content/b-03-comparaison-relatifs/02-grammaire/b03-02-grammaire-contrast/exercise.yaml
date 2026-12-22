@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Le roman ___ je parle paraît demain."
+    options: ["dont","que"]
+    answer: 0
+    explain: "Dont заменяет дополнение с de."
+  - q: "La ville ___ je vis change."
+    options: ["où","ou"]
+    answer: 0
+    explain: "В относительном où обязателен акцент."
+  - q: "Le pont sur ___ je marche."
+    options: ["laquelle","lequel"]
+    answer: 1
+    explain: "Мужской род даёт lequel, после de — duquel."
+  - q: "La loi ___ je pense."
+    options: ["à laquelle","auquel"]
+    answer: 0
+    explain: "В женском роде единственного числа à и laquelle пишутся отдельно."
+  - q: "Les sujets ___ je pense."
+    options: ["auxquels","auxquelles"]
+    answer: 0
+    explain: "Форма auxquels или auxquelles зависит от рода."

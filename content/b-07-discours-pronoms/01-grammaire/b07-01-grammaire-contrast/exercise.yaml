@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il dit ___ tu mens."
+    options: ["qui","que"]
+    answer: 1
+    explain: "Утверждение вводим через que с элизией перед гласной."
+  - q: "Il demande ___ tu viens. (ли)"
+    options: ["si","que"]
+    answer: 0
+    explain: "Общий вопрос вводим через si, перед il нужно s'."
+  - q: "Il demande ce ___ tu lis."
+    options: ["qui","que"]
+    answer: 1
+    explain: "При выраженном подлежащем выбираем ce que."
+  - q: "Il demande ce ___ arrive."
+    options: ["qui","que"]
+    answer: 0
+    explain: "В роли подлежащего выступает ce qui."
+  - q: "Il me dit ___ venir."
+    options: ["que","de"]
+    answer: 1
+    explain: "Перед инфинитивом косвенной просьбы ставим de."

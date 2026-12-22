@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ces terres sont ___. (их)"
+    answers: ["les leurs"]
+    explain: "Самостоятельная форма les leurs получает s."
+  - q: "Qu'est-ce ___ cloche ? (связка)"
+    answers: ["qui"]
+    explain: "Вопрос к подлежащему требует qui."
+  - q: "Cette clé est ___. (твоя)"
+    answers: ["la tienne"]
+    explain: "Для женского рода второго лица нужна la tienne."
+  - q: "___ de ces trains ? (которые)"
+    answers: ["Lesquels"]
+    explain: "Вопросительное местоимение согласуется с подразумеваемым предметом."
+  - q: "Ce sac est ___. (мой)"
+    answers: ["le mien"]
+    explain: "Притяжательное местоимение согласуется с заменяемым предметом."

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "La moindres erreur coûte cher."
+    answers: ["La moindre erreur coûte cher."]
+    explain: "Moindre в переносном значении указывает на минимальную степень."
+  - q: "C'est encore plus pire."
+    answers: ["C'est encore pire."]
+    explain: "Pire уже выражает сравнение, plus избыточно."
+  - q: "Il est supérieur à le précédent."
+    answers: ["Il est supérieur au précédent."]
+    explain: "Прилагательные supérieur и inférieur требуют à."
+  - q: "C'est aussi utile qui prévu."
+    answers: ["C'est aussi utile que prévu."]
+    explain: "Равенство признаков передаёт aussi … que."
+  - q: "C'est une plus bonne solution."
+    answers: ["C'est une meilleure solution."]
+    explain: "Сравнительная степень bon имеет собственную основу."

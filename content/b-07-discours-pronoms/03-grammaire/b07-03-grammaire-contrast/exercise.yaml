@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ___ prête."
+    options: ["le te","te le"]
+    answer: 1
+    explain: "Me и te стоят перед le и la."
+  - q: "Je ___ rends."
+    options: ["le lui","lui le"]
+    answer: 0
+    explain: "Прямое дополнение le, la или les предшествует lui."
+  - q: "Il ___ parle."
+    options: ["en me","m'en"]
+    answer: 1
+    explain: "Me и te сокращаются перед en."
+  - q: "Il ___ range."
+    options: ["y les","les y"]
+    answer: 1
+    explain: "Прямое дополнение предшествует y."
+  - q: "Nous ___ envoyons."
+    options: ["en leur","leur en"]
+    answer: 1
+    explain: "En занимает последнее место перед глаголом."

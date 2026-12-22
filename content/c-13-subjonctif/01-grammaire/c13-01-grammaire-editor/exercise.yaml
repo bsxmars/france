@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je doute qu'elle aie signé."
+    answers: ["Je doute qu'elle ait signé."]
+    explain: "В прошедшем subjonctif вспомогательный стоит в présent du subjonctif."
+  - q: "Je regrette qu'elle soit sorti."
+    answers: ["Je regrette qu'elle soit sortie."]
+    explain: "С être причастие согласуется и в subjonctif passé."
+  - q: "Il faut que nous fassons vite."
+    answers: ["Il faut que nous fassions vite."]
+    explain: "В subjonctif от faire к fass- добавляем -ions или -iez."
+  - q: "Je veux qu'elles savent lire."
+    answers: ["Je veux qu'elles sachent lire."]
+    explain: "В subjonctif у savoir основа sach-."
+  - q: "Il faut qu'elle va vite."
+    answers: ["Il faut qu'elle aille vite."]
+    explain: "У aller в единственном числе subjonctif основа aill-."

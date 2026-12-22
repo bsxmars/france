@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Retourne-y !"
+    answers: ["Retournes-y !"]
+    explain: "Перед y в этих формах появляется s."
+  - q: "Montre-moi-les !"
+    answers: ["Montre-les-moi !"]
+    explain: "В утвердительном приказе прямое дополнение идёт перед moi."
+  - q: "Ne les me montre pas !"
+    answers: ["Ne me les montre pas !"]
+    explain: "В отрицательной команде me стоит первым."
+  - q: "Mange-en un !"
+    answers: ["Manges-en un !"]
+    explain: "В утвердительной команде перед en восстанавливаем s."
+  - q: "Prête-moi-en un !"
+    answers: ["Prête-m'en un !"]
+    explain: "Перед en местоимение moi сокращается до m'."

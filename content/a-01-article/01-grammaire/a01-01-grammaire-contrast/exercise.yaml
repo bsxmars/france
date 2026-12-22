@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ porte est verte. (ж.)"
+    options: ["Le","La"]
+    answer: 1
+    explain: "Перед согласной в женском роде нужен артикль la."
+  - q: "___ mur est gris. (м.)"
+    options: ["Le","La"]
+    answer: 0
+    explain: "Перед согласной в мужском роде ставим le."
+  - q: "___île est petite."
+    options: ["La","L'"]
+    answer: 1
+    explain: "Перед гласной la сокращается до l'."
+  - q: "Voici ___ robe. (ж.)"
+    options: ["un","une"]
+    answer: 1
+    explain: "Неопределённый артикль женского рода — une."
+  - q: "___ filles arrivent."
+    options: ["La","Les"]
+    answer: 1
+    explain: "Во множественном числе определённый артикль — les."

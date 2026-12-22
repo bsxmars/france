@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elle nous demande ___ rester. (предлог)"
+    answers: ["de"]
+    explain: "Перед инфинитивом косвенной просьбы ставим de."
+  - q: "Elle veut savoir ce ___ Paul écrit. (связка)"
+    answers: ["que"]
+    explain: "При выраженном подлежащем выбираем ce que."
+  - q: "Dis-moi ce ___ manque. (что)"
+    answers: ["qui"]
+    explain: "В роли подлежащего выступает ce qui."
+  - q: "Il affirme ___ Paul dort. (союз)"
+    answers: ["que"]
+    explain: "Утверждение вводим через que с элизией перед гласной."
+  - q: "Elle demande ___ Luc dort. (ли)"
+    answers: ["si"]
+    explain: "Общий вопрос вводим через si, перед il нужно s'."

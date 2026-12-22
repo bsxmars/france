@@ -110,3 +110,12 @@ explain: "У *dire* особая форма 2-го лица мн. ч.: **vous di
 
 ```exercise a23-traduction
 ```
+
+```exercise a23-02-grammaire-contrast
+```
+
+```exercise a23-02-grammaire-recall
+```
+
+```exercise a23-02-grammaire-editor
+```

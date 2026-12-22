@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je leurs fais écouter ce disque."
+    answers: ["Je leur fais écouter ce disque."]
+    explain: "При наличии прямого объекта исполнителя выражаем через lui или leur."
+  - q: "Elle laisse Paul part."
+    answers: ["Elle laisse Paul partir."]
+    explain: "После laisser действие выражается инфинитивом."
+  - q: "Les chaises qu'elle a faites réparer sont prêtes."
+    answers: ["Les chaises qu'elle a fait réparer sont prêtes."]
+    explain: "Fait перед инфинитивом неизменно."
+  - q: "Il fait construit un mur."
+    answers: ["Il fait construire un mur."]
+    explain: "Каузативное faire требует инфинитива."
+  - q: "Elle s'est faite remarquer."
+    answers: ["Elle s'est fait remarquer."]
+    explain: "Даже в возвратной форме fait перед инфинитивом не согласуется."

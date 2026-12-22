@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Pourvu qu'elle est là !"
+    answers: ["Pourvu qu'elle soit là !"]
+    explain: "После pourvu que ставим subjonctif."
+  - q: "Si tu veut, on sort."
+    answers: ["Si tu veux, on sort."]
+    explain: "После si в реальном условии ставим présent."
+  - q: "À moins que tu es malade, viens."
+    answers: ["À moins que tu sois malade, viens."]
+    explain: "À moins que требует subjonctif, ne факультативно."
+  - q: "Au cas où il pleuvra, prends ça."
+    answers: ["Au cas où il pleuvrait, prends ça."]
+    explain: "Au cas où сочетается с conditionnel."
+  - q: "À condition que tu viens, j'irai."
+    answers: ["À condition que tu viennes, j'irai."]
+    explain: "À condition que требует subjonctif."

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle s'est rendue compte du délai."
+    answers: ["Elle s'est rendu compte du délai."]
+    explain: "В se rendre compte объект compte идёт после причастия."
+  - q: "Elles se sont rencontré ici."
+    answers: ["Elles se sont rencontrées ici."]
+    explain: "Взаимное se служит прямым дополнением, поэтому причастие согласуется."
+  - q: "Les photos qu'ils se sont montré sont nettes."
+    answers: ["Les photos qu'ils se sont montrées sont nettes."]
+    explain: "Предшествующее прямое дополнение вызывает согласование независимо от se."
+  - q: "Ils se sont nuis."
+    answers: ["Ils se sont nui."]
+    explain: "Sourire, parler и nuire управляют à, поэтому se косвенное."
+  - q: "Elle s'est lavée le visage."
+    answers: ["Elle s'est lavé le visage."]
+    explain: "Прямое дополнение следует за причастием, se косвенное."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elle va ___ parc."
+    options: ["au","à le"]
+    answer: 0
+    explain: "À и le дают au."
+  - q: "Je parle ___ voisins."
+    options: ["à les","aux"]
+    answer: 1
+    explain: "À и les сливаются в aux."
+  - q: "___ pleut ici."
+    options: ["Elle","Il"]
+    answer: 1
+    explain: "О погоде говорим с безличным il."
+  - q: "Je vais ___ Rome."
+    options: ["jusque à","jusqu'à"]
+    answer: 1
+    explain: "Перед à конечное e в jusque выпадает."
+  - q: "Il ___ partir."
+    options: ["faut","faux"]
+    answer: 0
+    explain: "Безличная форма falloir пишется с t."

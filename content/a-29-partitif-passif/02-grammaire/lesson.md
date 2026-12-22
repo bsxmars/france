@@ -3,6 +3,7 @@ title: "Множественное число, -frir / -vrir, devoir"
 book: [2903, 2904, 2905]
 also: {book-grammar: [103, 1107, 1123]}
 sources:
+  - {title: "Lingolia · Pluriel", url: "https://francais.lingolia.com/fr/grammaire/noms/pluriel/exercices"}
   - {title: "Tex's French Grammar — Number: singular and plural", url: "https://www.laits.utexas.edu/tex/gr/no2.html"}
   - {title: "Tex's French Grammar — -ir verbs like ouvrir", url: "https://www.laits.utexas.edu/tex/gr/vir2.html"}
   - {title: "Tex's French Grammar — Modal verbs: vouloir, pouvoir, devoir", url: "https://www.laits.utexas.edu/tex/gr/vm1.html"}
@@ -125,4 +126,13 @@ explain: "Вынужденное действие в прошлом → passé c
 ```
 
 ```exercise a29-grammaire-error
+```
+
+```exercise a29-02-grammaire-contrast
+```
+
+```exercise a29-02-grammaire-recall
+```
+
+```exercise a29-02-grammaire-editor
 ```

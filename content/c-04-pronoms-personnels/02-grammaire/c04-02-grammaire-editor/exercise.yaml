@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle est pilote et veut ce rester."
+    answers: ["Elle est pilote et veut le rester."]
+    explain: "Название профессии без артикля можно заменить нейтральным le."
+  - q: "Plus tôt que je ne ce prévoyais."
+    answers: ["Plus tôt que je ne le prévoyais."]
+    explain: "В сравнении le отсылает к предположению о степени."
+  - q: "Ils sont riches, ils le étaient déjà."
+    answers: ["Ils sont riches, ils l'étaient déjà."]
+    explain: "Перед гласной нейтральное le сокращается."
+  - q: "Je ce sais depuis hier."
+    answers: ["Je le sais depuis hier."]
+    explain: "Нейтральное le заменяет целое сообщение."
+  - q: "Elle était triste et elle la reste."
+    answers: ["Elle était triste et elle le reste."]
+    explain: "Признак заменяет нейтральное le независимо от рода."

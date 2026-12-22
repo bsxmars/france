@@ -87,3 +87,12 @@ explain: "Предлог остаётся в рамке, связка — *que*:
 
 ```exercise c15-relief-traduction
 ```
+
+```exercise c15-03-cest-qui-que-contrast
+```
+
+```exercise c15-03-cest-qui-que-recall
+```
+
+```exercise c15-03-cest-qui-que-editor
+```

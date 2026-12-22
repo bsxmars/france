@@ -102,3 +102,12 @@ explain: "*Après que* — придаточное уже состоялось �
 
 ```exercise b01-temps-error
 ```
+
+```exercise b01-04-grammaire-contrast
+```
+
+```exercise b01-04-grammaire-recall
+```
+
+```exercise b01-04-grammaire-editor
+```

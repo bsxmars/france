@@ -2,6 +2,7 @@
 title: "Женский род прилагательных: правила и редкие формы"
 book: [301, 302]
 sources:
+  - {title: "Lingolia · Terminaisons de l’adjectif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/les-terminaisons-de-ladjectif/exercices"}
   - {title: "Tex's French Grammar — Adjectives: formation and placement", url: "https://www.laits.utexas.edu/tex/gr/adj2.html"}
   - {title: "Tex's French Grammar — Irregular adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj4.html"}
   - {title: "Le Point du FLE — Les adjectifs", url: "https://www.lepointdufle.net/p/adjectifs.htm"}
@@ -85,4 +86,13 @@ explain: "Книжное ***vengeresse*** — женский род от *vengeu
 ```
 
 ```exercise c03-feminin-traduction
+```
+
+```exercise c03-01-feminin-contrast
+```
+
+```exercise c03-01-feminin-recall
+```
+
+```exercise c03-01-feminin-editor
 ```

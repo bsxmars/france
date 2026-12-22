@@ -3,6 +3,7 @@ title: "Нюансы сравнения и альтернатива с subjoncti
 book: [503, 504, 506, 510]
 also: {book-grammar: [305, 503, 730]}
 sources:
+  - {title: "Lingolia · Comparatif et superlatif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/le-comparatif-et-le-superlatif/exercices"}
   - {title: "Tex's French Grammar — Comparison of adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj6.html"}
   - {title: "Tex's French Grammar — Comparative and superlative of adverbs", url: "https://www.laits.utexas.edu/tex/gr/adv4.html"}
   - {title: "Le Point du FLE — Comparaison", url: "https://www.lepointdufle.net/p/comparaison.htm"}
@@ -121,4 +122,13 @@ explain: "Альтернатива *que… ou…* → subjonctif: *qu'on **soit*
 ```
 
 ```exercise b05-alternative-transform
+```
+
+```exercise b05-03-grammaire-contrast
+```
+
+```exercise b05-03-grammaire-recall
+```
+
+```exercise b05-03-grammaire-editor
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il avance ___."
+    options: ["prudamment","prudemment"]
+    answer: 1
+    explain: "От prudent образуем prudemment через -emment."
+  - q: "Il parle ___ grec."
+    options: ["couramment","couremment"]
+    answer: 0
+    explain: "У courant меняем -ant на -amment."
+  - q: "Elle rit ___."
+    options: ["gentiment","gentillement"]
+    answer: 0
+    explain: "Особая форма от gentil теряет l."
+  - q: "Il a ___ changé."
+    options: ["vraiement","vraiment"]
+    answer: 1
+    explain: "После гласной в vrai сразу добавляем -ment."
+  - q: "Il réagit ___."
+    options: ["bruyemment","bruyamment"]
+    answer: 1
+    explain: "Bruyant даёт bruyamment с a и двойным m."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___-en deux ! (manger, ты)"
+    answers: ["Manges"]
+    explain: "Перед en восстанавливаем s."
+  - q: "Donne-___ ! (её им)"
+    answers: ["la-leur"]
+    explain: "Прямой объект идёт перед lui или leur."
+  - q: "Souviens-___ ! (toi + en)"
+    answers: ["t'en"]
+    explain: "Перед en ударная форма toi переходит в t'."
+  - q: "___-la-lui ! (montrer, ты)"
+    answers: ["Montre"]
+    explain: "Перед le или la у глагола на -er в команде на ты нет s."
+  - q: "Ne ___ montre pas ! (нам её)"
+    answers: ["nous la"]
+    explain: "В отрицательном императиве действует обычный порядок перед глаголом."

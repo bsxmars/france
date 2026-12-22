@@ -2,6 +2,7 @@
 title: "Значения présent"
 book: [704]
 sources:
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
   - {title: "Le Point du FLE — Présent", url: "https://www.lepointdufle.net/p/present.htm"}
   - {title: "Tex's French Grammar — Future: usage", url: "https://www.laits.utexas.edu/tex/gr/taf4.html"}
 ---
@@ -107,4 +108,13 @@ explain: "*Sortir de* в présent = «только что вышел» — **н�
 ```
 
 ```exercise c09-present-gap
+```
+
+```exercise c09-01-grammaire-contrast
+```
+
+```exercise c09-01-grammaire-recall
+```
+
+```exercise c09-01-grammaire-editor
 ```

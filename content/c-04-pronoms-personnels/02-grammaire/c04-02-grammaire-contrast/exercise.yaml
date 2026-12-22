@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elle est prête et je ___ suis aussi."
+    options: ["le","la"]
+    answer: 0
+    explain: "Признак заменяет нейтральное le независимо от рода."
+  - q: "Ils ont gagné, tu ___ sais. (этот факт)"
+    options: ["les","le"]
+    answer: 1
+    explain: "Нейтральное le заменяет целое сообщение."
+  - q: "Plus vite que je ne ___ pensais."
+    options: ["le","lui"]
+    answer: 0
+    explain: "В сравнении le отсылает к предположению о степени."
+  - q: "Il est médecin et veut ___ rester."
+    options: ["lui","le"]
+    answer: 1
+    explain: "Название профессии без артикля можно заменить нейтральным le."
+  - q: "Il est calme, il ___était déjà."
+    options: ["le","l'"]
+    answer: 1
+    explain: "Перед гласной нейтральное le сокращается."

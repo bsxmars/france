@@ -84,3 +84,12 @@ explain: "Подлежащее gérondif должно совпадать с по
 
 ```exercise c14-gerondif-traduction
 ```
+
+```exercise c14-02-gerondif-contrast
+```
+
+```exercise c14-02-gerondif-recall
+```
+
+```exercise c14-02-gerondif-editor
+```

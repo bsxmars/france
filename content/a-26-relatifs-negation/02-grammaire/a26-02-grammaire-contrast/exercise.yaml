@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ne vois ___. (никого)"
+    options: ["aucun","personne"]
+    answer: 1
+    explain: "Personne отрицает наличие людей, перед глаголом сохраняем ne."
+  - q: "Je ne dis ___. (ничего)"
+    options: ["aucun","rien"]
+    answer: 1
+    explain: "Rien заменяет предмет отрицания."
+  - q: "Elle ne fume ___. (больше)"
+    options: ["plus","encore"]
+    answer: 0
+    explain: "Ne … plus обозначает прекращение."
+  - q: "Tu ne sors ___. (никогда)"
+    options: ["jamais","toujours"]
+    answer: 0
+    explain: "Ne … jamais отрицает повторяемость."
+  - q: "Ni thé ___ café."
+    options: ["ni","ne"]
+    answer: 0
+    explain: "Однородные члены соединяем повтором ni."

@@ -2,6 +2,7 @@
 title: "Imparfait: основные значения и особые случаи"
 book: [713]
 sources:
+  - {title: "Lingolia · Imparfait", url: "https://francais.lingolia.com/fr/grammaire/les-temps/limparfait/exercices"}
   - {title: "Tex's French Grammar — Imparfait: idiomatic uses", url: "https://www.laits.utexas.edu/tex/gr/tap7.html"}
   - {title: "Tex's French Grammar — Imparfait: states of being, habitual actions", url: "https://www.laits.utexas.edu/tex/gr/tap6.html"}
   - {title: "Le Point du FLE — Imparfait", url: "https://www.lepointdufle.net/p/imparfait.htm"}
@@ -97,4 +98,13 @@ explain: "Imparfait hypothétique: несостоявшееся следстви
 ```
 
 ```exercise c10-imparfait-transform
+```
+
+```exercise c10-02-imparfait-contrast
+```
+
+```exercise c10-02-imparfait-recall
+```
+
+```exercise c10-02-imparfait-editor
 ```

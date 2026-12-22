@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Bien qu'il ___ tard, on reste."
+    options: ["soit","est"]
+    answer: 0
+    explain: "После bien que в учебной норме ставим subjonctif."
+  - q: "Malgré ___ pluie, je sors."
+    options: ["que la","la"]
+    answer: 1
+    explain: "Malgré присоединяет именную группу напрямую."
+  - q: "Elle lit alors ___ je cuisine."
+    options: ["qui","que"]
+    answer: 1
+    explain: "Alors que сопоставляет ситуации, перед гласной нужна элизия."
+  - q: "Il a beau ___, il est dernier."
+    options: ["court","courir"]
+    answer: 1
+    explain: "После avoir beau нужен инфинитив."
+  - q: "Même ___ tu refuses, je pars."
+    options: ["si","que"]
+    answer: 0
+    explain: "Même si вводит условную уступку, перед il теряет i."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "À ce projet ? Tu ___ penses ? (о нём)"
+    answers: ["y"]
+    explain: "Вещь после penser à заменяем на y."
+  - q: "De son voyage ? Il ___ parle. (о нём)"
+    answers: ["en"]
+    explain: "Группа с de заменяется на en."
+  - q: "Du café ? J'___ reprends. (его, часть)"
+    answers: ["en"]
+    explain: "При частичном артикле употребляем en."
+  - q: "À Marc ? Je pense à ___. (к нему)"
+    answers: ["lui"]
+    explain: "О человеке после penser à нужна ударная форма."
+  - q: "À Dijon ? On ___ retourne. (туда)"
+    answers: ["y"]
+    explain: "Место с à заменяется на y."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ___ souvent."
+    options: ["jouait","jouais"]
+    answer: 1
+    explain: "В imparfait у je и tu окончание -ais."
+  - q: "Nous ___ jeunes."
+    options: ["étons","étions"]
+    answer: 1
+    explain: "У être в imparfait основа ét-."
+  - q: "Ils ___ faim."
+    options: ["avaient","avais"]
+    answer: 0
+    explain: "Окончание третьего лица множественного числа — -aient."
+  - q: "La lettre que j'ai ___ est ici."
+    options: ["lu","lue"]
+    answer: 1
+    explain: "Que заменяет предшествующее прямое дополнение женского рода."
+  - q: "J'ai ___ les clés."
+    options: ["pris","prises"]
+    answer: 0
+    explain: "С avoir нет согласования с последующим дополнением."

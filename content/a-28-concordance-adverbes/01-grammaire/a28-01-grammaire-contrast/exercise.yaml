@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il a dit qu'il ___ là."
+    options: ["étais","était"]
+    answer: 1
+    explain: "Одновременность в прошлом передаёт imparfait."
+  - q: "Il savait qu'il ___ ensuite."
+    options: ["viendrai","viendrait"]
+    answer: 1
+    explain: "Будущее из прошлого использует окончание -ait с il."
+  - q: "Tu pensais que je ___ libre."
+    options: ["serais","seras"]
+    answer: 0
+    explain: "С je у будущего в прошлом окончание -ais."
+  - q: "Il disait qu'ils ___ fini."
+    options: ["avaient","avait"]
+    answer: 0
+    explain: "Предшествование выражаем через plus-que-parfait."
+  - q: "Je savais que nous ___ loin."
+    options: ["irions","iriez"]
+    answer: 0
+    explain: "К основе ir- добавляем окончание nous -ions."

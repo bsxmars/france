@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Autrefois, elle ___ chaque soir."
+    options: ["lisait","lisais"]
+    answer: 0
+    explain: "Для прошлой привычки у il и elle в imparfait пишем -ait."
+  - q: "Hier, nous ___ gagné deux fois."
+    options: ["avez","avons"]
+    answer: 1
+    explain: "Завершённое событие передаёт passé composé с avons."
+  - q: "Il ___ quand je suis sorti."
+    options: ["pleuvais","pleuvait"]
+    answer: 1
+    explain: "Фоновую ситуацию передаём через imparfait."
+  - q: "Soudain, la porte ___ ouverte."
+    options: ["s'est","sont"]
+    answer: 0
+    explain: "Разовое событие в разговорном рассказе передаём через passé composé."
+  - q: "Vous ___ encore là ?"
+    options: ["étiez","étions"]
+    answer: 0
+    explain: "С основой ét- различаем окончания -iez и -ions."

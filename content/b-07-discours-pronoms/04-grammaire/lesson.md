@@ -3,6 +3,8 @@ title: "Двойные местоимения в повелительном на
 book: [703, 706, 710]
 also: {book-grammar: [721, 401, 405]}
 sources:
+  - {title: "Lingolia · Impératif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/imperatif/exercices"}
+  - {title: "Lingolia · Pronoms personnels", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels/exercices"}
   - {title: "Tex's French Grammar — Order of object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro9.html"}
   - {title: "Le Point du FLE — Impératif", url: "https://www.lepointdufle.net/p/imperatif.htm"}
 ---
@@ -107,4 +109,13 @@ explain: "Отрицательный императив → местоимени
 ```
 
 ```exercise b07-imperatif-error
+```
+
+```exercise b07-04-grammaire-contrast
+```
+
+```exercise b07-04-grammaire-recall
+```
+
+```exercise b07-04-grammaire-editor
 ```

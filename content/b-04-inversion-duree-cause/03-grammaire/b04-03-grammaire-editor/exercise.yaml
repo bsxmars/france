@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Grâce à les voisins, tout va bien."
+    answers: ["Grâce aux voisins, tout va bien."]
+    explain: "Благоприятную причину вводим через grâce à."
+  - q: "Je reste parce que elle vient."
+    answers: ["Je reste parce qu'elle vient."]
+    explain: "Перед гласной в parce que нужна элизия."
+  - q: "À cause de les travaux, on dévie."
+    answers: ["À cause des travaux, on dévie."]
+    explain: "В à cause de предлог сливается с le и les."
+  - q: "À force de essayer, il réussit."
+    answers: ["À force d'essayer, il réussit."]
+    explain: "Повторяющуюся причину выражаем через à force de."
+  - q: "Puisque on attend, lisons."
+    answers: ["Puisqu'on attend, lisons."]
+    explain: "Перед il, elle и on в puisque выпадает e."

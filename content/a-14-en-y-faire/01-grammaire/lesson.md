@@ -3,6 +3,7 @@ title: "En и y; quand, comment; faire"
 book: [1401, 1402, 1403]
 also: {book-grammar: [405, 406, 407, 1125]}
 sources:
+  - {title: "Lingolia · Pronoms adverbiaux", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-adverbiaux/exercices"}
   - {title: "Tex's French Grammar — Pronoun y", url: "https://www.laits.utexas.edu/tex/gr/pro6.html"}
   - {title: "Tex's French Grammar — Pronoun en", url: "https://www.laits.utexas.edu/tex/gr/pro7.html"}
   - {title: "Tex's French Grammar — Interrogative words: où, quand, comment", url: "https://www.laits.utexas.edu/tex/gr/int7.html"}
@@ -116,4 +117,13 @@ explain: "Подлежащее — существительное и есть о
 ```
 
 ```exercise a14-faire-error
+```
+
+```exercise a14-01-grammaire-contrast
+```
+
+```exercise a14-01-grammaire-recall
+```
+
+```exercise a14-01-grammaire-editor
 ```

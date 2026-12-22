@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il s'est ___ (méfier) du vendeur."
+    answers: ["méfié"]
+    explain: "У se méfier согласование идёт с субъектом."
+  - q: "Ils se sont ___ (enfuir)."
+    answers: ["enfuis"]
+    explain: "У s'enfuir согласуем причастие с подлежащим."
+  - q: "Ce mot s'___ (employer, présent) rarement."
+    answers: ["emploie"]
+    explain: "В местоимённом пассиве форму глагола задаёт подлежащее."
+  - q: "Elle s'est ___ (souvenir) du lieu."
+    answers: ["souvenue"]
+    explain: "У se souvenir причастие согласуется с субъектом."
+  - q: "Les maisons se sont ___ (vendre)."
+    answers: ["vendues"]
+    explain: "В местоимённом пассиве причастие согласуется с предметом."

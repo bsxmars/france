@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ musée rouvre."
+    options: ["La","Le"]
+    answer: 1
+    explain: "Конечное -ée не мешает этим словам быть мужского рода."
+  - q: "___ peau sèche."
+    options: ["Le","La"]
+    answer: 1
+    explain: "Peau, météo и photo относятся к женскому роду."
+  - q: "___ tour domine la ville."
+    options: ["La","Le"]
+    answer: 0
+    explain: "В значении «башня» tour женского рода."
+  - q: "___ poste est vacant."
+    options: ["Le","La"]
+    answer: 0
+    explain: "Должность — le poste, почта — la poste."
+  - q: "Une ___ fidèle."
+    options: ["mémoire","mémoir"]
+    answer: 0
+    explain: "La mémoire — память, un mémoire — письменная работа."

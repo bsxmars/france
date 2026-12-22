@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ___ demain."
+    options: ["verai","verrai"]
+    answer: 1
+    explain: "В основе verr- пишем двойное r."
+  - q: "Il ___ venir."
+    options: ["poura","pourra"]
+    answer: 1
+    explain: "Будущая основа pouvoir — pourr-."
+  - q: "Ils ___ les pièces."
+    options: ["envoyeront","enverront"]
+    answer: 1
+    explain: "У envoyer в будущем основа enverr-."
+  - q: "Elle va ___."
+    options: ["répondu","répondre"]
+    answer: 1
+    explain: "После aller в futur proche нужен инфинитив."
+  - q: "Tu ___ tout."
+    options: ["recevras","receveras"]
+    answer: 0
+    explain: "У recevoir основа будущего — recevr-."

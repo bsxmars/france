@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elle est juge et souhaite ___ rester. (замени профессию)"
+    answers: ["le"]
+    explain: "Название профессии без артикля можно заменить нейтральным le."
+  - q: "Elle est prête, elle ___était hier. (замена признака)"
+    answers: ["l'"]
+    explain: "Перед гласной нейтральное le сокращается."
+  - q: "Il pleut, je ___ vois. (это)"
+    answers: ["le"]
+    explain: "Нейтральное le заменяет целое сообщение."
+  - q: "Moins cher que je ne ___ croyais. (это)"
+    answers: ["le"]
+    explain: "В сравнении le отсылает к предположению о степени."
+  - q: "Elles sont libres et nous ___ sommes aussi. (замена признака)"
+    answers: ["le"]
+    explain: "Признак заменяет нейтральное le независимо от рода."

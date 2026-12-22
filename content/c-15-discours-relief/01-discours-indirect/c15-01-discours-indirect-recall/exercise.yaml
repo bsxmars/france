@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elle pensait ___on mentait. (союз)"
+    answers: ["qu'"]
+    explain: "Перед гласной союз que теряет e."
+  - q: "La semaine ___ (suivant)."
+    answers: ["suivante"]
+    explain: "При пересказе suivant согласуется со словом времени."
+  - q: "Elle me conseilla ___ rester. (предлог)"
+    answers: ["de"]
+    explain: "Косвенный приказ или совет передаётся инфинитивом с de."
+  - q: "Elle expliqua qu'elle ___ (venir, будущее в прошлом)."
+    answers: ["viendrait"]
+    explain: "После глагола сообщения в прошлом будущее передаём через conditionnel."
+  - q: "Elle confirma qu'ils ___ réussi. (avoir, imparfait)"
+    answers: ["avaient"]
+    explain: "Более раннее сообщение требует plus-que-parfait."

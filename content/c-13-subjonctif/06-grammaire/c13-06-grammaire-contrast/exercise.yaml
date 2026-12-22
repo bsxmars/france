@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Qu'il ___ !"
+    options: ["entres","entre"]
+    answer: 1
+    explain: "Приказ третьему лицу выражаем через que и subjonctif."
+  - q: "___ la République !"
+    options: ["Vive","Vives"]
+    answer: 0
+    explain: "В пожелании при единственном числе употребляем vive."
+  - q: "Il fallait qu'il ___. (книжный subjonctif)"
+    options: ["parla","parlât"]
+    answer: 1
+    explain: "В третьем лице imparfait du subjonctif у -er пишем -ât."
+  - q: "Il fallait qu'il ___ là. (книжно)"
+    options: ["fût","fut"]
+    answer: 0
+    explain: "Циркумфлекс отличает fût от passé simple fut."
+  - q: "Je doutais qu'il ___ fini. (книжно)"
+    options: ["eut","eût"]
+    answer: 1
+    explain: "Книжное предшествование в subjonctif передаём через eût с причастием."

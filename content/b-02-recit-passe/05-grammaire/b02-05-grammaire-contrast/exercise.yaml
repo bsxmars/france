@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elle ouvrit la porte. → Elle ___ la porte."
+    options: ["a ouvert","est ouverte"]
+    answer: 0
+    explain: "При переходе к passé composé у ouvrir и prendre ставим avoir с причастием."
+  - q: "Il sortit. → Il ___."
+    options: ["est sorti","a sorti"]
+    answer: 0
+    explain: "Непереходные sortir и partir берут être."
+  - q: "Ils ___ halte. (passé simple)"
+    options: ["faisèrent","firent"]
+    answer: 1
+    explain: "Сравни особые формы firent и virent."
+  - q: "Il entra ___ la grotte."
+    options: ["au","dans"]
+    answer: 1
+    explain: "Dans ставим перед именной группой для движения внутрь."
+  - q: "Elle revint ___ village."
+    options: ["du","de le"]
+    answer: 0
+    explain: "При обозначении исходной точки de и le сливаются."

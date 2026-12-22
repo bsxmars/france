@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Laisse-le ___ (parler)."
+    answers: ["parler"]
+    explain: "После laisser действие выражается инфинитивом."
+  - q: "Ils se sont ___ entendre. (faire)"
+    answers: ["fait"]
+    explain: "Даже в возвратной форме fait перед инфинитивом не согласуется."
+  - q: "Elle fait ___ (venir) Luc."
+    answers: ["venir"]
+    explain: "Каузативное faire требует инфинитива."
+  - q: "Je ___ fais écrire un mot. (ему)"
+    answers: ["lui"]
+    explain: "При наличии прямого объекта исполнителя выражаем через lui или leur."
+  - q: "La porte qu'il a ___ changer. (faire)"
+    answers: ["fait"]
+    explain: "Fait перед инфинитивом неизменно."

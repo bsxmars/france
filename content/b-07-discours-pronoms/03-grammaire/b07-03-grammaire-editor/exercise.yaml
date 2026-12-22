@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Vous en leur donnez."
+    answers: ["Vous leur en donnez."]
+    explain: "En занимает последнее место перед глаголом."
+  - q: "On y les laisse."
+    answers: ["On les y laisse."]
+    explain: "Прямое дополнение предшествует y."
+  - q: "Elle lui les montre."
+    answers: ["Elle les lui montre."]
+    explain: "Прямое дополнение le, la или les предшествует lui."
+  - q: "Je la te laisse."
+    answers: ["Je te la laisse."]
+    explain: "Me и te стоят перед le и la."
+  - q: "Tu en me offres trois."
+    answers: ["Tu m'en offres trois."]
+    explain: "Me и te сокращаются перед en."

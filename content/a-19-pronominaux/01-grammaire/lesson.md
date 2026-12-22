@@ -3,6 +3,8 @@ title: "Местоименные глаголы, орфография I груп
 book: [1901, 1902, 1903]
 also: {book-grammar: [703, 1101, 1112]}
 sources:
+  - {title: "Lingolia · Verbes pronominaux", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/verbes-pronominaux/exercices"}
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
   - {title: "Tex's French Grammar — Pronominal verbs", url: "https://www.laits.utexas.edu/tex/gr/vpr1.html"}
   - {title: "Tex's French Grammar — -er verbs (stem changing)", url: "https://www.laits.utexas.edu/tex/gr/ver2.html"}
   - {title: "Tex's French Grammar — -re verbs like prendre", url: "https://www.laits.utexas.edu/tex/gr/vre2.html"}
@@ -150,4 +152,13 @@ explain: "3-е лицо мн. ч. от *prendre* — с двумя *n*: **prenne
 ```
 
 ```exercise a19-traduction
+```
+
+```exercise a19-01-grammaire-contrast
+```
+
+```exercise a19-01-grammaire-recall
+```
+
+```exercise a19-01-grammaire-editor
 ```

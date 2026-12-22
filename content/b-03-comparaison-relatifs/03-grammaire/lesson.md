@@ -86,3 +86,12 @@ explain: "*Avoir besoin **de*** → **Ce dont**; после *c'est* повтор
 
 ```exercise b03-relief-gap
 ```
+
+```exercise b03-03-grammaire-contrast
+```
+
+```exercise b03-03-grammaire-recall
+```
+
+```exercise b03-03-grammaire-editor
+```

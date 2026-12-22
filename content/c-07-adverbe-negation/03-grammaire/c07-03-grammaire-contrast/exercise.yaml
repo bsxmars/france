@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je n'ai ___ pris. (ничего)"
+    options: ["personne","rien"]
+    answer: 1
+    explain: "Rien в сложном времени ставится перед причастием."
+  - q: "Je n'ai vu ___. (никого)"
+    options: ["aucun","personne"]
+    answer: 1
+    explain: "Personne как дополнение следует за причастием."
+  - q: "Je n'ai ___ menti."
+    options: ["jamais pas","jamais"]
+    answer: 1
+    explain: "В сложном времени jamais следует за вспомогательным."
+  - q: "___ déranger ! (запрет)"
+    options: ["Ne pas","Ne"]
+    answer: 0
+    explain: "Перед простым инфинитивом обе части ne pas обычно стоят вместе."
+  - q: "Je ne vais ___ part."
+    options: ["nul","nulle"]
+    answer: 1
+    explain: "Part женского рода, поэтому пишем nulle."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "C'est le seul qui ___ tout."
+    options: ["sache","saches"]
+    answer: 0
+    explain: "Исключительность допускает subjonctif в третьем лице."
+  - q: "Je ne vois personne qui ___ aider."
+    options: ["puisse","puisses"]
+    answer: 0
+    explain: "Отсутствие подходящего лица мотивирует subjonctif."
+  - q: "C'est le meilleur film que j'___ vu."
+    options: ["ait","aie"]
+    answer: 1
+    explain: "После превосходной степени возможен subjonctif passé с avoir."
+  - q: "Je voudrais un lieu qui ___ sûr."
+    options: ["soit","sois"]
+    answer: 0
+    explain: "Желаемый объект описываем через soit."
+  - q: "Il existe des gens qui ___ ça."
+    options: ["sait","savent"]
+    answer: 1
+    explain: "Для известных людей употребляем indicatif с согласованием по числу."

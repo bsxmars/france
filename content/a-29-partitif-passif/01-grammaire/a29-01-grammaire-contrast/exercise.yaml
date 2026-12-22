@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je bois ___ lait."
+    options: ["de la","du"]
+    answer: 1
+    explain: "Мужской род требует частичного du."
+  - q: "Elle boit ___ limonade."
+    options: ["de la","du"]
+    answer: 0
+    explain: "Женский род перед согласной требует de la."
+  - q: "Il boit ___eau."
+    options: ["du","de l'"]
+    answer: 1
+    explain: "Перед гласной ставим de l'."
+  - q: "La porte est ___ par Luc."
+    options: ["fermé","fermée"]
+    answer: 1
+    explain: "В пассиве причастие согласуем с подлежащим."
+  - q: "Le livre est écrit ___ Jo. (auteur)"
+    options: ["à","par"]
+    answer: 1
+    explain: "В пассиве par вводит исполнителя, причастие согласуется с объектом действия."

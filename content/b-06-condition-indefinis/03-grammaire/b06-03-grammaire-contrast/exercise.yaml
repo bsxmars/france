@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ étudiant vote."
+    options: ["Chacun","Chaque"]
+    answer: 1
+    explain: "Chaque стоит перед существительным в единственном числе."
+  - q: "___ de nous signe."
+    options: ["Chaque","Chacun"]
+    answer: 1
+    explain: "Самостоятельная форма мужского рода — chacun."
+  - q: "___ erreur ne passe."
+    options: ["Aucun","Aucune"]
+    answer: 1
+    explain: "Перед женским родом нужна aucune."
+  - q: "___ avis divergent."
+    options: ["Plusieur","Plusieurs"]
+    answer: 1
+    explain: "У plusieurs всегда конечное s."
+  - q: "___ collègues doutent."
+    options: ["Certains","Certain"]
+    answer: 0
+    explain: "Certain согласуется с существительным."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Je ___ partir. (pouvoir)"
+    answers: ["peux"]
+    explain: "С je и tu пишем peux."
+  - q: "Elle est libre, je ___ sais. (это)"
+    answers: ["le"]
+    explain: "Нейтральное le заменяет целое сообщение."
+  - q: "Elle ___ dormir. (vouloir)"
+    answers: ["veut"]
+    explain: "Третье лицо единственного числа — veut."
+  - q: "Il rit parce ___ tu danses. (союз)"
+    answers: ["que"]
+    explain: "Перед гласной que в parce que сокращается."
+  - q: "___ viens-tu ? (почему)"
+    answers: ["Pourquoi"]
+    explain: "О причине спрашиваем через pourquoi."

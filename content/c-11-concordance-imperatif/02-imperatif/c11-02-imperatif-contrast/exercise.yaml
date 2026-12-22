@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ prudent !"
+    options: ["Sois","Soit"]
+    answer: 0
+    explain: "У être в императиве формы sois, soyons и soyez."
+  - q: "___ confiance !"
+    options: ["Aie","Aies"]
+    answer: 0
+    explain: "В команде на ты у avoir пишем aie."
+  - q: "___ que je refuse."
+    options: ["Saches","Sache"]
+    answer: 1
+    explain: "В императиве savoir имеет основу sach-."
+  - q: "___ patienter."
+    options: ["Veuiller","Veuillez"]
+    answer: 1
+    explain: "Формальную просьбу вводит veuillez с инфинитивом."
+  - q: "___ fini avant midi ! (приказ)"
+    options: ["Ayez","Avez"]
+    answer: 0
+    explain: "Прошедший императив требует императива вспомогательного и причастия."

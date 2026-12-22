@@ -119,3 +119,12 @@ explain: "В вопросе с инверсией у *pouvoir* в 1-м лице 
 
 ```exercise a22-traduction
 ```
+
+```exercise a22-02-grammaire-contrast
+```
+
+```exercise a22-02-grammaire-recall
+```
+
+```exercise a22-02-grammaire-editor
+```

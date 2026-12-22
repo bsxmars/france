@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ils partèrent aussitôt."
+    answers: ["Ils partirent aussitôt."]
+    explain: "Partir в passé simple относится к ряду на i."
+  - q: "Soudain, il eût une idée."
+    answers: ["Soudain, il eut une idée."]
+    explain: "У avoir форма passé simple eut без акцента."
+  - q: "Il entrit enfin."
+    answers: ["Il entra enfin."]
+    explain: "В passé simple у -er с il ставим -a."
+  - q: "Paul venit enfin."
+    answers: ["Paul vint enfin."]
+    explain: "У venir в passé simple основа vin-."
+  - q: "Ce jour-là, il fût heureux."
+    answers: ["Ce jour-là, il fut heureux."]
+    explain: "В passé simple у fut нет циркумфлекса."

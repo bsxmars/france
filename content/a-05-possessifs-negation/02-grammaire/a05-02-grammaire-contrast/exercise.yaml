@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ___ ici."
+    options: ["travailles","travaille"]
+    answer: 1
+    explain: "После je у travailler окончание -e."
+  - q: "Je ___ parle pas."
+    options: ["ne","n'"]
+    answer: 0
+    explain: "Перед согласной сохраняем ne."
+  - q: "Elle ___aime pas ça."
+    options: ["ne","n'"]
+    answer: 1
+    explain: "Перед гласной или немым h пишем n'."
+  - q: "Paul va ___ Lyon."
+    options: ["à","a"]
+    answer: 0
+    explain: "Перед названием города предлог à пишется с акцентом."
+  - q: "Le sac ___ Marc est bleu."
+    options: ["à la","de"]
+    answer: 1
+    explain: "Принадлежность выражает de, перед гласной — d'."

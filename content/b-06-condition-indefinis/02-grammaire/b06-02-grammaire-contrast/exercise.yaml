@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ___ réserver."
+    options: ["voudrait","voudrais"]
+    answer: 1
+    explain: "Вежливую просьбу смягчает conditionnel."
+  - q: "___-vous détailler ?"
+    options: ["Pourriez","Pourrions"]
+    answer: 0
+    explain: "К основе pourr- добавляем личные окончания."
+  - q: "Tu ___ dû prévenir."
+    options: ["aurait","aurais"]
+    answer: 1
+    explain: "Упрёк выражаем через conditionnel passé глагола devoir."
+  - q: "Il ___ à Rome. (слух)"
+    options: ["serais","serait"]
+    answer: 1
+    explain: "Conditionnel позволяет дистанцироваться от сообщения."
+  - q: "J'aurais ___ venir."
+    options: ["aimer","aimé"]
+    answer: 1
+    explain: "В conditionnel passé после avoir ставим причастие."

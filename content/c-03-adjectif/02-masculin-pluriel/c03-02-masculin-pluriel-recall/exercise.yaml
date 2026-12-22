@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Un ___ horaire. (nouveau)"
+    answers: ["nouvel"]
+    explain: "Перед гласной или немым h нужен nouvel."
+  - q: "Des chaussures ___ (marron, цвет)."
+    answers: ["marron"]
+    explain: "Цвета от названий предметов orange и marron неизменны."
+  - q: "Un ___ immeuble. (vieux)"
+    answers: ["vieil"]
+    explain: "Перед гласной в мужском единственном числе употребляем vieil."
+  - q: "De ___ hôtels. (beau)"
+    answers: ["beaux"]
+    explain: "Во множественном числе перед гласной остаётся beaux."
+  - q: "Des robes ___ (vert foncé)."
+    answers: ["vert foncé"]
+    explain: "Составные оттенки не согласуются."

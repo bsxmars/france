@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je demande si il reste."
+    answers: ["Je demande s'il reste."]
+    explain: "В косвенном вопросе si допускает будущее и сокращается перед il и ils."
+  - q: "Même si il refuse, on continue."
+    answers: ["Même s'il refuse, on continue."]
+    explain: "Même si вводит уступку и сохраняет indicatif."
+  - q: "Si tu savait, tu irais."
+    answers: ["Si tu savais, tu irais."]
+    explain: "В гипотезе о настоящем условие ставим в imparfait."
+  - q: "Si elle avais pu, elle serait venue."
+    answers: ["Si elle avait pu, elle serait venue."]
+    explain: "В нереальном прошлом условие требует plus-que-parfait."
+  - q: "Si tu sait, réponds."
+    answers: ["Si tu sais, réponds."]
+    explain: "Реальное условие перед приказом вводит présent."

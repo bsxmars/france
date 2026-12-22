@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il ne lit pas qui des romans."
+    answers: ["Il ne lit pas que des romans."]
+    explain: "Pas que отменяет ограничение."
+  - q: "Elle n'a que une clé."
+    answers: ["Elle n'a qu'une clé."]
+    explain: "Ограничительное que сокращается перед гласной."
+  - q: "Je ne bois qui du thé."
+    answers: ["Je ne bois que du thé."]
+    explain: "Ограничение вводится через ne … que."
+  - q: "On ne fait qui courir."
+    answers: ["On ne fait que courir."]
+    explain: "Ne faire que перед инфинитивом значит «только и делать, что»."
+  - q: "Il n'y a qui Paul qui comprenne."
+    answers: ["Il n'y a que Paul qui comprenne."]
+    explain: "В обороте il n'y a que ставим que перед выделяемым лицом."

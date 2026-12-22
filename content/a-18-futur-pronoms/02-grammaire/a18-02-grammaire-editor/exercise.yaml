@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Tu sait tout."
+    answers: ["Tu sais tout."]
+    explain: "У savoir с je и tu пишем sais."
+  - q: "Elles finent tôt."
+    answers: ["Elles finissent tôt."]
+    explain: "В формах множественного числа finir появляется -iss-."
+  - q: "Un sac du pommes."
+    answers: ["Un sac de pommes."]
+    explain: "Единица количества требует de."
+  - q: "La cinquème rue est là."
+    answers: ["La cinquième rue est là."]
+    explain: "В cinquième добавляем u после q, в neuvième меняем f на v."
+  - q: "La premier fois est difficile."
+    answers: ["La première fois est difficile."]
+    explain: "Premier меняется по родам."

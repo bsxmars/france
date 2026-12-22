@@ -2,6 +2,7 @@
 title: "On, quelque, chaque / chacun, aucun / nul, n'importe qui, quiconque, autrui"
 book: [412]
 sources:
+  - {title: "Lingolia · Pronoms et déterminants indéfinis", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-indefinis/exercices"}
   - {title: "Tex's French Grammar — Indefinite pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro10.html"}
   - {title: "Tex's French Grammar — Indefinite determiners", url: "https://www.laits.utexas.edu/tex/gr/det10.html"}
 ---
@@ -92,4 +93,13 @@ explain: "Без существительного — местоимение; д
 ```
 
 ```exercise c06-indefinis-traduction
+```
+
+```exercise c06-01-grammaire-contrast
+```
+
+```exercise c06-01-grammaire-recall
+```
+
+```exercise c06-01-grammaire-editor
 ```

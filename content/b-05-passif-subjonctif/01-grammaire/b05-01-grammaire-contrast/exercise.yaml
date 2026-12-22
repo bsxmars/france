@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "La loi a été ___."
+    options: ["voté","votée"]
+    answer: 1
+    explain: "Согласуем пассивное причастие с женским подлежащим."
+  - q: "Les plans sont ___."
+    options: ["signé","signés"]
+    answer: 1
+    explain: "Мужской род во множественном числе получает s."
+  - q: "Ce texte a été traduit ___ Léa. (автор перевода)"
+    options: ["pour à","par"]
+    answer: 1
+    explain: "Исполнителя действия вводит par."
+  - q: "Ces livres se ___ bien."
+    options: ["vendent","vend"]
+    answer: 0
+    explain: "В местоимённом пассиве глагол согласуется с предметом."
+  - q: "On ___ réparé le pont."
+    options: ["ont","a"]
+    answer: 1
+    explain: "Неопределённое on требует третьего лица единственного числа."

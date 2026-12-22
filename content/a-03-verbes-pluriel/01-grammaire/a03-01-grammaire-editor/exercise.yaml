@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ils danse ensemble."
+    answers: ["Ils dansent ensemble."]
+    explain: "С ils и elles окончание -ent обычно не слышно."
+  - q: "Les porte sont rouges."
+    answers: ["Les portes sont rouges."]
+    explain: "Обычный показатель множественного числа — s."
+  - q: "Il parles trop."
+    answers: ["Il parle trop."]
+    explain: "В третьем лице единственного числа окончание -e."
+  - q: "Tu chante souvent."
+    answers: ["Tu chantes souvent."]
+    explain: "У глаголов на -er с tu пишем -es."
+  - q: "Regardes la carte !"
+    answers: ["Regarde la carte !"]
+    explain: "В команде на ты у глагола на -er убираем s."

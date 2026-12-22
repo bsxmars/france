@@ -3,6 +3,7 @@ title: "Форма je, отрицание ne… pas, предлоги de и à"
 book: [505, 506, 507, 508]
 also: {book-grammar: [704, 601]}
 sources:
+  - {title: "Lingolia · Prépositions", url: "https://francais.lingolia.com/fr/grammaire/les-prepositions/exercices"}
   - {title: "Tex's French Grammar — Basic negation: ne… pas", url: "https://www.laits.utexas.edu/tex/gr/neg2.html"}
   - {title: "Tex's French Grammar — Introduction to prepositions", url: "https://www.laits.utexas.edu/tex/gr/pre1.html"}
   - {title: "Le Point du FLE — Indicatif présent", url: "https://www.lepointdufle.net/p/present.htm"}
@@ -100,4 +101,13 @@ explain: "«Кому?» → **à**; «чьей?» → **de**: *à l'amie de Paul
 ```
 
 ```exercise a05-traduction
+```
+
+```exercise a05-02-grammaire-contrast
+```
+
+```exercise a05-02-grammaire-recall
+```
+
+```exercise a05-02-grammaire-editor
 ```

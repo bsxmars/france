@@ -3,6 +3,8 @@ title: "Je vais / je viens de; местоимения le, lui, leur"
 book: [1801, 1802]
 also: {book-grammar: [401, 707, 716]}
 sources:
+  - {title: "Lingolia · Futur proche", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-futur-proche/exercices"}
+  - {title: "Lingolia · Pronoms personnels", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels/exercices"}
   - {title: "Tex's French Grammar — Futur proche", url: "https://www.laits.utexas.edu/tex/gr/taf1.html"}
   - {title: "Tex's French Grammar — Passé immédiat", url: "https://www.laits.utexas.edu/tex/gr/tap1.html"}
   - {title: "Tex's French Grammar — Direct object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro5.html"}
@@ -138,4 +140,13 @@ explain: "Местоимение относится к инфинитиву и �
 ```
 
 ```exercise a18-pronoms-order
+```
+
+```exercise a18-01-grammaire-contrast
+```
+
+```exercise a18-01-grammaire-recall
+```
+
+```exercise a18-01-grammaire-editor
 ```

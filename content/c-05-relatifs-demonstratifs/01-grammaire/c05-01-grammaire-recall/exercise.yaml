@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ce ___ change tout. (что)"
+    answers: ["qui"]
+    explain: "Место подлежащего занимает ce qui."
+  - q: "Ce à ___ tu tiens. (местоимение)"
+    answers: ["quoi"]
+    explain: "После предлога при нейтральном ce используем quoi."
+  - q: "Ce ___ il rêve. (местоимение)"
+    answers: ["dont"]
+    explain: "Avoir besoin, rêver и avoir peur требуют de."
+  - q: "L'endroit ___ tu vis. (где)"
+    answers: ["où"]
+    explain: "Место и время вводит où с акцентом."
+  - q: "Le résultat ___ il dépend. (местоимение)"
+    answers: ["dont"]
+    explain: "Зависимое de заменяем на dont."

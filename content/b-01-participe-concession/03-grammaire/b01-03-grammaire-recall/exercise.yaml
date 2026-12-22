@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il joue alors ___ tu dors. (союз)"
+    answers: ["que"]
+    explain: "Alors que сопоставляет ситуации, перед гласной нужна элизия."
+  - q: "Bien qu'elle ___ (avoir) peur, elle ose."
+    answers: ["ait"]
+    explain: "После bien que в учебной норме ставим subjonctif."
+  - q: "Même ___ on perd, on rejoue. (даже если)"
+    answers: ["si"]
+    explain: "Même si вводит условную уступку, перед il теряет i."
+  - q: "___ le froid, on joue. (несмотря на, на M)"
+    answers: ["Malgré"]
+    explain: "Malgré присоединяет именную группу напрямую."
+  - q: "Elle a beau ___ (insister), il refuse."
+    answers: ["insister"]
+    explain: "После avoir beau нужен инфинитив."

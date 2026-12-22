@@ -89,3 +89,12 @@ explain: "Прилагательное вынесено в начало с ин�
 
 ```exercise c15-presentatifs-choice
 ```
+
+```exercise c15-04-dislocation-presentatifs-contrast
+```
+
+```exercise c15-04-dislocation-presentatifs-recall
+```
+
+```exercise c15-04-dislocation-presentatifs-editor
+```

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "La gare ___il cherche. (которую)"
+    answers: ["qu'"]
+    explain: "Перед гласной que сокращаем."
+  - q: "La clé ___ manque. (которая)"
+    answers: ["qui"]
+    explain: "Относительное подлежащее — qui."
+  - q: "Je ___ cela. (permettre)"
+    answers: ["permets"]
+    explain: "У permettre с je и tu пишем -ts."
+  - q: "Elles ___ de venir. (promettre)"
+    answers: ["promettent"]
+    explain: "Во множественном числе сохраняем двойное t."
+  - q: "Le livre ___ Paul lit. (который)"
+    answers: ["que"]
+    explain: "Прямое дополнение выражает que."

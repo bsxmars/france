@@ -3,6 +3,7 @@ title: "Двойные местоимения: je te le donne, je le lui dis, il
 book: [703, 706, 710]
 also: {book-grammar: [401, 405, 406, 407]}
 sources:
+  - {title: "Lingolia · Pronoms personnels", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels/exercices"}
   - {title: "Tex's French Grammar — Order of object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro9.html"}
   - {title: "Le Point du FLE — Place des pronoms COD et COI", url: "https://www.lepointdufle.net/ressources_fle/place_des_pronoms.htm"}
 ---
@@ -110,4 +111,13 @@ explain: "*Me* и *lui* вместе не ставятся. Существите
 ```
 
 ```exercise b07-pronoms-traduction
+```
+
+```exercise b07-03-grammaire-contrast
+```
+
+```exercise b07-03-grammaire-recall
+```
+
+```exercise b07-03-grammaire-editor
 ```

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Vous ___ ça ? (dire)"
+    answers: ["dites"]
+    explain: "У dire особая форма dites."
+  - q: "___ pas tard ? (ne + être + il, инверсия)"
+    answers: ["N'est-il"]
+    explain: "Перед est форма ne сокращается."
+  - q: "Elles ___ merci. (dire)"
+    answers: ["disent"]
+    explain: "В третьем лице множественного числа основа dis-."
+  - q: "___ les filles. (все)"
+    answers: ["Toutes"]
+    explain: "Перед женским множественным ставим toutes."
+  - q: "Il ne dort pas ? ___, il dort ! (возражение)"
+    answers: ["Si"]
+    explain: "Возражение на отрицательный вопрос вводим через si."

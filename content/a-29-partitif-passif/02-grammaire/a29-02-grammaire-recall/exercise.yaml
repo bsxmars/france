@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Tu ___ des roses. (offrir)"
+    answers: ["offres"]
+    explain: "В présent у offrir с tu пишем -es, с il — -e."
+  - q: "Mes ___ (travail, задания)."
+    answers: ["travaux"]
+    explain: "В обычном значении travail имеет множественное travaux."
+  - q: "Des ___ (feu)."
+    answers: ["feux"]
+    explain: "Jeu и feu получают x."
+  - q: "Nous ___ agir. (devoir)"
+    answers: ["devons"]
+    explain: "У devoir чередуются основы doiv- и dev-."
+  - q: "Il ___ la boîte. (ouvrir, présent)"
+    answers: ["ouvre"]
+    explain: "В présent окончания ouvrir похожи на окончания -er."

@@ -3,6 +3,7 @@ title: "Il est possible que… / il est probable que… — вероятност
 book: [803, 806, 810]
 also: {book-grammar: [728, 727]}
 sources:
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Subjunctive usage: doubt", url: "https://www.laits.utexas.edu/tex/gr/tas3b.html"}
   - {title: "Tex's French Grammar — Past subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas6.html"}
   - {title: "Le Point du FLE — Indicatif ou subjonctif ?", url: "https://www.lepointdufle.net/ressources_fle/subjonctif_indicatif.htm"}
@@ -95,4 +96,13 @@ explain: "*Peut-être que* — наречие → indicatif: **as**."
 ```
 
 ```exercise b08-probabilite-gap
+```
+
+```exercise b08-03-grammaire-contrast
+```
+
+```exercise b08-03-grammaire-recall
+```
+
+```exercise b08-03-grammaire-editor
 ```

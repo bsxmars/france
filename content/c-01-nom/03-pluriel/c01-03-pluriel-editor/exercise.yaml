@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Les vitrails sont restaurés."
+    answers: ["Les vitraux sont restaurés."]
+    explain: "У vitrail и corail окончание -ail переходит в -aux."
+  - q: "Ces détaux comptent."
+    answers: ["Ces détails comptent."]
+    explain: "Обычно существительные на -ail получают s."
+  - q: "Mes pneux glissent."
+    answers: ["Mes pneus glissent."]
+    explain: "Pneu и bleu относятся к исключениям на -eus."
+  - q: "Ses œils brillent."
+    answers: ["Ses yeux brillent."]
+    explain: "Обычная форма множественного числа œil — yeux."
+  - q: "Ces choixs étonnent."
+    answers: ["Ces choix étonnent."]
+    explain: "Слова на z и x во множественном числе не меняются."

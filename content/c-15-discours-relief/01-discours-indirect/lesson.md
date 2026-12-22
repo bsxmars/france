@@ -2,6 +2,7 @@
 title: "Косвенная речь: согласование, указатели, вводящие глаголы, discours indirect libre"
 book: [801]
 sources:
+  - {title: "Lingolia · Discours indirect", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/le-discours-indirect/exercices"}
   - {title: "Tex's French Grammar — Reported speech in the present", url: "https://www.laits.utexas.edu/tex/gr/tad1.html"}
   - {title: "Tex's French Grammar — Reported speech in the past", url: "https://www.laits.utexas.edu/tex/gr/tad2.html"}
   - {title: "Le Point du FLE — Discours rapporté, discours indirect", url: "https://www.lepointdufle.net/p/discoursrapporte.htm"}
@@ -139,4 +140,13 @@ explain: "Нет вводящего глагола и *que*, но времена
 ```
 
 ```exercise c15-indirect-choice
+```
+
+```exercise c15-01-discours-indirect-contrast
+```
+
+```exercise c15-01-discours-indirect-recall
+```
+
+```exercise c15-01-discours-indirect-editor
 ```

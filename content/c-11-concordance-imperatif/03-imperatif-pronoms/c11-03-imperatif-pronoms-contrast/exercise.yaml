@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___-le-moi !"
+    options: ["Donne","Donnes"]
+    answer: 0
+    explain: "Перед le или la у глагола на -er в команде на ты нет s."
+  - q: "___-en un !"
+    options: ["Achètes","Achète"]
+    answer: 0
+    explain: "Перед en восстанавливаем s."
+  - q: "Dis-___ !"
+    options: ["lui-le","le-lui"]
+    answer: 1
+    explain: "Прямой объект идёт перед lui или leur."
+  - q: "Ne ___ cache pas !"
+    options: ["me le","le me"]
+    answer: 0
+    explain: "В отрицательном императиве действует обычный порядок перед глаголом."
+  - q: "Occupe-___ !"
+    options: ["t'en","toi-en"]
+    answer: 0
+    explain: "Перед en ударная форма toi переходит в t'."

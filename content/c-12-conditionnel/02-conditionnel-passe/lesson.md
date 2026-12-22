@@ -2,6 +2,8 @@
 title: "Conditionnel passé и его книжная «вторая форма»"
 book: [723]
 sources:
+  - {title: "Lingolia · Proposition conditionnelle", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/proposition-conditionnelle/exercices"}
+  - {title: "Lingolia · Conditionnel", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/conditionnel/exercices"}
   - {title: "Tex's French Grammar — Past conditional", url: "https://www.laits.utexas.edu/tex/gr/tac2.html"}
   - {title: "Tex's French Grammar — Si clauses: summary", url: "https://www.laits.utexas.edu/tex/gr/tac3.html"}
 ---
@@ -105,4 +107,13 @@ explain: "*Eût* с циркумфлексом → subjonctif / 2-я форма 
 ```
 
 ```exercise c12-deuxieme-forme-choice
+```
+
+```exercise c12-02-conditionnel-passe-contrast
+```
+
+```exercise c12-02-conditionnel-passe-recall
+```
+
+```exercise c12-02-conditionnel-passe-editor
 ```

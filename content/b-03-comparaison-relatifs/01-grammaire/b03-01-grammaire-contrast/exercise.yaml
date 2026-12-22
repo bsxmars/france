@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Cette option est ___."
+    options: ["meilleure","mieux"]
+    answer: 0
+    explain: "Сравнивая качество предмета, согласуем meilleur с ним."
+  - q: "Il écrit ___ que moi."
+    options: ["meilleur","mieux"]
+    answer: 1
+    explain: "Сравнение действия требует наречия mieux."
+  - q: "Il a plus ___ temps."
+    options: ["que","de"]
+    answer: 1
+    explain: "Перед существительным количество вводим через de."
+  - q: "C'est ___ plus haute tour de la ville."
+    options: ["le","la"]
+    answer: 1
+    explain: "В превосходной степени прилагательного артикль согласуется с предметом, plus неизменно."
+  - q: "Elle est aussi forte ___ toi."
+    options: ["comme","que"]
+    answer: 1
+    explain: "Равенство признаков передаёт aussi … que."

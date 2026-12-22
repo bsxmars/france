@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Si on ___ au lac ?"
+    options: ["allait","irait"]
+    answer: 0
+    explain: "Мягкое предложение после si on допускает imparfait."
+  - q: "Je ___ vous parler. (смягчение)"
+    options: ["voulais","voulait"]
+    answer: 0
+    explain: "Imparfait первого лица на -ais смягчает просьбу."
+  - q: "Nous ___ alors ici. (imparfait)"
+    options: ["étudions","étudiions"]
+    answer: 1
+    explain: "Основа étudi- перед -ions и -iez даёт два i."
+  - q: "Il ___ dehors."
+    options: ["mangait","mangeait"]
+    answer: 1
+    explain: "У manger перед a сохраняем e, перед i оно излишне."
+  - q: "Je ___ la balle."
+    options: ["lancais","lançais"]
+    answer: 1
+    explain: "У lancer перед a нужна ç, перед i достаточно c."

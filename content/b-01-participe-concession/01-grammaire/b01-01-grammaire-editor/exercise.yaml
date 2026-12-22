@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ces marches sont fatiguantes."
+    answers: ["Ces marches sont fatigantes."]
+    explain: "В прилагательном fatigant нет u, окончание зависит от рода и числа."
+  - q: "Ces raisons sont convainquantes."
+    answers: ["Ces raisons sont convaincantes."]
+    explain: "В прилагательном convaincant пишем c."
+  - q: "Étant venu tôt, elles attendent."
+    answers: ["Étant venues tôt, elles attendent."]
+    explain: "С étant согласуем второе причастие с субъектом."
+  - q: "Les enfants lisants ce livre sourient."
+    answers: ["Les enfants lisant ce livre sourient."]
+    explain: "Причастие с дополнением или обстоятельством неизменно."
+  - q: "Ayants payé, elles partent."
+    answers: ["Ayant payé, elles partent."]
+    explain: "В сложном причастии ayant неизменно."

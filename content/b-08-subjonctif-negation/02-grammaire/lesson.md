@@ -3,6 +3,8 @@ title: "Je pense que… / je ne pense pas que… — subjonctif в выраже�
 book: [801, 805, 810]
 also: {book-grammar: [728, 726]}
 sources:
+  - {title: "Lingolia · Proposition complétive", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/propositions-completives/exercices"}
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Subjunctive usage: doubt", url: "https://www.laits.utexas.edu/tex/gr/tas3b.html"}
   - {title: "Le Point du FLE — Indicatif ou subjonctif ?", url: "https://www.lepointdufle.net/ressources_fle/subjonctif_indicatif.htm"}
 ---
@@ -103,4 +105,13 @@ explain: "*Espérer* → indicatif, обычно futur: **réussiras**."
 ```
 
 ```exercise b08-opinion-error
+```
+
+```exercise b08-02-grammaire-contrast
+```
+
+```exercise b08-02-grammaire-recall
+```
+
+```exercise b08-02-grammaire-editor
 ```

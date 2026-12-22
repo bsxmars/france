@@ -3,6 +3,8 @@ title: "Женский род существительных и прилагат
 book: [2702, 2703]
 also: {book-grammar: [102, 302]}
 sources:
+  - {title: "Lingolia · Terminaisons de l’adjectif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/les-terminaisons-de-ladjectif/exercices"}
+  - {title: "Lingolia · Noms", url: "https://francais.lingolia.com/fr/grammaire/noms/exercices"}
   - {title: "Tex's French Grammar — Gender: masculine, feminine", url: "https://www.laits.utexas.edu/tex/gr/no3.html"}
   - {title: "Tex's French Grammar — Adjectives: formation and placement", url: "https://www.laits.utexas.edu/tex/gr/adj2.html"}
   - {title: "Tex's French Grammar — Irregular adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj4.html"}
@@ -88,4 +90,13 @@ explain: "Женский род от *nouveau* — **nouvelle**. *Nouvel* — м
 ```
 
 ```exercise a27-feminin-error
+```
+
+```exercise a27-02-grammaire-contrast
+```
+
+```exercise a27-02-grammaire-recall
+```
+
+```exercise a27-02-grammaire-editor
 ```

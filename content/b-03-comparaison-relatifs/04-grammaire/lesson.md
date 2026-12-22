@@ -3,6 +3,7 @@ title: "Местоимения y и en; à lui, de lui"
 book: [304, 306, 310]
 also: {book-grammar: [405, 406, 407]}
 sources:
+  - {title: "Lingolia · Pronoms adverbiaux", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-adverbiaux/exercices"}
   - {title: "Tex's French Grammar — Pronoun y", url: "https://www.laits.utexas.edu/tex/gr/pro6.html"}
   - {title: "Tex's French Grammar — Pronoun en", url: "https://www.laits.utexas.edu/tex/gr/pro7.html"}
   - {title: "Tex's French Grammar — Indirect object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro8.html"}
@@ -91,4 +92,13 @@ explain: "*Penser à* + человек → **à + ударное местоим�
 ```
 
 ```exercise b03-y-en-error
+```
+
+```exercise b03-04-grammaire-contrast
+```
+
+```exercise b03-04-grammaire-recall
+```
+
+```exercise b03-04-grammaire-editor
 ```

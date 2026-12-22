@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il attend ___ midi. (до сих пор)"
+    options: ["depuis","pendant"]
+    answer: 0
+    explain: "Depuis связывает начало с продолжающимся действием."
+  - q: "Il est parti il y ___ deux mois."
+    options: ["à","a"]
+    answer: 1
+    explain: "В обороте il y a пишем форму avoir без акцента."
+  - q: "Ça fait dix jours ___ je lis."
+    options: ["qui","que"]
+    answer: 1
+    explain: "Вторую часть ça fait … que вводит que."
+  - q: "Elle a fini ___ dix minutes. (затратила)"
+    options: ["en","dans"]
+    answer: 0
+    explain: "En указывает затраченное время."
+  - q: "On part ___ une heure. (через)"
+    options: ["dans","depuis"]
+    answer: 0
+    explain: "Dans отсчитывает срок до будущего события."

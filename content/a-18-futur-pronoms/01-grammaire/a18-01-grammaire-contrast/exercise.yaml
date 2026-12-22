@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je vais ___ bientôt."
+    options: ["partir","parti"]
+    answer: 0
+    explain: "После aller в ближайшем будущем нужен инфинитив."
+  - q: "Elle vient ___ sortir."
+    options: ["à","de"]
+    answer: 1
+    explain: "Недавнее прошлое образуем через venir de."
+  - q: "Je vois Luc. Je ___ salue."
+    options: ["le","lui"]
+    answer: 0
+    explain: "Прямое дополнение мужского рода заменяем на le."
+  - q: "Je parle à Jo. Je ___ parle."
+    options: ["le","lui"]
+    answer: 1
+    explain: "Адресата в единственном числе заменяет lui."
+  - q: "Aux filles ? Il ___ écrit."
+    options: ["leurs","leur"]
+    answer: 1
+    explain: "Глагольное местоимение leur пишется без s."

@@ -2,6 +2,7 @@
 title: "Пассив: образование, par или de, границы пассива"
 book: [702]
 sources:
+  - {title: "Lingolia · Passif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/passif/exercices"}
   - {title: "Tex's French Grammar — Active voice vs. passive voice", url: "https://www.laits.utexas.edu/tex/gr/tav1.html"}
   - {title: "Le Point du FLE — Passif, actif", url: "https://www.lepointdufle.net/p/passif.htm"}
 ---
@@ -94,4 +95,13 @@ explain: "*Proposer qch **à** qn* — «мне» здесь косвенное 
 ```
 
 ```exercise c08-agent-choice
+```
+
+```exercise c08-02-grammaire-contrast
+```
+
+```exercise c08-02-grammaire-recall
+```
+
+```exercise c08-02-grammaire-editor
 ```

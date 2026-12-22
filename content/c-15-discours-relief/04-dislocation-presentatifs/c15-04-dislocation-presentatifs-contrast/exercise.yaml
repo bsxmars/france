@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Ce ___ m'inquiète, c'est le prix."
+    options: ["que","qui"]
+    answer: 1
+    explain: "Ce qui выполняет роль подлежащего."
+  - q: "Ce ___ je souhaite, c'est partir."
+    options: ["qui","que"]
+    answer: 1
+    explain: "Если подлежащее выражено, прямое дополнение вводим через ce que."
+  - q: "Ce ___ je rêve, c'est voyager."
+    options: ["dont","que"]
+    answer: 0
+    explain: "Конструкция с de требует ce dont."
+  - q: "Voilà le bus ___ arrive."
+    options: ["que","qui"]
+    answer: 1
+    explain: "В voilà … qui субъект действия определяет форму глагола."
+  - q: "Je n'attends ___ toi."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Ne … que выделяет единственный объект."

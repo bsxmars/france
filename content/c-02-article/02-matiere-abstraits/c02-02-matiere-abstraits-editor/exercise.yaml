@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Cela demande du prudence."
+    answers: ["Cela demande de la prudence."]
+    explain: "Перед женским родом на согласную ставим de la."
+  - q: "Cela exige du énergie."
+    answers: ["Cela exige de l'énergie."]
+    explain: "Перед гласной нужен частичный de l'."
+  - q: "Elle n'a pas de argent."
+    answers: ["Elle n'a pas d'argent."]
+    explain: "При полном отрицании частичный артикль меняется на de с возможной элизией."
+  - q: "Il faut de la calme."
+    answers: ["Il faut du calme."]
+    explain: "Неопределённое количество мужского неисчисляемого обозначает du."
+  - q: "Une pincée du farine suffit."
+    answers: ["Une pincée de farine suffit."]
+    explain: "После единицы количества перед веществом употребляем de."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il voulait qu'elle ___ libre. (être, imparfait du subjonctif)"
+    answers: ["fût"]
+    explain: "Циркумфлекс отличает fût от passé simple fut."
+  - q: "Il fallait qu'elle ___ (chanter, imparfait du subjonctif)."
+    answers: ["chantât"]
+    explain: "В третьем лице imparfait du subjonctif у -er пишем -ât."
+  - q: "Je regrettais qu'elle ___ menti. (avoir, imparfait du subjonctif)"
+    answers: ["eût"]
+    explain: "Книжное предшествование в subjonctif передаём через eût с причастием."
+  - q: "___ la liberté ! (vivre, пожелание)"
+    answers: ["Vive"]
+    explain: "В пожелании при единственном числе употребляем vive."
+  - q: "Qu'ils ___ ! (entrer)"
+    answers: ["entrent"]
+    explain: "Приказ третьему лицу выражаем через que и subjonctif."

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il a tout réparé en de une heure."
+    answers: ["Il a tout réparé en une heure."]
+    explain: "En указывает затраченное время."
+  - q: "Il travaille ici depuit lundi."
+    answers: ["Il travaille ici depuis lundi."]
+    explain: "Depuis связывает начало с продолжающимся действием."
+  - q: "Elle reviendra dedans dix jours."
+    answers: ["Elle reviendra dans dix jours."]
+    explain: "Dans отсчитывает срок до будущего события."
+  - q: "Ça fait un mois que il dort mal."
+    answers: ["Ça fait un mois qu'il dort mal."]
+    explain: "Вторую часть ça fait … que вводит que."
+  - q: "Il y à un an, je suis parti."
+    answers: ["Il y a un an, je suis parti."]
+    explain: "В обороте il y a пишем форму avoir без акцента."

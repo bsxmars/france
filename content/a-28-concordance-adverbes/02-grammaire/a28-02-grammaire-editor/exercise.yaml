@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle rit douxment."
+    answers: ["Elle rit doucement."]
+    explain: "Основа douce сохраняет c."
+  - q: "Elle nais à Paris en 1980."
+    answers: ["Elle naît à Paris en 1980.","Elle nait à Paris en 1980."]
+    explain: "В единственном числе naît, во множественном naissent."
+  - q: "J'aperçoit une tour."
+    answers: ["J'aperçois une tour."]
+    explain: "У apercevoir с je и tu пишем -çois."
+  - q: "Parle lentment !"
+    answers: ["Parle lentement !"]
+    explain: "К женской форме lente добавляем -ment."
+  - q: "Il connais Luc."
+    answers: ["Il connaît Luc.","Il connait Luc."]
+    explain: "В форме nous появляется -iss- после conna-."

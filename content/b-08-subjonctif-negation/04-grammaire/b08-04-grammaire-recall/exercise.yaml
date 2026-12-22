@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ni l'une ___ l'autre. (ни)"
+    answers: ["ni"]
+    explain: "В паре l'un и l'autre повторяем ni."
+  - q: "Il n'a ni chien ___ chat. (ни)"
+    answers: ["ni"]
+    explain: "После ne отрицательные члены соединяем через ni."
+  - q: "Ni sel ___ sucre. (ни)"
+    answers: ["ni"]
+    explain: "При перечислении повторяем ni."
+  - q: "Elle ___ mange ni pain ni riz. (отрицание)"
+    answers: ["ne"]
+    explain: "В письменной речи ni … ni при сказуемом сопровождает ne."
+  - q: "Sans peur ___ reproche. (ни)"
+    answers: ["ni"]
+    explain: "После sans вторую группу можно ввести через ni."

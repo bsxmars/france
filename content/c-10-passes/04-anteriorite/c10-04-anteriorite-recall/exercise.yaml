@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Quand elle ___ compris, elle partit. (avoir, passé simple)"
+    answers: ["eut"]
+    explain: "В passé antérieur употребляем eut без акцента."
+  - q: "Le train ___ (partir, plus-que-parfait) avant midi."
+    answers: ["était parti"]
+    explain: "Более раннее прошлое выражаем через imparfait вспомогательного и причастие."
+  - q: "À peine ___ sortie qu'il cria. (être, passé simple, инверсия)"
+    answers: ["fut-elle"]
+    explain: "После начального à peine в книжной речи возможна инверсия без лишнего t."
+  - q: "Elle venait ___ poser sa question. (только что)"
+    answers: ["de"]
+    explain: "Venir в imparfait с de обозначает только что завершённое действие."
+  - q: "Dès qu'elles furent ___ (entrer), il parla."
+    answers: ["entrées"]
+    explain: "После fut и furent в passé antérieur причастие согласуется."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "C'est nous qui ___ choisi."
+    options: ["ont","avons"]
+    answer: 1
+    explain: "После qui ориентируемся на лицо выделенного подлежащего."
+  - q: "C'est toi qui ___ responsable."
+    options: ["es","est"]
+    answer: 0
+    explain: "За toi следует второе лицо, за moi первое."
+  - q: "C'est à Luc ___ je pense."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Выделяем дополнение вместе с предлогом, затем ставим que."
+  - q: "C'est ici ___ je travaille."
+    options: ["qui","que"]
+    answer: 1
+    explain: "Выделенное обстоятельство присоединяем через que."
+  - q: "Ce sont eux ___ décident."
+    options: ["que","qui"]
+    answer: 1
+    explain: "Подлежащее присоединяем через qui с глаголом во множественном числе."

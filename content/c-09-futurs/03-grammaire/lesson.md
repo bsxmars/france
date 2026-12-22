@@ -2,6 +2,7 @@
 title: "Будущее в прошлом: futur dans le passé и allait + infinitif"
 book: [706, 708]
 sources:
+  - {title: "Lingolia · Conditionnel", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/conditionnel/exercices"}
   - {title: "Tex's French Grammar — Reported speech in the past", url: "https://www.laits.utexas.edu/tex/gr/tad2.html"}
   - {title: "Le Point du FLE — Conditionnel", url: "https://www.lepointdufle.net/p/conditionnel.htm"}
 ---
@@ -103,4 +104,13 @@ explain: "*Allait* + инфинитив — ближайшее будущее о
 ```
 
 ```exercise c09-allais-gap
+```
+
+```exercise c09-03-grammaire-contrast
+```
+
+```exercise c09-03-grammaire-recall
+```
+
+```exercise c09-03-grammaire-editor
 ```

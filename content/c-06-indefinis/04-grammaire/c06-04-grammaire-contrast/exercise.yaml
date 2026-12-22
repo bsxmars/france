@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ sont présents."
+    options: ["Tout","Tous"]
+    answer: 1
+    explain: "Самостоятельная форма мужского множественного — tous."
+  - q: "___ est prêt."
+    options: ["Tous","Tout"]
+    answer: 1
+    explain: "Нейтральное tout требует единственного числа."
+  - q: "Elle est ___ petite."
+    options: ["toute","tout"]
+    answer: 0
+    explain: "Перед женским прилагательным на согласную наречие tout согласуется."
+  - q: "Elle est ___ étonnée."
+    options: ["tout","tous"]
+    answer: 0
+    explain: "Перед гласной и немым h наречие tout неизменно."
+  - q: "___ les portes ferment."
+    options: ["Toutes","Toute"]
+    answer: 0
+    explain: "Женское множественное при существительном — toutes."

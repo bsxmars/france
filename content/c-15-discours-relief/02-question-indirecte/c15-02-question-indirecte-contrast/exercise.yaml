@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il ignore ___ tu viens. (ли)"
+    options: ["que","si"]
+    answer: 1
+    explain: "Косвенный общий вопрос вводим через si, перед il и ils используем s'."
+  - q: "Je demande ce ___ gêne Paul."
+    options: ["que","qui"]
+    answer: 1
+    explain: "В косвенном вопросе ce qui служит подлежащим."
+  - q: "Il demande ce ___ tu proposes."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Прямое дополнение выражает ce que с возможной элизией."
+  - q: "Je ne sais pas ___."
+    options: ["où il va","où va-t-il"]
+    answer: 0
+    explain: "Внутри косвенного вопроса нет инверсии с личным местоимением."
+  - q: "Elle demande ___ tu pars."
+    options: ["quand","quant"]
+    answer: 0
+    explain: "О времени спрашиваем через quand."

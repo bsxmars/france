@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Les cartes qu'ils se sont ___ (envoyer)."
+    answers: ["envoyées"]
+    explain: "Предшествующее прямое дополнение вызывает согласование независимо от se."
+  - q: "Ils se sont ___ (saluer)."
+    answers: ["salués"]
+    explain: "Взаимное se служит прямым дополнением, поэтому причастие согласуется."
+  - q: "Ils se sont ___ (parler)."
+    answers: ["parlé"]
+    explain: "Sourire, parler и nuire управляют à, поэтому se косвенное."
+  - q: "Ils se sont ___ compte du risque. (rendre)"
+    answers: ["rendu"]
+    explain: "В se rendre compte объект compte идёт после причастия."
+  - q: "Elle s'est ___ (couper) le doigt."
+    answers: ["coupé"]
+    explain: "Прямое дополнение следует за причастием, se косвенное."

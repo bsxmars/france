@@ -2,6 +2,7 @@
 title: "Si: полная таблица времён и «другие» si"
 book: [724]
 sources:
+  - {title: "Lingolia · Proposition conditionnelle", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/proposition-conditionnelle/exercices"}
   - {title: "Tex's French Grammar — Si clauses: summary", url: "https://www.laits.utexas.edu/tex/gr/tac3.html"}
   - {title: "Le Point du FLE — Conditionnel", url: "https://www.lepointdufle.net/p/conditionnel.htm"}
 ---
@@ -95,4 +96,13 @@ explain: "Imparfait в обеих частях и *toujours* → повторе�
 ```
 
 ```exercise c12-si-error
+```
+
+```exercise c12-03-correlation-si-contrast
+```
+
+```exercise c12-03-correlation-si-recall
+```
+
+```exercise c12-03-correlation-si-editor
 ```

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Écoutes la radio !"
+    answers: ["Écoute la radio !"]
+    explain: "В команде на ты у écouter нет s."
+  - q: "Entré dans la salle !"
+    answers: ["Entrez dans la salle !"]
+    explain: "В императиве на vous сохраняем -ez, подлежащее опускаем."
+  - q: "On restons ensemble."
+    answers: ["On reste ensemble."]
+    explain: "On требует третьего лица единственного числа."
+  - q: "Nous aimez le jazz."
+    answers: ["Nous aimons le jazz."]
+    explain: "С nous обычное окончание -ons."
+  - q: "Ce êtes ses cousins."
+    answers: ["Ce sont ses cousins."]
+    explain: "Перед множественным числом в письменной норме ставим ce sont."

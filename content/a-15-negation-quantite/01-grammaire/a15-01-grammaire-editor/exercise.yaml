@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Tu a raison."
+    answers: ["Tu as raison."]
+    explain: "С tu глагол avoir пишется as."
+  - q: "Combien du livres as-tu ?"
+    answers: ["Combien de livres as-tu ?"]
+    explain: "Перед названием считаемых предметов употребляем combien de."
+  - q: "Cela coûtent cher."
+    answers: ["Cela coûte cher."]
+    explain: "Нейтральное cela требует единственного числа."
+  - q: "Un peu du patience, s'il vous plaît !"
+    answers: ["Un peu de patience, s'il vous plaît !"]
+    explain: "Количество перед неопределённым веществом или группой требует de."
+  - q: "Elle n'a pas du frère."
+    answers: ["Elle n'a pas de frère."]
+    explain: "После полного отрицания неопределённый артикль заменяется на de."

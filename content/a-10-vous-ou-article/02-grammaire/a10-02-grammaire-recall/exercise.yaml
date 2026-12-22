@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elle revient ___ Lyon. (из)"
+    answers: ["de"]
+    explain: "Исходный город вводит de, направление — à."
+  - q: "___ la ville écoute. (весь)"
+    answers: ["Toute"]
+    explain: "Перед la ставим toute."
+  - q: "Il adore ___ cinéma. (опред.)"
+    answers: ["le"]
+    explain: "Общее предпочтение выражаем с определённым артиклем."
+  - q: "___ le village dort. (весь)"
+    answers: ["Tout"]
+    explain: "Перед le выбираем tout."
+  - q: "___ les matins. (все)"
+    answers: ["Tous"]
+    explain: "Мужское множественное — tous."

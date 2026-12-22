@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Le lac autour ___ on court. (de + lequel)"
+    answers: ["duquel"]
+    explain: "В составном предлоге de и lequel дают duquel."
+  - q: "La route sur ___ je roule. (lequel)"
+    answers: ["laquelle"]
+    explain: "Форма laquelle согласуется с женским существительным."
+  - q: "Les offres ___ je réponds. (à + lesquelles)"
+    answers: ["auxquelles"]
+    explain: "В женском множественном после à пишем auxquelles."
+  - q: "Les quais le long ___ on marche. (de + lesquels)"
+    answers: ["desquels"]
+    explain: "De и lesquels дают desquels."
+  - q: "Le réseau ___ il appartient. (à + lequel)"
+    answers: ["auquel"]
+    explain: "À и lequel дают auquel."

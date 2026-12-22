@@ -3,6 +3,7 @@ title: "Относительные местоимения: dont, où, lequel и 
 book: [302, 305, 310]
 also: {book-grammar: [408]}
 sources:
+  - {title: "Lingolia · Pronoms relatifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-relatifs/exercices"}
   - {title: "Tex's French Grammar — Relative pronouns qui and que", url: "https://www.laits.utexas.edu/tex/gr/pror1.html"}
   - {title: "Tex's French Grammar — Relative pronouns: ce qui, ce que", url: "https://www.laits.utexas.edu/tex/gr/pror2.html"}
   - {title: "Tex's French Grammar — Relative pronouns: dont, où, lequel", url: "https://www.laits.utexas.edu/tex/gr/pror3.html"}
@@ -100,4 +101,13 @@ explain: "*Près de* — составной предлог → **duquel** (de + 
 ```
 
 ```exercise b03-relatifs-choice
+```
+
+```exercise b03-02-grammaire-contrast
+```
+
+```exercise b03-02-grammaire-recall
+```
+
+```exercise b03-02-grammaire-editor
 ```

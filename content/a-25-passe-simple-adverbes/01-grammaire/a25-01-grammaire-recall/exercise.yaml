@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il ___ élu. (être, passé simple)"
+    answers: ["fut"]
+    explain: "В passé simple у fut нет циркумфлекса."
+  - q: "Elle ___ faim. (avoir, passé simple)"
+    answers: ["eut"]
+    explain: "У avoir форма passé simple eut без акцента."
+  - q: "Il ___ ensuite. (venir, passé simple)"
+    answers: ["vint"]
+    explain: "У venir в passé simple основа vin-."
+  - q: "Elle ___ soudain. (entrer, passé simple)"
+    answers: ["entra"]
+    explain: "В passé simple у -er с il ставим -a."
+  - q: "Elles ___ tôt. (partir, passé simple)"
+    answers: ["partirent"]
+    explain: "Partir в passé simple относится к ряду на i."

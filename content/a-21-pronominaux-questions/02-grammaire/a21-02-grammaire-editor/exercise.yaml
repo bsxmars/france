@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Nous sortissons du métro."
+    answers: ["Nous sortons du métro."]
+    explain: "У sortir и partir нет вставки -iss-."
+  - q: "Un beau appartement est libre."
+    answers: ["Un bel appartement est libre."]
+    explain: "Перед гласной и немым h форма beau меняется на bel."
+  - q: "Je part demain matin."
+    answers: ["Je pars demain matin."]
+    explain: "С je и tu у partir пишем pars."
+  - q: "Les même erreurs reviennent."
+    answers: ["Les mêmes erreurs reviennent."]
+    explain: "Même перед существительным согласуется в числе."
+  - q: "Mêmes les experts hésitent."
+    answers: ["Même les experts hésitent."]
+    explain: "Наречие même неизменно."

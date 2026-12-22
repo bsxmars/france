@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Voici une lampes."
+    answers: ["Voici des lampes."]
+    explain: "Множественное число неопределённого артикля — des."
+  - q: "Elle porte un jupe."
+    answers: ["Elle porte une jupe."]
+    explain: "Для женского рода нужен une."
+  - q: "Il a y une place libre."
+    answers: ["Il y a une place libre."]
+    explain: "В безличной конструкции y предшествует a."
+  - q: "Je vois une bateau."
+    answers: ["Je vois un bateau."]
+    explain: "Мужской род требует un."
+  - q: "Il y ont deux trains."
+    answers: ["Il y a deux trains."]
+    explain: "Il y a не меняется по числам."

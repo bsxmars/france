@@ -2,6 +2,7 @@
 title: "Формы и значения артикля"
 book: [201, 202]
 sources:
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Introduction to determiners", url: "https://www.laits.utexas.edu/tex/gr/det1.html"}
   - {title: "Tex's French Grammar — Definite articles", url: "https://www.laits.utexas.edu/tex/gr/det2.html"}
   - {title: "Tex's French Grammar — Indefinite articles", url: "https://www.laits.utexas.edu/tex/gr/det4.html"}
@@ -107,4 +108,13 @@ explain: "С частями тела, когда владелец ясен из 
 ```
 
 ```exercise c02-valeurs-gap
+```
+
+```exercise c02-01-valeurs-contrast
+```
+
+```exercise c02-01-valeurs-recall
+```
+
+```exercise c02-01-valeurs-editor
 ```

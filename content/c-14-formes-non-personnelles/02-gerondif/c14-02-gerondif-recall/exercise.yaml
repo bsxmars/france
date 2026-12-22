@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Tout ___ parlant, il dessine. (предлог)"
+    answers: ["en"]
+    explain: "Tout en подчёркивает одновременность или уступку."
+  - q: "En ___ levant, je souris. (se lever)"
+    answers: ["me"]
+    explain: "Возвратное местоимение зависит от субъекта главной части."
+  - q: "En ___ (être) prudent, tu réussiras."
+    answers: ["étant"]
+    explain: "Особые причастия — sachant, étant и ayant."
+  - q: "En ___ (ne pas parler), il écoute."
+    answers: ["ne parlant pas"]
+    explain: "В отрицательном gérondif ne и pas окружают причастие."
+  - q: "En ___ (écrire), je réfléchis."
+    answers: ["écrivant"]
+    explain: "Gérondif строится из en и формы на -ant."

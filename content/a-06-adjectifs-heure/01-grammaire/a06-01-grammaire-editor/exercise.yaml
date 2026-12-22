@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Voici une petit table."
+    answers: ["Voici une petite table."]
+    explain: "Petit обычно ставим перед существительным и согласуем в роде."
+  - q: "Elle est huit heures."
+    answers: ["Il est huit heures."]
+    explain: "Время сообщаем с безличным il."
+  - q: "Il est cinq heure."
+    answers: ["Il est cinq heures."]
+    explain: "После une берём единственное число, после trois и cinq — множественное."
+  - q: "La porte est vert."
+    answers: ["La porte est verte."]
+    explain: "В женском роде к vert добавляем e."
+  - q: "Les vélos sont noir."
+    answers: ["Les vélos sont noirs."]
+    explain: "Мужской род во множественном числе получает s."

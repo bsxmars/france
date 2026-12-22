@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il ___ peu. (écrire)"
+    answers: ["écrit"]
+    explain: "У écrire в третьем лице единственного числа пишем t."
+  - q: "Vous ___ à qui ? (écrire)"
+    answers: ["écrivez"]
+    explain: "Во множественном числе écrire появляется v."
+  - q: "Je ___ la suite. (lire)"
+    answers: ["lis"]
+    explain: "У lire с je и tu окончание -s."
+  - q: "Nous ___ ça. (lire)"
+    answers: ["lisons"]
+    explain: "Основа множественного числа lire — lis-."
+  - q: "Elles ___ ici. (écrire)"
+    answers: ["écrivent"]
+    explain: "В форме écrivent сохраняем v и окончание -ent."

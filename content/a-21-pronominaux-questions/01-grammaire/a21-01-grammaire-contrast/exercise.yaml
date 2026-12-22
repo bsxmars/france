@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Léa s'est ___."
+    options: ["levé","levée"]
+    answer: 1
+    explain: "Когда se служит прямым дополнением, причастие согласуется с ним."
+  - q: "Ils se ___ reposés."
+    options: ["ont","sont"]
+    answer: 1
+    explain: "Местоименные глаголы в passé composé требуют être."
+  - q: "Elle s'est ___ les mains."
+    options: ["lavé","lavée"]
+    answer: 0
+    explain: "Прямое дополнение после глагола исключает согласование с se."
+  - q: "À ___ parles-tu ? (кому)"
+    options: ["qui","que"]
+    answer: 0
+    explain: "После à о человеке спрашиваем через qui, глагол согласуем с tu."
+  - q: "___ cherches-tu ? (предмет)"
+    options: ["Qui","Que"]
+    answer: 1
+    explain: "Вопрос к предмету начинается с que или qu'."

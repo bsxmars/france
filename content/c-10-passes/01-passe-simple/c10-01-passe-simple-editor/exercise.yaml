@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il pût enfin parler."
+    answers: ["Il put enfin parler."]
+    explain: "В изъявительном passé simple пишем put без акцента."
+  - q: "Elle a venue hier."
+    answers: ["Elle est venue hier."]
+    explain: "При замене книжной формы у venir и advenir нужен être."
+  - q: "Ils prendèrent place."
+    answers: ["Ils prirent place."]
+    explain: "У prendre в passé simple основа pri-."
+  - q: "Nous parlames de lui."
+    answers: ["Nous parlâmes de lui."]
+    explain: "В passé simple у -er формы nous и vous получают â."
+  - q: "Il tenit bon."
+    answers: ["Il tint bon."]
+    explain: "Tenir образует passé simple с in."

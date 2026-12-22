@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ frappe ? (человек)"
+    options: ["Qui","Que"]
+    answer: 0
+    explain: "Qui как подлежащее требует единственного числа."
+  - q: "Qu'est-ce ___ tombe ?"
+    options: ["que","qui"]
+    answer: 1
+    explain: "О предмете-подлежащем спрашиваем через qui после qu'est-ce."
+  - q: "Il ___ Luc."
+    options: ["attend","attends"]
+    answer: 0
+    explain: "В третьем лице attendre заканчивается на d."
+  - q: "Nous ___ la côte."
+    options: ["voyons","voions"]
+    answer: 0
+    explain: "Перед -ons и -ez у voir пишем y."
+  - q: "Deux ___ euros."
+    options: ["cent","cents"]
+    answer: 1
+    explain: "Умноженное cent получает s только в конце числительного."

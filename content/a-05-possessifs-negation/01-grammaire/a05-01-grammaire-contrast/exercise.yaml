@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Léa cherche ___ frère."
+    options: ["sa","son"]
+    answer: 1
+    explain: "Притяжательное слово согласуется с предметом или лицом после него. Frère, père и fils мужского рода."
+  - q: "Il voit ___ mère."
+    options: ["son","sa"]
+    answer: 1
+    explain: "Женский род перед согласной требует sa независимо от пола владельца."
+  - q: "___ amie est là."
+    options: ["Ma","Mon"]
+    answer: 1
+    explain: "Перед гласной даже в женском роде выбираем mon."
+  - q: "___écoute Paul."
+    options: ["J'","Je"]
+    answer: 0
+    explain: "Перед гласной или немым h форма je сокращается до j'."
+  - q: "___ médecin. (профессия)"
+    options: ["Il est","Il a"]
+    answer: 0
+    explain: "Профессию после être без уточнения называем без артикля."

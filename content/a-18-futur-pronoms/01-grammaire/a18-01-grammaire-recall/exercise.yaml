@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Nous venons ___ finir. (только что)"
+    answers: ["de"]
+    explain: "Недавнее прошлое образуем через venir de."
+  - q: "À Zoé ? Je ___ téléphone. (ей)"
+    answers: ["lui"]
+    explain: "Адресата в единственном числе заменяет lui."
+  - q: "Aux enfants ? On ___ répond. (им)"
+    answers: ["leur"]
+    explain: "Глагольное местоимение leur пишется без s."
+  - q: "Paul arrive. Tu ___ vois ? (его)"
+    answers: ["le"]
+    explain: "Прямое дополнение мужского рода заменяем на le."
+  - q: "Il va ___ (lire) ce soir."
+    answers: ["lire"]
+    explain: "После aller в ближайшем будущем нужен инфинитив."

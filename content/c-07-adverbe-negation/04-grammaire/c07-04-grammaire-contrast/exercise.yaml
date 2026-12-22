@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ne puis ___ consentir."
+    options: ["pointe","point"]
+    answer: 1
+    explain: "Книжное point заменяет pas и не меняется."
+  - q: "Il ne lit ___."
+    options: ["guère","guères"]
+    answer: 0
+    explain: "Guère означает «почти не» и не получает s."
+  - q: "Je n'ose ___."
+    options: ["répondu","répondre"]
+    answer: 1
+    explain: "Oser допускает книжное ne без pas перед инфинитивом."
+  - q: "Je crains qu'il ne ___."
+    options: ["vienne","vient"]
+    answer: 0
+    explain: "После craindre возможен ne explétif с subjonctif."
+  - q: "Avant ___il ne parte…"
+    options: ["que","qu'"]
+    answer: 1
+    explain: "Перед il и elle союз que сокращается даже при факультативном ne."

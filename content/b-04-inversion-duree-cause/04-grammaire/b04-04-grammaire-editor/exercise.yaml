@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "C'est pourquois elle accepte."
+    answers: ["C'est pourquoi elle accepte."]
+    explain: "C'est pourquoi вводит следствие."
+  - q: "Il rit, si bien que il pleure."
+    answers: ["Il rit, si bien qu'il pleure."]
+    explain: "Следствие вводит si bien que."
+  - q: "Il est tard, dont je pars."
+    answers: ["Il est tard, donc je pars."]
+    explain: "Союз donc отличается от относительного dont."
+  - q: "Il a tant de amis qu'il sourit."
+    answers: ["Il a tant d'amis qu'il sourit."]
+    explain: "Перед существительным после tant и tellement нужен de."
+  - q: "Il est s'y fort qu'il gagne."
+    answers: ["Il est si fort qu'il gagne."]
+    explain: "Si усиливает признак перед que."

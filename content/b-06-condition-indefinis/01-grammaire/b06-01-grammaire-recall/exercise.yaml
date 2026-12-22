@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Au cas où il ___ froid. (faire)"
+    answers: ["ferait"]
+    explain: "Au cas où сочетается с conditionnel."
+  - q: "À moins qu'elle ___ (refuser), je signe."
+    answers: ["refuse","ne refuse"]
+    explain: "À moins que требует subjonctif, ne факультативно."
+  - q: "Si tu ___ (venir, présent), je reste."
+    answers: ["viens"]
+    explain: "После si в реальном условии ставим présent."
+  - q: "Pourvu que tu ___ venir ! (pouvoir)"
+    answers: ["puisses"]
+    explain: "После pourvu que ставим subjonctif."
+  - q: "À condition qu'il ___ libre. (être)"
+    answers: ["soit"]
+    explain: "À condition que требует subjonctif."

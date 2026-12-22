@@ -3,6 +3,8 @@ title: "Форма vous; вопрос с où"
 book: [1001, 1002]
 also: {book-grammar: [704, 1104, 1111, 1125]}
 sources:
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
+  - {title: "Lingolia · Phrase interrogative", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-phrase-interrogative/exercices"}
   - {title: "Tex's French Grammar — dire, lire, écrire", url: "https://www.laits.utexas.edu/tex/gr/virr11.html"}
   - {title: "Tex's French Grammar — faire", url: "https://www.laits.utexas.edu/tex/gr/virr5.html"}
   - {title: "Tex's French Grammar — Interrogative words: où, quand, comment", url: "https://www.laits.utexas.edu/tex/gr/int7.html"}
@@ -93,4 +95,13 @@ explain: "Подлежащее *Marc* и прямое дополнение *les 
 ```
 
 ```exercise a10-ou-transform
+```
+
+```exercise a10-01-grammaire-contrast
+```
+
+```exercise a10-01-grammaire-recall
+```
+
+```exercise a10-01-grammaire-editor
 ```

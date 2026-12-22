@@ -3,6 +3,7 @@ title: "Conditionnel: смягчить, предположить, упрекну
 book: [602, 605, 610]
 also: {book-grammar: [722, 723, 725]}
 sources:
+  - {title: "Lingolia · Conditionnel", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/conditionnel/exercices"}
   - {title: "Tex's French Grammar — Conditional", url: "https://www.laits.utexas.edu/tex/gr/tac1.html"}
   - {title: "Tex's French Grammar — Past conditional", url: "https://www.laits.utexas.edu/tex/gr/tac2.html"}
   - {title: "Le Point du FLE — Conditionnel", url: "https://www.lepointdufle.net/p/conditionnel.htm"}
@@ -108,4 +109,13 @@ explain: "Разные подлежащие → *que* + subjonctif; действ
 ```
 
 ```exercise b06-conditionnel-error
+```
+
+```exercise b06-02-grammaire-contrast
+```
+
+```exercise b06-02-grammaire-recall
+```
+
+```exercise b06-02-grammaire-editor
 ```

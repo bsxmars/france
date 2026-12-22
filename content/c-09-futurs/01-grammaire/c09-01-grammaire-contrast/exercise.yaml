@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "En 1789, la foule ___ la Bastille."
+    options: ["prends","prend"]
+    answer: 1
+    explain: "Историческое настоящее сохраняет обычные окончания présent."
+  - q: "La Terre ___ autour du Soleil."
+    options: ["tournent","tourne"]
+    answer: 1
+    explain: "Общую закономерность выражает présent."
+  - q: "Demain, je ___ tôt. (présent)"
+    options: ["part","pars"]
+    answer: 1
+    explain: "Настоящее может обозначать запланированное будущее."
+  - q: "Je ___ ici depuis mai."
+    options: ["vis","vit"]
+    answer: 0
+    explain: "Продолжающееся состояние с depuis допускает présent."
+  - q: "Je vous ___."
+    options: ["remercies","remercie"]
+    answer: 1
+    explain: "В речевой формуле глагол согласуется с je, vous здесь дополнение."

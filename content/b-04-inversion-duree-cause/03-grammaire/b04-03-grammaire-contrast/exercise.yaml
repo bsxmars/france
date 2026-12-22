@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Parce ___ je travaille."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Перед гласной в parce que нужна элизия."
+  - q: "___il est là, commençons."
+    options: ["Puisque","Puisqu'"]
+    answer: 1
+    explain: "Перед il, elle и on в puisque выпадает e."
+  - q: "Grâce ___ toi, on a réussi."
+    options: ["de","à"]
+    answer: 1
+    explain: "Благоприятную причину вводим через grâce à."
+  - q: "À cause ___ toi, on est en retard."
+    options: ["à","de"]
+    answer: 1
+    explain: "В à cause de предлог сливается с le и les."
+  - q: "À force ___ lire, il progresse."
+    options: ["à","de"]
+    answer: 1
+    explain: "Повторяющуюся причину выражаем через à force de."

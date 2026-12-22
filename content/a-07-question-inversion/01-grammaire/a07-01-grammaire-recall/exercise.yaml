@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "C'est ___ voisine. (неопред.)"
+    answers: ["une"]
+    explain: "В женском роде ставим une."
+  - q: "Tu ___ (habiter) à Brest."
+    answers: ["habites"]
+    explain: "У habiter с il или elle окончание -e, с tu — -es."
+  - q: "C'est ___ musicien. (неопред.)"
+    answers: ["un"]
+    explain: "После c'est перед названием профессии нужен артикль."
+  - q: "Je ___ (être) suisse."
+    answers: ["suis"]
+    explain: "В единственном числе être меняет основу и окончание."
+  - q: "Zoé est ___ (français)."
+    answers: ["française"]
+    explain: "Прилагательное национальности согласуется с подлежащим."

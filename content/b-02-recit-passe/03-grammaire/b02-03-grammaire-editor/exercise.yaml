@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Les filles sont parti ensemble."
+    answers: ["Les filles sont parties ensemble."]
+    explain: "При être ориентируемся на род и число подлежащего."
+  - q: "La lettre que j'ai lu est brève."
+    answers: ["La lettre que j'ai lue est brève."]
+    explain: "Предшествующее прямое дополнение женского рода требует e."
+  - q: "Elle a vendue sa maison."
+    answers: ["Elle a vendu sa maison."]
+    explain: "Дополнение после причастия не вызывает согласования с avoir."
+  - q: "Elles se sont écrites hier."
+    answers: ["Elles se sont écrit hier."]
+    explain: "У этих глаголов se — косвенное дополнение с à."
+  - q: "Les notes que j'ai pris sont utiles."
+    answers: ["Les notes que j'ai prises sont utiles."]
+    explain: "Прямое дополнение женского множественного перед avoir даёт -es."

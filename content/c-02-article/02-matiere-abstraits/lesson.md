@@ -2,6 +2,7 @@
 title: "Артикль перед вещественными и абстрактными существительными"
 book: [203]
 sources:
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Partitive articles", url: "https://www.laits.utexas.edu/tex/gr/det5.html"}
   - {title: "Tex's French Grammar — Definite articles", url: "https://www.laits.utexas.edu/tex/gr/det2.html"}
   - {title: "Le Point du FLE — Les articles", url: "https://www.lepointdufle.net/p/articles.htm"}
@@ -93,4 +94,13 @@ explain: "Абстрактное существительное с опреде�
 ```
 
 ```exercise c02-abstraits-transform
+```
+
+```exercise c02-02-matiere-abstraits-contrast
+```
+
+```exercise c02-02-matiere-abstraits-recall
+```
+
+```exercise c02-02-matiere-abstraits-editor
 ```

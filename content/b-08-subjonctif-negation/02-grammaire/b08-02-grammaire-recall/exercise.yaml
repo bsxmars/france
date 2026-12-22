@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Je crois que tu ___ peur. (avoir, présent)"
+    answers: ["as"]
+    explain: "После утвердительного мнения у tu форма as."
+  - q: "Je doute que tu ___ demain. (venir, subjonctif)"
+    answers: ["viennes"]
+    explain: "В subjonctif глагол согласуется с подлежащим придаточного."
+  - q: "Je crois qu'il ___ là. (être, indicatif présent)"
+    answers: ["est"]
+    explain: "Уверенное мнение обычно выражаем через indicatif."
+  - q: "Je ne pense pas qu'elle ___ prête. (être, subjonctif)"
+    answers: ["soit"]
+    explain: "Сомнение допускает subjonctif, форма il — soit."
+  - q: "Penses-tu qu'elle ___ peur ? (avoir, subjonctif)"
+    answers: ["ait"]
+    explain: "У avoir в третьем лице subjonctif пишем ait."

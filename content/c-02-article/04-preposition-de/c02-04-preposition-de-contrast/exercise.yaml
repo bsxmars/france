@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Bien ___ gens hésitent."
+    options: ["des","de les"]
+    answer: 0
+    explain: "В значении «многие» закрепилось bien des."
+  - q: "La plupart ___ sièges sont libres."
+    options: ["de les","des"]
+    answer: 1
+    explain: "С определённым множеством de и les дают des."
+  - q: "Beaucoup ___ routes ferment."
+    options: ["de","du"]
+    answer: 0
+    explain: "После количества в общем значении ставим de или d'."
+  - q: "___ longues années passent."
+    options: ["Du","De"]
+    answer: 1
+    explain: "Перед прилагательным во множественном числе в письменной норме ставим de."
+  - q: "Il parle ___ dossier."
+    options: ["du","de le"]
+    answer: 0
+    explain: "При управлении с de определённый артикль сохраняется в форме du."

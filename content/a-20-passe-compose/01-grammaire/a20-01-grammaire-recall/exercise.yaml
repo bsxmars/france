@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elle ___ mangé. (a + déjà)"
+    answers: ["a déjà"]
+    explain: "Короткое déjà обычно ставим между вспомогательным и причастием."
+  - q: "Elles ___ lu. (вспомогательный)"
+    answers: ["ont"]
+    explain: "Dormir, lire и travailler образуют passé composé с avoir."
+  - q: "Je ___ compris. (ne + avoir + pas)"
+    answers: ["n'ai pas"]
+    explain: "В отрицании ne и pas окружают вспомогательный глагол."
+  - q: "Léa est ___ (venir)."
+    answers: ["venue"]
+    explain: "С être причастие согласуется с подлежащим женского рода."
+  - q: "Elle a ___ (chanter) seule."
+    answers: ["chanté"]
+    explain: "Причастие глагола на -er заканчивается на é."

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "À qui pense-tu ?"
+    answers: ["À qui penses-tu ?"]
+    explain: "После à о человеке спрашиваем через qui, глагол согласуем с tu."
+  - q: "Zoé s'est lavée les cheveux."
+    answers: ["Zoé s'est lavé les cheveux."]
+    explain: "Прямое дополнение после глагола исключает согласование с se."
+  - q: "Anna s'est levé tard."
+    answers: ["Anna s'est levée tard."]
+    explain: "Когда se служит прямым дополнением, причастие согласуется с ним."
+  - q: "Que as-tu acheté ?"
+    answers: ["Qu'as-tu acheté ?"]
+    explain: "Вопрос к предмету начинается с que или qu'."
+  - q: "Ils se ont couchés."
+    answers: ["Ils se sont couchés."]
+    explain: "Местоименные глаголы в passé composé требуют être."

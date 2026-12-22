@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "On ___ succédé au directeur. (avoir, présent)"
+    answers: ["a"]
+    explain: "При косвенном дополнении личный пассив часто заменяет актив с on."
+  - q: "Le décret est signé ___ le ministre. (кем)"
+    answers: ["par"]
+    explain: "Активного исполнителя вводит par."
+  - q: "Le rapport ___ publié. (être, passé composé)"
+    answers: ["a été"]
+    explain: "В прошедшем пассиве само être образует passé composé с avoir."
+  - q: "Ces lettres sont ___ (signer)."
+    answers: ["signées"]
+    explain: "Причастие пассива получает женское множественное."
+  - q: "Le sol est couvert ___ neige. (вещество)"
+    answers: ["de"]
+    explain: "Для описания окружающих предметов и покрытия подходит de."

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Nous commencons tôt."
+    answers: ["Nous commençons tôt."]
+    explain: "Перед -ons нужна ç для звука [с]."
+  - q: "Nous mangons ensemble."
+    answers: ["Nous mangeons ensemble."]
+    explain: "Перед -ons буква e сохраняет мягкое g."
+  - q: "Tu se lèves tôt."
+    answers: ["Tu te lèves tôt."]
+    explain: "Возвратное местоимение согласуется с подлежащим."
+  - q: "Ils prenent des notes."
+    answers: ["Ils prennent des notes."]
+    explain: "В третьем лице множественного числа prendre удваивает n."
+  - q: "Nous se levons."
+    answers: ["Nous nous levons."]
+    explain: "При nous и vous повторяем соответствующее местоимение."

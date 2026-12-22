@@ -2,6 +2,8 @@
 title: "Косвенный вопрос: si, ce qui, ce que, порядок слов и инверсия"
 book: [901]
 sources:
+  - {title: "Lingolia · Discours indirect", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/le-discours-indirect/exercices"}
+  - {title: "Lingolia · Interrogation indirecte", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/interrogation-indirecte/exercices"}
   - {title: "Le Point du FLE — L'interrogation", url: "https://www.lepointdufle.net/p/interrogation.htm"}
   - {title: "Tex's French Grammar — Reported speech in the past", url: "https://www.laits.utexas.edu/tex/gr/tad2.html"}
 ---
@@ -90,4 +92,13 @@ explain: "Местоимение-подлежащее в косвенном во
 ```
 
 ```exercise c15-question-traduction
+```
+
+```exercise c15-02-question-indirecte-contrast
+```
+
+```exercise c15-02-question-indirecte-recall
+```
+
+```exercise c15-02-question-indirecte-editor
 ```

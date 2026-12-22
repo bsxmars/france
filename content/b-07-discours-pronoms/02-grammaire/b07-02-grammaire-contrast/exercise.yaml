@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "« Je pars. » Il a dit qu'il ___."
+    options: ["partais","partait"]
+    answer: 1
+    explain: "Одновременность с прошлым сообщением передаёт imparfait."
+  - q: "« J'ai fini. » Elle a dit qu'elle ___ fini. (сдвиг)"
+    options: ["aura","avait"]
+    answer: 1
+    explain: "Для более раннего факта используем plus-que-parfait."
+  - q: "« Je viendrai. » Il a dit qu'il ___."
+    options: ["viendrai","viendrait"]
+    answer: 1
+    explain: "Будущее при сдвиге получает форму conditionnel."
+  - q: "Demain → le ___."
+    options: ["veille","lendemain"]
+    answer: 1
+    explain: "Относительно прошлого различаем la veille и le lendemain."
+  - q: "Ce jour-___, il neigeait."
+    options: ["là","la"]
+    answer: 0
+    explain: "При дистанцировании добавляем -là с акцентом."

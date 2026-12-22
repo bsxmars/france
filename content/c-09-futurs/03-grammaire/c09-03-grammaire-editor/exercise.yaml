@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle savait que j'aurait faim."
+    answers: ["Elle savait que j'aurais faim."]
+    explain: "Для je и tu берём основу aur- с окончанием -ais."
+  - q: "Elle dit hier qu'elle partirais."
+    answers: ["Elle dit hier qu'elle partirait."]
+    explain: "При подлежащем il или elle будущее из прошлого заканчивается на -ait."
+  - q: "Il croyait que nous seriez seuls."
+    answers: ["Il croyait que nous serions seuls."]
+    explain: "К ser- добавляем -ions или -iez."
+  - q: "J'allait parler."
+    answers: ["J'allais parler."]
+    explain: "Недавнее намерение в прошлом выражает aller в imparfait с инфинитивом."
+  - q: "Nous allions entrés."
+    answers: ["Nous allions entrer."]
+    explain: "После allait и allaient нужен инфинитив."

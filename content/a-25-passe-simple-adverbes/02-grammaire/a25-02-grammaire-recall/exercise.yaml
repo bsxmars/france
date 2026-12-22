@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elles parlent ___ moins fort. (артикль)"
+    answers: ["le"]
+    explain: "Перед наречием в превосходной степени le неизменно."
+  - q: "Il joue ___ (лучше)."
+    answers: ["mieux"]
+    explain: "Сравнительная степень bien — mieux."
+  - q: "Elle dort ___ que lui. (столько же)"
+    answers: ["autant"]
+    explain: "При сравнении количества действия используем autant."
+  - q: "Aussi bien ___ toi. (как)"
+    answers: ["que"]
+    explain: "Равенство передаёт aussi … que."
+  - q: "Il lit moins vite ___ moi. (чем)"
+    answers: ["que"]
+    explain: "Сопоставление вводит que."

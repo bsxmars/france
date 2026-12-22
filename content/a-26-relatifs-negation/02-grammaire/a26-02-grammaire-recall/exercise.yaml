@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il ne lit ni romans ___ journaux."
+    answers: ["ni"]
+    explain: "Однородные члены соединяем повтором ni."
+  - q: "Je ne mens ___. (никогда)"
+    answers: ["jamais"]
+    explain: "Ne … jamais отрицает повторяемость."
+  - q: "On ne voit ___. (ничего)"
+    answers: ["rien"]
+    explain: "Rien заменяет предмет отрицания."
+  - q: "Il ne connaît ___ ici. (никого)"
+    answers: ["personne"]
+    explain: "Personne отрицает наличие людей, перед глаголом сохраняем ne."
+  - q: "Il ne dort ___. (больше)"
+    answers: ["plus"]
+    explain: "Ne … plus обозначает прекращение."

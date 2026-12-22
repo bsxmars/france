@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il veut savoir ___ on part. (когда)"
+    answers: ["quand"]
+    explain: "О времени спрашиваем через quand."
+  - q: "Dis-moi ___ (куда ты идёшь, aller)."
+    answers: ["où tu vas"]
+    explain: "Внутри косвенного вопроса нет инверсии с личным местоимением."
+  - q: "Dis-moi ___ Luc vient. (ли)"
+    answers: ["si"]
+    explain: "Косвенный общий вопрос вводим через si, перед il и ils используем s'."
+  - q: "On ignore ce ___ Luc veut. (связка)"
+    answers: ["que"]
+    explain: "Прямое дополнение выражает ce que с возможной элизией."
+  - q: "Dites-moi ce ___ manque ici. (связка)"
+    answers: ["qui"]
+    explain: "В косвенном вопросе ce qui служит подлежащим."

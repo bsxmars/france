@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ce que il réclame, c'est du temps."
+    answers: ["Ce qu'il réclame, c'est du temps."]
+    explain: "Если подлежащее выражено, прямое дополнение вводим через ce que."
+  - q: "Voilà les invités qui entre."
+    answers: ["Voilà les invités qui entrent."]
+    explain: "В voilà … qui субъект действия определяет форму глагола."
+  - q: "Ce que reste, c'est la peur."
+    answers: ["Ce qui reste, c'est la peur."]
+    explain: "Ce qui выполняет роль подлежащего."
+  - q: "Il n'y a que elle ici."
+    answers: ["Il n'y a qu'elle ici."]
+    explain: "Ne … que выделяет единственный объект."
+  - q: "Ce que il a besoin, c'est du repos."
+    answers: ["Ce dont il a besoin, c'est du repos."]
+    explain: "Конструкция с de требует ce dont."

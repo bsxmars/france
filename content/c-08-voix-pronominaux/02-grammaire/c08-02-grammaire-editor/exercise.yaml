@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Le jury est présidé à Luc."
+    answers: ["Le jury est présidé par Luc."]
+    explain: "Активного исполнителя вводит par."
+  - q: "Les mesures seront annoncé."
+    answers: ["Les mesures seront annoncées."]
+    explain: "Причастие пассива получает женское множественное."
+  - q: "Le pont a était fermé."
+    answers: ["Le pont a été fermé."]
+    explain: "В прошедшем пассиве само être образует passé composé с avoir."
+  - q: "On ont obéi au juge."
+    answers: ["On a obéi au juge."]
+    explain: "При косвенном дополнении личный пассив часто заменяет актив с on."
+  - q: "Le lac est entouré du montagnes."
+    answers: ["Le lac est entouré de montagnes."]
+    explain: "Для описания окружающих предметов и покрытия подходит de."

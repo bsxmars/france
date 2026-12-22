@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "On ___ agir."
+    options: ["doivent","doit"]
+    answer: 1
+    explain: "После on глагол стоит в единственном числе."
+  - q: "___ juge vote."
+    options: ["Chacun","Chaque"]
+    answer: 1
+    explain: "Каждый перед существительным — chaque."
+  - q: "___ recours possible."
+    options: ["Aucun","Aucune"]
+    answer: 0
+    explain: "Aucun согласуем с существительным."
+  - q: "___ cent pages. (около)"
+    options: ["Quelque","Quelques"]
+    answer: 0
+    explain: "Перед числом в значении «около» quelque неизменно."
+  - q: "___ ment perd."
+    options: ["Quiconque","Quiconques"]
+    answer: 0
+    explain: "Quiconque требует единственного числа."

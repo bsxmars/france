@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Si tu ___, j'irai."
+    options: ["accepteras","acceptes"]
+    answer: 1
+    explain: "После si в реальном условии ставим présent."
+  - q: "À condition que tu ___ vite."
+    options: ["fais","fasses"]
+    answer: 1
+    explain: "À condition que требует subjonctif."
+  - q: "Pourvu qu'il ___ raison !"
+    options: ["a","ait"]
+    answer: 1
+    explain: "После pourvu que ставим subjonctif."
+  - q: "À moins qu'il ___, je sors."
+    options: ["pleuve","pleut"]
+    answer: 0
+    explain: "À moins que требует subjonctif, ne факультативно."
+  - q: "Au cas où tu ___, préviens-moi."
+    options: ["viendras","viendrais"]
+    answer: 1
+    explain: "Au cas où сочетается с conditionnel."

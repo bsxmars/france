@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il avait ___ la veille. (pleuvoir)"
+    answers: ["plu"]
+    explain: "Причастие pleuvoir — plu."
+  - q: "Il ___ déjà payé. (avoir, imparfait)"
+    answers: ["avait"]
+    explain: "В plus-que-parfait вспомогательный ставим в imparfait."
+  - q: "Elles étaient ___ (partir)."
+    answers: ["parties"]
+    explain: "После être согласуем причастие с подлежащим."
+  - q: "Il a ___ courir. (falloir)"
+    answers: ["fallu"]
+    explain: "Сохраняем двойное l в fallait и fallu."
+  - q: "Vous ___ bien. (traduire)"
+    answers: ["traduisez"]
+    explain: "У traduire появляется одинарное s."

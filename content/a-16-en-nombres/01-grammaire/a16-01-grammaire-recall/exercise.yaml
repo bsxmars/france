@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Vous ___ là ? (être)"
+    answers: ["êtes"]
+    explain: "У être разные основы для nous и vous."
+  - q: "___ (36, словом)"
+    answers: ["trente-six"]
+    explain: "Числа от двадцати до шестидесяти девяти строим от названия десятка."
+  - q: "Il ___ la table. (mettre)"
+    answers: ["met"]
+    explain: "В третьем лице единственного числа mettre теряет второе t и s."
+  - q: "___ (60, словом)"
+    answers: ["soixante"]
+    explain: "Различай seize и soixante по написанию и значению."
+  - q: "J'___ prends trois. (из них)"
+    answers: ["en"]
+    explain: "При количестве en заменяет существительное."

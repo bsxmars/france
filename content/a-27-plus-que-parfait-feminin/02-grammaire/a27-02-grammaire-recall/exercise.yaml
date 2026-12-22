@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Une ___ idée. (bon)"
+    answers: ["bonne"]
+    explain: "Перед женским e в bonne удваиваем n."
+  - q: "Une page ___ (blanc)."
+    answers: ["blanche"]
+    explain: "Особая женская форма blanc — blanche."
+  - q: "La ___ (directeur)."
+    answers: ["directrice"]
+    explain: "В этой группе -teur меняется на -trice."
+  - q: "Une ___ (danseur)."
+    answers: ["danseuse"]
+    explain: "У этих названий профессий -eur переходит в -euse."
+  - q: "Une voix ___ (vif)."
+    answers: ["vive"]
+    explain: "В женском роде -f переходит в -ve."

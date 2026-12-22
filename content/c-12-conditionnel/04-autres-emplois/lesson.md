@@ -2,6 +2,7 @@
 title: "Conditionnel без si: предположение, вежливость, слухи, уступка"
 book: [725]
 sources:
+  - {title: "Lingolia · Conditionnel", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/conditionnel/exercices"}
   - {title: "Tex's French Grammar — Conditional", url: "https://www.laits.utexas.edu/tex/gr/tac1.html"}
   - {title: "Tex's French Grammar — Past conditional", url: "https://www.laits.utexas.edu/tex/gr/tac2.html"}
   - {title: "Le Point du FLE — Conditionnel", url: "https://www.lepointdufle.net/p/conditionnel.htm"}
@@ -121,4 +122,13 @@ explain: "Впечатление, видимость → ***on dirait que***. *O
 ```
 
 ```exercise c12-autres-transform
+```
+
+```exercise c12-04-autres-emplois-contrast
+```
+
+```exercise c12-04-autres-emplois-recall
+```
+
+```exercise c12-04-autres-emplois-editor
 ```

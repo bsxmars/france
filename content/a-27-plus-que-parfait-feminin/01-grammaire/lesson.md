@@ -3,6 +3,7 @@ title: "Plus-que-parfait; -uire, pleuvoir, falloir"
 book: [2701, 2704, 2705, 2706]
 also: {book-grammar: [715, 1108, 1133, 1126]}
 sources:
+  - {title: "Lingolia · Plus-que-parfait", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-plus-que-parfait/exercices"}
   - {title: "Tex's French Grammar — Plus-que-parfait", url: "https://www.laits.utexas.edu/tex/gr/tap9.html"}
   - {title: "Le Point du FLE — Plus-que-parfait", url: "https://www.lepointdufle.net/p/plus-que-parfait.htm"}
   - {title: "Tex's French Grammar — Impersonal verbs: il faut", url: "https://www.laits.utexas.edu/tex/gr/vim1.html"}
@@ -108,4 +109,13 @@ explain: "«Пришлось» — прошлое событие → passé comp
 ```
 
 ```exercise a27-verbes-gap
+```
+
+```exercise a27-01-grammaire-contrast
+```
+
+```exercise a27-01-grammaire-recall
+```
+
+```exercise a27-01-grammaire-editor
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Ces ___ durent."
+    options: ["travaux","travails"]
+    answer: 0
+    explain: "В обычном значении travail имеет множественное travaux."
+  - q: "Des ___ gratuits."
+    options: ["jeus","jeux"]
+    answer: 1
+    explain: "Jeu и feu получают x."
+  - q: "Tu ___ souvent ici. (présent)"
+    options: ["ouvris","ouvres"]
+    answer: 1
+    explain: "В présent окончания ouvrir похожи на окончания -er."
+  - q: "Elle ___ un livre."
+    options: ["offres","offre"]
+    answer: 1
+    explain: "В présent у offrir с tu пишем -es, с il — -e."
+  - q: "Ils ___ partir."
+    options: ["doivent","doives"]
+    answer: 0
+    explain: "У devoir чередуются основы doiv- и dev-."

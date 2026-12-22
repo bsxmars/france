@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il admit qu'il ___ hésité. (avoir, imparfait)"
+    answers: ["avait"]
+    explain: "Более ранний факт выражаем через plus-que-parfait."
+  - q: "Il pensait que nous ___ fini. (avoir, conditionnel)"
+    answers: ["aurions"]
+    explain: "Завершённое будущее в прошлом требует conditionnel passé."
+  - q: "Elle pensait que je ___ malade. (être, imparfait)"
+    answers: ["étais"]
+    explain: "Одновременность с прошлым передаёт imparfait."
+  - q: "Elle assure qu'elle ___ la réponse. (connaître, présent)"
+    answers: ["connaît","connait"]
+    explain: "При одновременности с настоящим берём présent."
+  - q: "Elle annonça qu'elle ___ (partir, будущее из прошлого)."
+    answers: ["partirait"]
+    explain: "Будущее после прошедшего передаёт conditionnel présent."

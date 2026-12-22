@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il a vues les filles."
+    answers: ["Il a vu les filles."]
+    explain: "С avoir нет согласования с последующим дополнением."
+  - q: "La carte que j'ai lu est vieille."
+    answers: ["La carte que j'ai lue est vieille."]
+    explain: "Que заменяет предшествующее прямое дополнение женского рода."
+  - q: "Je jouait dehors."
+    answers: ["Je jouais dehors."]
+    explain: "В imparfait у je и tu окончание -ais."
+  - q: "Ils avais froid."
+    answers: ["Ils avaient froid."]
+    explain: "Окончание третьего лица множественного числа — -aient."
+  - q: "Nous étons seuls."
+    answers: ["Nous étions seuls."]
+    explain: "У être в imparfait основа ét-."

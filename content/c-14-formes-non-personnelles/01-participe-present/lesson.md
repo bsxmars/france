@@ -2,6 +2,7 @@
 title: "Participe présent, participe passé composé и adjectif verbal"
 book: [735, 736, 737]
 sources:
+  - {title: "Lingolia · Proposition participiale", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-proposition-participiale/exercices"}
   - {title: "Tex's French Grammar — Present participle", url: "https://www.laits.utexas.edu/tex/gr/vpp1.html"}
   - {title: "Tex's French Grammar — Participles as adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj9.html"}
   - {title: "Le Point du FLE — Participe présent, gérondif, adjectif verbal", url: "https://www.lepointdufle.net/p/participepresent.htm"}
@@ -105,4 +106,13 @@ explain: "Действие завершено до главного (снача�
 ```
 
 ```exercise c14-ant-error
+```
+
+```exercise c14-01-participe-present-contrast
+```
+
+```exercise c14-01-participe-present-recall
+```
+
+```exercise c14-01-participe-present-editor
 ```

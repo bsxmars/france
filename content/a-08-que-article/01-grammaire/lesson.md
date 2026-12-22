@@ -3,6 +3,8 @@ title: "Que / qu'est-ce que, артикль при сказуемом, du / des"
 book: [801, 802, 803]
 also: {book-grammar: [201, 203, 411]}
 sources:
+  - {title: "Lingolia · Phrase interrogative", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-phrase-interrogative/exercices"}
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Interrogative pronouns", url: "https://www.laits.utexas.edu/tex/gr/int5.html"}
   - {title: "Tex's French Grammar — c'est vs. il/elle est", url: "https://www.laits.utexas.edu/tex/gr/pro3.html"}
   - {title: "Tex's French Grammar — Contractions of à and de with the definite article", url: "https://www.laits.utexas.edu/tex/gr/pre2.html"}
@@ -104,4 +106,13 @@ explain: "Есть определение *bon* → нужен неопреде�
 ```
 
 ```exercise a08-error
+```
+
+```exercise a08-01-grammaire-contrast
+```
+
+```exercise a08-01-grammaire-recall
+```
+
+```exercise a08-01-grammaire-editor
 ```

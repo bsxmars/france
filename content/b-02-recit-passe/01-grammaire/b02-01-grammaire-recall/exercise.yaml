@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Nous ___ (être, imparfait) fatigués."
+    answers: ["étions"]
+    explain: "С основой ét- различаем окончания -iez и -ions."
+  - q: "À six ans, il ___ (jouer, imparfait) dehors."
+    answers: ["jouait"]
+    explain: "Для прошлой привычки у il и elle в imparfait пишем -ait."
+  - q: "Hier, nous ___ payé. (avoir, passé composé)"
+    answers: ["avons"]
+    explain: "Завершённое событие передаёт passé composé с avons."
+  - q: "La neige ___ (tomber, фон) quand il est entré."
+    answers: ["tombait"]
+    explain: "Фоновую ситуацию передаём через imparfait."
+  - q: "Le téléphone ___ (sonner, passé composé) soudain."
+    answers: ["a sonné"]
+    explain: "Разовое событие в разговорном рассказе передаём через passé composé."

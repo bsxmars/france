@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Au musée ? J'___ retourne."
+    options: ["y","en"]
+    answer: 0
+    explain: "Место с à заменяется на y."
+  - q: "Du pain ? J'___ veux."
+    options: ["y","en"]
+    answer: 1
+    explain: "При частичном артикле употребляем en."
+  - q: "À ma sœur ? Je pense à ___."
+    options: ["la","elle"]
+    answer: 1
+    explain: "О человеке после penser à нужна ударная форма."
+  - q: "À cette offre ? J'___ pense."
+    options: ["en","y"]
+    answer: 1
+    explain: "Вещь после penser à заменяем на y."
+  - q: "De ces idées ? Nous ___ discutons."
+    options: ["y","en"]
+    answer: 1
+    explain: "Группа с de заменяется на en."

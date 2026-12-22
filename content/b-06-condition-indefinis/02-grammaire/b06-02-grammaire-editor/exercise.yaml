@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Tu aurait dû attendre."
+    answers: ["Tu aurais dû attendre."]
+    explain: "Упрёк выражаем через conditionnel passé глагола devoir."
+  - q: "Elle serais absente."
+    answers: ["Elle serait absente."]
+    explain: "Conditionnel позволяет дистанцироваться от сообщения."
+  - q: "Il aurait préférer rester."
+    answers: ["Il aurait préféré rester."]
+    explain: "В conditionnel passé после avoir ставим причастие."
+  - q: "Je voudrait comprendre."
+    answers: ["Je voudrais comprendre."]
+    explain: "Вежливую просьбу смягчает conditionnel."
+  - q: "Pourrions-vous patienter ?"
+    answers: ["Pourriez-vous patienter ?"]
+    explain: "К основе pourr- добавляем личные окончания."

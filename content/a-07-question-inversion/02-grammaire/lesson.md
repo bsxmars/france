@@ -2,6 +2,7 @@
 title: "Вопрос: инверсия и est-ce que"
 book: [704]
 sources:
+  - {title: "Lingolia · Phrase interrogative", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-phrase-interrogative/exercices"}
   - {title: "Tex's French Grammar — Yes/no questions: est-ce que", url: "https://www.laits.utexas.edu/tex/gr/int2.html"}
   - {title: "Tex's French Grammar — Questions with inversion", url: "https://www.laits.utexas.edu/tex/gr/int3.html"}
   - {title: "Le Point du FLE — L'interrogation", url: "https://www.lepointdufle.net/p/interrogation.htm"}
@@ -90,4 +91,13 @@ explain: "С *je* инверсию у большинства глаголов н
 ```
 
 ```exercise a07-question-error
+```
+
+```exercise a07-02-grammaire-contrast
+```
+
+```exercise a07-02-grammaire-recall
+```
+
+```exercise a07-02-grammaire-editor
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Les lois ont été ___."
+    options: ["voté","votées"]
+    answer: 1
+    explain: "Причастие пассива получает женское множественное."
+  - q: "Le contrat ___ signé."
+    options: ["a été","a eu"]
+    answer: 0
+    explain: "В прошедшем пассиве само être образует passé composé с avoir."
+  - q: "Il est entouré ___ jardins."
+    options: ["à","de"]
+    answer: 1
+    explain: "Для описания окружающих предметов и покрытия подходит de."
+  - q: "La loi sera adoptée ___ le Sénat. (исполнитель)"
+    options: ["par","à"]
+    answer: 0
+    explain: "Активного исполнителя вводит par."
+  - q: "On ___ répondu à Paul."
+    options: ["ont","a"]
+    answer: 1
+    explain: "При косвенном дополнении личный пассив часто заменяет актив с on."

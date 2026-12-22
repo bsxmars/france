@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il fallait qu'il parlâ enfin."
+    answers: ["Il fallait qu'il parlât enfin.","Il fallait qu'il parle enfin."]
+    explain: "В третьем лице imparfait du subjonctif у -er пишем -ât."
+  - q: "Il souhaitait qu'il fut prêt."
+    answers: ["Il souhaitait qu'il fût prêt.","Il souhaitait qu'il soit prêt."]
+    explain: "Циркумфлекс отличает fût от passé simple fut."
+  - q: "Je regrettais qu'il eut menti."
+    answers: ["Je regrettais qu'il eût menti.","Je regrettais qu'il ait menti."]
+    explain: "Книжное предшествование в subjonctif передаём через eût с причастием."
+  - q: "Qu'elle entres enfin !"
+    answers: ["Qu'elle entre enfin !"]
+    explain: "Приказ третьему лицу выражаем через que и subjonctif."
+  - q: "Vives la paix !"
+    answers: ["Vive la paix !"]
+    explain: "В пожелании при единственном числе употребляем vive."

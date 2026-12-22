@@ -2,6 +2,7 @@
 title: "Местоимение en: de cela, количество, en или le, идиомы"
 book: [405, 407]
 sources:
+  - {title: "Lingolia · Pronoms adverbiaux", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-adverbiaux/exercices"}
   - {title: "Tex's French Grammar — Pronoun en", url: "https://www.laits.utexas.edu/tex/gr/pro7.html"}
   - {title: "Tex's French Grammar — Order of object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro9.html"}
   - {title: "Le Point du FLE — Pronoms compléments", url: "https://www.lepointdufle.net/p/pronomscomplements.htm"}
@@ -121,4 +122,13 @@ explain: "Идиома ***en vouloir à qn*** — «обижаться на ко
 ```
 
 ```exercise c04-en-idiomes-gap
+```
+
+```exercise c04-05-grammaire-contrast
+```
+
+```exercise c04-05-grammaire-recall
+```
+
+```exercise c04-05-grammaire-editor
 ```

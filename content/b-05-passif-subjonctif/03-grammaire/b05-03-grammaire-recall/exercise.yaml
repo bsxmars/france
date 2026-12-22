@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Moins ___ candidats que prévu. (предлог)"
+    answers: ["de"]
+    explain: "Количество существительных сравниваем с помощью de."
+  - q: "Je préfère qu'il ___ libre. (être)"
+    answers: ["soit"]
+    explain: "Предпочтение требует subjonctif."
+  - q: "Le plus beau livre ___ tu aies lu. (связка)"
+    answers: ["que"]
+    explain: "При подлежащем je или tu прямое дополнение выражается через que."
+  - q: "Plus précis ___ toi. (чем)"
+    answers: ["que"]
+    explain: "Второй член сравнения вводит que."
+  - q: "Plutôt ___ de céder, il part. (союз)"
+    answers: ["que"]
+    explain: "Альтернативу с инфинитивом можно ввести через plutôt que de."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Les fleurs que j'ai ___ fanent."
+    options: ["cueilli","cueillies"]
+    answer: 1
+    explain: "Que перед avoir переносит женское множественное на причастие."
+  - q: "J'ai ___ deux places."
+    options: ["achetées","acheté"]
+    answer: 1
+    explain: "Прямое дополнение после глагола не вызывает согласования."
+  - q: "Les amis à qui j'ai ___ viennent."
+    options: ["parlés","parlé"]
+    answer: 1
+    explain: "Косвенное дополнение с à не влияет на причастие."
+  - q: "Les films que tu as ___ plaisent."
+    options: ["vus","vu"]
+    answer: 0
+    explain: "Прямое дополнение мужского множественного перед avoir требует s."
+  - q: "Cette clé, je l'ai ___."
+    options: ["trouvé","trouvée"]
+    answer: 1
+    explain: "Перед avoir местоимение l' здесь заменяет женское существительное."

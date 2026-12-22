@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "J'exige qu'il ___."
+    options: ["réponde","répond"]
+    answer: 0
+    explain: "Требование с другим субъектом вводит subjonctif."
+  - q: "Je suis ravi que tu ___ là."
+    options: ["es","sois"]
+    answer: 1
+    explain: "Выражение эмоции требует subjonctif."
+  - q: "Je doute qu'elle ___ agir."
+    options: ["puisses","puisse"]
+    answer: 1
+    explain: "Сомнение сочетается с основой puiss-."
+  - q: "Il vaut mieux que vous ___."
+    options: ["partez","partiez"]
+    answer: 1
+    explain: "После оценки il vaut mieux que нужен subjonctif."
+  - q: "Il est essentiel que nous ___ accès au dossier."
+    options: ["avons","ayons"]
+    answer: 1
+    explain: "Необходимость выражаем через ayons и ayez."

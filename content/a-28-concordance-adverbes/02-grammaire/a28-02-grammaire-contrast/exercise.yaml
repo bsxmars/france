@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elle répond ___."
+    options: ["lentment","lentement"]
+    answer: 1
+    explain: "К женской форме lente добавляем -ment."
+  - q: "Il parle ___."
+    options: ["doucement","douxment"]
+    answer: 0
+    explain: "Основа douce сохраняет c."
+  - q: "Il ___ ici."
+    options: ["nais","naît"]
+    answer: 1
+    explain: "В единственном числе naît, во множественном naissent."
+  - q: "Elle ___ ce lieu."
+    options: ["connaît","connais"]
+    answer: 0
+    explain: "В форме nous появляется -iss- после conna-."
+  - q: "J'___ la mer."
+    options: ["aperçoit","aperçois"]
+    answer: 1
+    explain: "У apercevoir с je и tu пишем -çois."

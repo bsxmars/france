@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ lois changent. (некоторые, certain)"
+    answers: ["Certaines"]
+    explain: "Certain получает -es в женском множественном."
+  - q: "Une ___ piste. (другая)"
+    answers: ["autre"]
+    explain: "В единственном числе autre не получает s."
+  - q: "___ raisons existent. (divers)"
+    answers: ["Diverses"]
+    explain: "Divers согласуется с существительным."
+  - q: "De ___ dépenses. (tel)"
+    answers: ["telles"]
+    explain: "Tel принимает род и число определяемого слова."
+  - q: "Les ___ candidats attendent. (другие)"
+    answers: ["autres"]
+    explain: "Во множественном числе пишем autres."

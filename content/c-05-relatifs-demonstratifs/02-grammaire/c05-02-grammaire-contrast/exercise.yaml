@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Le dossier ___ je pense."
+    options: ["auquel","à lequel"]
+    answer: 0
+    explain: "À и lequel дают auquel."
+  - q: "Les lois ___ on obéit."
+    options: ["auxquels","auxquelles"]
+    answer: 1
+    explain: "В женском множественном после à пишем auxquelles."
+  - q: "Le bois près ___ je vis."
+    options: ["duquel","de lequel"]
+    answer: 0
+    explain: "В составном предлоге de и lequel дают duquel."
+  - q: "La table sous ___ il dort."
+    options: ["laquelle","lequel"]
+    answer: 0
+    explain: "Форма laquelle согласуется с женским существительным."
+  - q: "Les bureaux près ___ tu vis."
+    options: ["desquels","de lesquels"]
+    answer: 0
+    explain: "De и lesquels дают desquels."

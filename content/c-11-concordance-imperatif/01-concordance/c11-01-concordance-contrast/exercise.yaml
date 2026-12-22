@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il affirme qu'il ___ tout."
+    options: ["sait","sais"]
+    answer: 0
+    explain: "При одновременности с настоящим берём présent."
+  - q: "Il savait que tu ___ là."
+    options: ["était","étais"]
+    answer: 1
+    explain: "Одновременность с прошлым передаёт imparfait."
+  - q: "Elle reconnut qu'elle ___ menti."
+    options: ["avais","avait"]
+    answer: 1
+    explain: "Более ранний факт выражаем через plus-que-parfait."
+  - q: "Il promit qu'il ___."
+    options: ["écrirais","écrirait"]
+    answer: 1
+    explain: "Будущее после прошедшего передаёт conditionnel présent."
+  - q: "On espérait qu'ils ___ fini avant midi."
+    options: ["aurait","auraient"]
+    answer: 1
+    explain: "Завершённое будущее в прошлом требует conditionnel passé."

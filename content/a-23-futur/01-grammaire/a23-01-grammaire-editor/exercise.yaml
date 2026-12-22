@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je seras libre."
+    answers: ["Je serai libre."]
+    explain: "Будущая основа être — ser-."
+  - q: "Ils alleront au parc."
+    answers: ["Ils iront au parc."]
+    explain: "Будущее aller строится от ir-."
+  - q: "Tu partira seul."
+    answers: ["Tu partiras seul."]
+    explain: "У tu в futur simple окончание -as."
+  - q: "Si tu pourras, appelle."
+    answers: ["Si tu peux, appelle."]
+    explain: "В условии с будущим результатом после si ставим présent."
+  - q: "Nous aurez deux jours."
+    answers: ["Nous aurons deux jours."]
+    explain: "Будущая основа avoir — aur-."

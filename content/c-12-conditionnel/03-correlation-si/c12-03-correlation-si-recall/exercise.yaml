@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Si je ___ (pouvoir, imparfait), je partirais."
+    answers: ["pouvais"]
+    explain: "В гипотезе о настоящем условие ставим в imparfait."
+  - q: "Si elle ___ lu, elle aurait su. (avoir, imparfait)"
+    answers: ["avait"]
+    explain: "В нереальном прошлом условие требует plus-que-parfait."
+  - q: "Même ___ tu refuses, j'irai. (даже если)"
+    answers: ["si"]
+    explain: "Même si вводит уступку и сохраняет indicatif."
+  - q: "Si tu ___ Luc, appelle. (voir, présent)"
+    answers: ["vois"]
+    explain: "Реальное условие перед приказом вводит présent."
+  - q: "Je ne sais ___ils viendront. (ли)"
+    answers: ["s'"]
+    explain: "В косвенном вопросе si допускает будущее и сокращается перед il и ils."

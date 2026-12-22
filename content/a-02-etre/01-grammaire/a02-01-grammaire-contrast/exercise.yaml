@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "C'est ___ vélo. (м.)"
+    options: ["ma","mon"]
+    answer: 1
+    explain: "Мужской род предмета требует mon."
+  - q: "C'est ___ clé."
+    options: ["mon","ma"]
+    answer: 1
+    explain: "Перед согласной в женском роде ставим ma."
+  - q: "___ rue est large."
+    options: ["Ce","Cette"]
+    answer: 1
+    explain: "Для женского рода выбираем cette."
+  - q: "Il ___ là."
+    options: ["est","es"]
+    answer: 0
+    explain: "Третье лицо единственного числа être — est."
+  - q: "___ Luc."
+    options: ["C'est","Ce est"]
+    answer: 0
+    explain: "Перед est местоимение ce теряет e."

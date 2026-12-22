@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Ce vélo est ___. (мой)"
+    options: ["la mienne","le mien"]
+    answer: 1
+    explain: "Притяжательное местоимение согласуется с заменяемым предметом."
+  - q: "Ma place et ___."
+    options: ["la tienne","le tien"]
+    answer: 0
+    explain: "Для женского рода второго лица нужна la tienne."
+  - q: "Nos droits et ___."
+    options: ["les leurs","les leur"]
+    answer: 0
+    explain: "Самостоятельная форма les leurs получает s."
+  - q: "Qu'est-ce ___ vous gêne ?"
+    options: ["qui","que"]
+    answer: 0
+    explain: "Вопрос к подлежащему требует qui."
+  - q: "___ de ces pistes ?"
+    options: ["Laquelle","Lequel"]
+    answer: 0
+    explain: "Вопросительное местоимение согласуется с подразумеваемым предметом."

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je ne pense pas qu'elles vienne."
+    answers: ["Je ne pense pas qu'elles viennent."]
+    explain: "В subjonctif глагол согласуется с подлежащим придаточного."
+  - q: "Je pense que tu a tort."
+    answers: ["Je pense que tu as tort."]
+    explain: "После утвердительного мнения у tu форма as."
+  - q: "Je doute qu'il sois prêt."
+    answers: ["Je doute qu'il soit prêt."]
+    explain: "Сомнение допускает subjonctif, форма il — soit."
+  - q: "Je pense qu'elle es libre."
+    answers: ["Je pense qu'elle est libre."]
+    explain: "Уверенное мнение обычно выражаем через indicatif."
+  - q: "Je doute qu'elle aies tort."
+    answers: ["Je doute qu'elle ait tort."]
+    explain: "У avoir в третьем лице subjonctif пишем ait."

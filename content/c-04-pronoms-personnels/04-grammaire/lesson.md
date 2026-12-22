@@ -2,6 +2,7 @@
 title: "Местоимение y: à cela, y или lui, идиомы"
 book: [405, 406]
 sources:
+  - {title: "Lingolia · Pronoms adverbiaux", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-adverbiaux/exercices"}
   - {title: "Tex's French Grammar — Pronoun y", url: "https://www.laits.utexas.edu/tex/gr/pro6.html"}
   - {title: "Le Point du FLE — Pronoms compléments", url: "https://www.lepointdufle.net/p/pronomscomplements.htm"}
 ---
@@ -102,4 +103,13 @@ explain: "Идиома ***n'y être pour rien*** — «быть ни при чё
 ```
 
 ```exercise c04-y-idiomes-choice
+```
+
+```exercise c04-04-grammaire-contrast
+```
+
+```exercise c04-04-grammaire-recall
+```
+
+```exercise c04-04-grammaire-editor
 ```

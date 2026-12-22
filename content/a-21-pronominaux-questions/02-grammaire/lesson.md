@@ -3,6 +3,7 @@ title: "Même, место прилагательных, глаголы типа 
 book: [2102, 2103, 2106]
 also: {book-grammar: [413, 301, 1110]}
 sources:
+  - {title: "Lingolia · Place de l’adjectif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/la-place-de-ladjectif/exercices"}
   - {title: "Tex's French Grammar — Adjectives: formation and placement", url: "https://www.laits.utexas.edu/tex/gr/adj2.html"}
   - {title: "Tex's French Grammar — Adjectives before the noun", url: "https://www.laits.utexas.edu/tex/gr/adj3.html"}
   - {title: "Tex's French Grammar — -ir verbs like partir", url: "https://www.laits.utexas.edu/tex/gr/vir3.html"}
@@ -131,4 +132,13 @@ explain: "В единственном числе основа теряет *m*: 
 ```
 
 ```exercise a21-partir-gap
+```
+
+```exercise a21-02-grammaire-contrast
+```
+
+```exercise a21-02-grammaire-recall
+```
+
+```exercise a21-02-grammaire-editor
 ```

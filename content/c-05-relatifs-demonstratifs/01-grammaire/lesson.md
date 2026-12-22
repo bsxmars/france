@@ -2,6 +2,7 @@
 title: "Простые относительные местоимения: dont, où, quoi, ce qui / ce dont / ce à quoi"
 book: [408]
 sources:
+  - {title: "Lingolia · Pronoms relatifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-relatifs/exercices"}
   - {title: "Tex's French Grammar — Relative pronouns qui and que", url: "https://www.laits.utexas.edu/tex/gr/pror1.html"}
   - {title: "Tex's French Grammar — Relative pronouns: ce qui, ce que", url: "https://www.laits.utexas.edu/tex/gr/pror2.html"}
   - {title: "Tex's French Grammar — Relative pronouns: dont, où, lequel", url: "https://www.laits.utexas.edu/tex/gr/pror3.html"}
@@ -132,4 +133,13 @@ explain: "*S'attendre **à*** + нет антецедента → **ce à quoi**
 ```
 
 ```exercise c05-dont-transform
+```
+
+```exercise c05-01-grammaire-contrast
+```
+
+```exercise c05-01-grammaire-recall
+```
+
+```exercise c05-01-grammaire-editor
 ```

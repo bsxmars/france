@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il faut que nous sommes libres."
+    answers: ["Il faut que nous soyons libres."]
+    explain: "У être во множественном числе запоминаем soyons и soyez."
+  - q: "Il faut qu'il a confiance."
+    answers: ["Il faut qu'il ait confiance."]
+    explain: "У avoir формы aies и ait."
+  - q: "Il faut qu'elles peuvent venir."
+    answers: ["Il faut qu'elles puissent venir."]
+    explain: "Основа pouvoir в subjonctif — puiss-."
+  - q: "Il faut que je fais un choix."
+    answers: ["Il faut que je fasse un choix."]
+    explain: "После il faut que ставим subjonctif от основы fass-."
+  - q: "Je veux qu'elle vient ici."
+    answers: ["Je veux qu'elle vienne ici."]
+    explain: "Воля требует subjonctif с основой vienn-."

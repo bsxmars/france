@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "En ___, je note tout."
+    options: ["lire","lisant"]
+    answer: 1
+    explain: "Gérondif строится из en и формы на -ant."
+  - q: "Tout ___ souriant, elle refuse."
+    options: ["à","en"]
+    answer: 1
+    explain: "Tout en подчёркивает одновременность или уступку."
+  - q: "En ___ cela, tu l'aides."
+    options: ["ne disant pas","ne pas disant"]
+    answer: 0
+    explain: "В отрицательном gérondif ne и pas окружают причастие."
+  - q: "En ___ levant, il tombe."
+    options: ["me","se"]
+    answer: 1
+    explain: "Возвратное местоимение зависит от субъекта главной части."
+  - q: "En ___ cela, on comprend."
+    options: ["savant","sachant"]
+    answer: 1
+    explain: "Особые причастия — sachant, étant и ayant."

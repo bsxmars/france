@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Tu ___ (lire) ce message."
+    answers: ["lis"]
+    explain: "У lire в единственном числе окончания -s, -s, -t."
+  - q: "Il ___ un dessin. (faire)"
+    answers: ["fait"]
+    explain: "В третьем лице faire имеет форму fait."
+  - q: "___ son chat. (Лея ищет, chercher)"
+    answers: ["Léa cherche"]
+    explain: "После имени одного человека ставим глагол в третьем лице единственного числа."
+  - q: "___ arrive ? (кто)"
+    answers: ["Qui"]
+    explain: "Qui как подлежащее требует третьего лица единственного числа."
+  - q: "Tu ___ ce sac. (prendre)"
+    answers: ["prends"]
+    explain: "Prendre с je и tu сохраняет s."

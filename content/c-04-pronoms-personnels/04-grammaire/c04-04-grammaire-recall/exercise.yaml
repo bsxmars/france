@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Nous ___ allons ensemble. (туда)"
+    answers: ["y"]
+    explain: "Y заменяет место назначения или нахождения."
+  - q: "Il ___ aura du monde. (будет)"
+    answers: ["y"]
+    explain: "Y входит в безличное il y a во всех временах."
+  - q: "À Nina ? Je ___ téléphone. (ей)"
+    answers: ["lui"]
+    explain: "Для адресата-человека выбираем lui."
+  - q: "Tu ___ arrives ? (получается?)"
+    answers: ["y"]
+    explain: "Y в arriver à faire отсылает к задаче."
+  - q: "À cette clause ? J'___ consens. (к этому)"
+    answers: ["y"]
+    explain: "Y заменяет à с предметом или идеей."

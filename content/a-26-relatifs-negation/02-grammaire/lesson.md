@@ -106,3 +106,12 @@ explain: "*Rien* в сложном времени — **между** вспом�
 
 ```exercise a26-negation-traduction
 ```
+
+```exercise a26-02-grammaire-contrast
+```
+
+```exercise a26-02-grammaire-recall
+```
+
+```exercise a26-02-grammaire-editor
+```

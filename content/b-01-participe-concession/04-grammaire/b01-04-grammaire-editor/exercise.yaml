@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Avant de agir, réfléchis."
+    answers: ["Avant d'agir, réfléchis."]
+    explain: "При общем субъекте используем avant de с инфинитивом."
+  - q: "Avant que tu fais ça, écoute."
+    answers: ["Avant que tu fasses ça, écoute."]
+    explain: "Avant que требует subjonctif, возможно факультативное ne."
+  - q: "Après qu'il as répondu, on a voté."
+    answers: ["Après qu'il a répondu, on a voté."]
+    explain: "По нормативному правилу после après que ставим indicatif."
+  - q: "Dès que elle entre, il sourit."
+    answers: ["Dès qu'elle entre, il sourit."]
+    explain: "Dès que означает «как только» и требует элизии перед гласной."
+  - q: "Pendant que il dort, je lis."
+    answers: ["Pendant qu'il dort, je lis."]
+    explain: "Pendant que связывает одновременные действия."

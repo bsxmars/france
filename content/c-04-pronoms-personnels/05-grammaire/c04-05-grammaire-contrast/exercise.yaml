@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "De ce stage ? J'___ rêve."
+    options: ["en","y"]
+    answer: 0
+    explain: "En заменяет дополнение с de."
+  - q: "Des cahiers ? J'___ ai six."
+    options: ["les","en"]
+    answer: 1
+    explain: "При числительном сохраняем количество и ставим en."
+  - q: "Ce roman ? Je ___ relis."
+    options: ["le","en"]
+    answer: 0
+    explain: "Конкретный прямой объект мужского рода заменяем на le."
+  - q: "Je m'___ vais. (ухожу)"
+    options: ["y","en"]
+    answer: 1
+    explain: "En входит в устойчивое s'en aller."
+  - q: "Je n'___ peux plus. (сил нет)"
+    options: ["y","en"]
+    answer: 1
+    explain: "В этих выражениях предела нужен en."

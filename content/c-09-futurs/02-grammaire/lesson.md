@@ -2,6 +2,8 @@
 title: "Futur simple и futur immédiat: формы и значения"
 book: [705, 707]
 sources:
+  - {title: "Lingolia · Futur simple", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-futur-simple/exercices"}
+  - {title: "Lingolia · Futur proche", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-futur-proche/exercices"}
   - {title: "Tex's French Grammar — Simple future (regular)", url: "https://www.laits.utexas.edu/tex/gr/taf2.html"}
   - {title: "Tex's French Grammar — Simple future (irregular)", url: "https://www.laits.utexas.edu/tex/gr/taf3.html"}
   - {title: "Tex's French Grammar — Futur proche", url: "https://www.laits.utexas.edu/tex/gr/taf1.html"}
@@ -102,4 +104,13 @@ explain: "Признаки события налицо → **futur immédiat**: 
 ```
 
 ```exercise c09-futur-error
+```
+
+```exercise c09-02-grammaire-contrast
+```
+
+```exercise c09-02-grammaire-recall
+```
+
+```exercise c09-02-grammaire-editor
 ```

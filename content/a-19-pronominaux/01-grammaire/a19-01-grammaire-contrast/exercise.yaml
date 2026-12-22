@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elle ___ lève."
+    options: ["se","te"]
+    answer: 0
+    explain: "Возвратное местоимение согласуется с подлежащим."
+  - q: "Nous ___ promenons."
+    options: ["se","nous"]
+    answer: 1
+    explain: "При nous и vous повторяем соответствующее местоимение."
+  - q: "Nous ___ ici."
+    options: ["mangeons","mangons"]
+    answer: 0
+    explain: "Перед -ons буква e сохраняет мягкое g."
+  - q: "Nous ___ lundi."
+    options: ["commençons","commencons"]
+    answer: 0
+    explain: "Перед -ons нужна ç для звука [с]."
+  - q: "Ils ___ le bus."
+    options: ["prenent","prennent"]
+    answer: 1
+    explain: "В третьем лице множественного числа prendre удваивает n."

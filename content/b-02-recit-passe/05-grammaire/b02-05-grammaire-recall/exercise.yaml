@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Ils ___ (voir, passé simple) la rive."
+    answers: ["virent"]
+    explain: "Сравни особые формы firent и virent."
+  - q: "Il prit peur. → Il ___ peur. (passé composé)"
+    answers: ["a pris"]
+    explain: "При переходе к passé composé у ouvrir и prendre ставим avoir с причастием."
+  - q: "Il revint ___ port. (de + le)"
+    answers: ["du"]
+    explain: "При обозначении исходной точки de и le сливаются."
+  - q: "Elle partit. → Elle ___. (passé composé)"
+    answers: ["est partie"]
+    explain: "Непереходные sortir и partir берут être."
+  - q: "Il pénétra ___ la forêt. (внутрь)"
+    answers: ["dans"]
+    explain: "Dans ставим перед именной группой для движения внутрь."

@@ -3,6 +3,8 @@ title: "Imparfait и согласование причастия с avoir"
 book: [2201, 2202]
 also: {book-grammar: [713, 714, 739]}
 sources:
+  - {title: "Lingolia · Imparfait", url: "https://francais.lingolia.com/fr/grammaire/les-temps/limparfait/exercices"}
+  - {title: "Lingolia · Imparfait/Passé composé", url: "https://francais.lingolia.com/fr/grammaire/les-temps/imparfaitpasse-compose/exercices"}
   - {title: "Tex's French Grammar — Imparfait: formation", url: "https://www.laits.utexas.edu/tex/gr/tap5.html"}
   - {title: "Tex's French Grammar — Imparfait: states of being, habitual actions", url: "https://www.laits.utexas.edu/tex/gr/tap6.html"}
   - {title: "Tex's French Grammar — Imparfait: idiomatic uses", url: "https://www.laits.utexas.edu/tex/gr/tap7.html"}
@@ -120,4 +122,13 @@ explain: "*Les* = *tes clés* (ж. р., мн. ч.) стоит перед *avoir*
 ```
 
 ```exercise a22-accord-error
+```
+
+```exercise a22-01-grammaire-contrast
+```
+
+```exercise a22-01-grammaire-recall
+```
+
+```exercise a22-01-grammaire-editor
 ```

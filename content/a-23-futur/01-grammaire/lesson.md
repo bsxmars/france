@@ -3,6 +3,8 @@ title: "Futur simple и si + présent"
 book: [2301, 2302]
 also: {book-grammar: [705, 724]}
 sources:
+  - {title: "Lingolia · Proposition conditionnelle", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/proposition-conditionnelle/exercices"}
+  - {title: "Lingolia · Futur simple", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-futur-simple/exercices"}
   - {title: "Tex's French Grammar — Simple future (regular)", url: "https://www.laits.utexas.edu/tex/gr/taf2.html"}
   - {title: "Tex's French Grammar — Simple future (irregular)", url: "https://www.laits.utexas.edu/tex/gr/taf3.html"}
   - {title: "Tex's French Grammar — Future: usage", url: "https://www.laits.utexas.edu/tex/gr/taf4.html"}
@@ -115,4 +117,13 @@ explain: "*Si* = «если» → **présent**: *si vous avez*. В главно�
 ```
 
 ```exercise a23-futur-error
+```
+
+```exercise a23-01-grammaire-contrast
+```
+
+```exercise a23-01-grammaire-recall
+```
+
+```exercise a23-01-grammaire-editor
 ```

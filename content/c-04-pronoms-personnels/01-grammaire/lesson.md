@@ -2,6 +2,7 @@
 title: "Безударные местоимения: управление, каузатив, императив"
 book: [401]
 sources:
+  - {title: "Lingolia · Pronoms personnels", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels/exercices"}
   - {title: "Tex's French Grammar — Direct object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro5.html"}
   - {title: "Tex's French Grammar — Indirect object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro8.html"}
   - {title: "Tex's French Grammar — Order of object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro9.html"}
@@ -120,4 +121,13 @@ explain: "*Me* + *lui* вместе невозможно: косвенное д�
 ```
 
 ```exercise c04-conjoints-error
+```
+
+```exercise c04-01-grammaire-contrast
+```
+
+```exercise c04-01-grammaire-recall
+```
+
+```exercise c04-01-grammaire-editor
 ```

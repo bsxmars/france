@@ -3,6 +3,7 @@ title: "Согласование причастия и рассказ о про�
 book: [201, 205, 210]
 also: {book-grammar: [739, 714]}
 sources:
+  - {title: "Lingolia · Passé composé", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-passe-compose/exercices"}
   - {title: "Tex's French Grammar — Passé composé with être", url: "https://www.laits.utexas.edu/tex/gr/tap3.html"}
   - {title: "Tex's French Grammar — Passé composé of pronominal verbs", url: "https://www.laits.utexas.edu/tex/gr/tap4.html"}
   - {title: "Le Point du FLE — Participe passé, accords", url: "https://www.lepointdufle.net/p/participespasses.htm"}
@@ -102,4 +103,13 @@ explain: "*écrire **à** qqn* → *se* — косвенное дополнен�
 ```
 
 ```exercise b02-narration-choice
+```
+
+```exercise b02-03-grammaire-contrast
+```
+
+```exercise b02-03-grammaire-recall
+```
+
+```exercise b02-03-grammaire-editor
 ```

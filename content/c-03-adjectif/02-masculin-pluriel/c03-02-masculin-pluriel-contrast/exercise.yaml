@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Un ___ ami."
+    options: ["vieil","vieux"]
+    answer: 0
+    explain: "Перед гласной в мужском единственном числе употребляем vieil."
+  - q: "Un ___ accord."
+    options: ["nouveau","nouvel"]
+    answer: 1
+    explain: "Перед гласной или немым h нужен nouvel."
+  - q: "De ___ arbres."
+    options: ["beaux","bels"]
+    answer: 0
+    explain: "Во множественном числе перед гласной остаётся beaux."
+  - q: "Des yeux ___."
+    options: ["bleu clair","bleus clairs"]
+    answer: 0
+    explain: "Составные оттенки не согласуются."
+  - q: "Des jupes ___."
+    options: ["oranges","orange"]
+    answer: 1
+    explain: "Цвета от названий предметов orange и marron неизменны."

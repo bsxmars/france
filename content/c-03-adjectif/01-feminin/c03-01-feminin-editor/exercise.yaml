@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle est franch avec nous."
+    answers: ["Elle est franche avec nous."]
+    explain: "В значении искренности franc даёт franche."
+  - q: "Cette voie est public."
+    answers: ["Cette voie est publique."]
+    explain: "У public женская форма publique."
+  - q: "La terre est sec."
+    answers: ["La terre est sèche."]
+    explain: "В женском роде sec меняет гласную и окончание."
+  - q: "La fin est ambigue."
+    answers: ["La fin est ambiguë.","La fin est ambigüe."]
+    explain: "В женском роде нужна трема, её место зависит от орфографической нормы."
+  - q: "La lumière est doux."
+    answers: ["La lumière est douce."]
+    explain: "Женская форма doux — douce."

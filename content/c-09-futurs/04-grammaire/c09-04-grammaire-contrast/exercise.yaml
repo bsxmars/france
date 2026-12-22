@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Quand il ___ lu, il saura."
+    options: ["aura","auras"]
+    answer: 0
+    explain: "Будущее завершённое действие требует вспомогательного в futur simple."
+  - q: "Elles seront ___ avant nous."
+    options: ["arrivé","arrivées"]
+    answer: 1
+    explain: "В futur antérieur с être сохраняем согласование."
+  - q: "Il pensait qu'elle ___ déjà fini."
+    options: ["aurais","aurait"]
+    answer: 1
+    explain: "Завершённость к будущей точке прошлого передаём через aurait и причастие."
+  - q: "Ils croyaient qu'elle serait ___."
+    options: ["partie","parti"]
+    answer: 0
+    explain: "С serait или seraient согласуем причастие с подлежащим."
+  - q: "Il aura ___ son code. (догадка)"
+    options: ["oublier","oublié"]
+    answer: 1
+    explain: "Futur antérieur может выражать предположение о прошлом."

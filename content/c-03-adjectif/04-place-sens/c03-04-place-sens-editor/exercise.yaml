@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Une maison ancien domine le port."
+    answers: ["Une maison ancienne domine le port."]
+    explain: "После существительного ancien указывает на возраст предмета."
+  - q: "Deux femmes seule attendent."
+    answers: ["Deux femmes seules attendent."]
+    explain: "После существительного seul означает одиночество."
+  - q: "Ces grand hommes ont marqué leur époque."
+    answers: ["Ces grands hommes ont marqué leur époque."]
+    explain: "Перед названием человека grand может указывать на заслуги."
+  - q: "Elle défend ses propre intérêts."
+    answers: ["Elle défend ses propres intérêts."]
+    explain: "Propre перед существительным подчёркивает принадлежность."
+  - q: "Mon ancien collègue est partie."
+    answers: ["Mon ancienne collègue est partie."]
+    explain: "Перед существительным ancien значит «бывший» и согласуется с ним."

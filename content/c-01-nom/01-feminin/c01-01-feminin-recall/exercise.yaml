@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Une ___ (baron)."
+    answers: ["baronne"]
+    explain: "Конечное n удваивается перед e."
+  - q: "Une ___ (artiste, ж.)."
+    answers: ["artiste"]
+    explain: "У существительных на -iste пол выражается определителем."
+  - q: "Une ___ (captif)."
+    answers: ["captive"]
+    explain: "Конечное f меняется на v перед женским e."
+  - q: "Une ___ (ouvrier)."
+    answers: ["ouvrière"]
+    explain: "В женском роде -ier переходит в -ière."
+  - q: "La ___ (traducteur)."
+    answers: ["traductrice"]
+    explain: "В этой группе -teur переходит в -trice."

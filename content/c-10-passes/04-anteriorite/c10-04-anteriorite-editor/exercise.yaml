@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Dès qu'il eût parlé, tous sortirent."
+    answers: ["Dès qu'il eut parlé, tous sortirent."]
+    explain: "В passé antérieur употребляем eut без акцента."
+  - q: "À peine eut-t-il parlé qu'on l'interrompit."
+    answers: ["À peine eut-il parlé qu'on l'interrompit."]
+    explain: "После начального à peine в книжной речи возможна инверсия без лишнего t."
+  - q: "Il venait de ouvrir."
+    answers: ["Il venait d'ouvrir."]
+    explain: "Venir в imparfait с de обозначает только что завершённое действие."
+  - q: "Ils avaient quitter Paris."
+    answers: ["Ils avaient quitté Paris."]
+    explain: "Более раннее прошлое выражаем через imparfait вспомогательного и причастие."
+  - q: "Quand elle fut sorti, il sourit."
+    answers: ["Quand elle fut sortie, il sourit."]
+    explain: "После fut и furent в passé antérieur причастие согласуется."

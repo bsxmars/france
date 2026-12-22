@@ -2,6 +2,7 @@
 title: "Переходные и непереходные глаголы; avoir или être"
 book: [701]
 sources:
+  - {title: "Lingolia · Avoir/Être", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/avoir-etre/exercices"}
   - {title: "Tex's French Grammar — Passé composé with être", url: "https://www.laits.utexas.edu/tex/gr/tap3.html"}
   - {title: "Le Point du FLE — Passé composé", url: "https://www.lepointdufle.net/p/passecompose.htm"}
 ---
@@ -100,4 +101,13 @@ explain: "*Se souvenir **de*** — косвенное управление; *se 
 ```
 
 ```exercise c08-transitif-error
+```
+
+```exercise c08-01-grammaire-contrast
+```
+
+```exercise c08-01-grammaire-recall
+```
+
+```exercise c08-01-grammaire-editor
 ```

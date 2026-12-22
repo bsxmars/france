@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Si tu ___ su, tu serais venu."
+    options: ["avais","aurais"]
+    answer: 0
+    explain: "В условии о несбывшемся прошлом после si нужен plus-que-parfait."
+  - q: "Si j'avais pu, j'___ appelé."
+    options: ["aurai","aurais"]
+    answer: 1
+    explain: "В результате с je вспомогательный avoir даёт aurais."
+  - q: "Elle serait ___ si elle avait pu."
+    options: ["venu","venue"]
+    answer: 1
+    explain: "С serait причастие согласуем с подлежащим."
+  - q: "Nous ___ gagné sans cette erreur."
+    options: ["aurions","auriez"]
+    answer: 0
+    explain: "После nous в conditionnel пишем -ions."
+  - q: "S'ils ___ partis, ils auraient vu ça."
+    options: ["étaient","seraient"]
+    answer: 0
+    explain: "В условии с глаголами движения вспомогательный être ставим в imparfait."

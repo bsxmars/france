@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Ce ___ mes amis."
+    options: ["sont","êtes"]
+    answer: 0
+    explain: "Перед множественным числом в письменной норме ставим ce sont."
+  - q: "On ___ là."
+    options: ["reste","restons"]
+    answer: 0
+    explain: "On требует третьего лица единственного числа."
+  - q: "Nous ___ lire."
+    options: ["aimons","aimez"]
+    answer: 0
+    explain: "С nous обычное окончание -ons."
+  - q: "___ ce disque !"
+    options: ["Écoute","Écoutes"]
+    answer: 0
+    explain: "В команде на ты у écouter нет s."
+  - q: "___ donc ! (vous)"
+    options: ["Entres","Entrez"]
+    answer: 1
+    explain: "В императиве на vous сохраняем -ez, подлежащее опускаем."

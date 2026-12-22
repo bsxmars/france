@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Deux ___."
+    options: ["choux-fleurs","chou-fleurs"]
+    answer: 0
+    explain: "В этих сложных словах обе части получают показатель множественного числа."
+  - q: "Des ___ rares."
+    options: ["timbres-poste","timbres-postes"]
+    answer: 0
+    explain: "Poste здесь уточняет назначение и остаётся неизменным."
+  - q: "Des ___."
+    options: ["arcs-en-ciel","arcs-en-ciels"]
+    answer: 0
+    explain: "В сочетании с предлогом меняется главное слово."
+  - q: "Trois ___."
+    options: ["grattes-ciel","gratte-ciel"]
+    answer: 1
+    explain: "Глагольная часть неизменна. Новая орфография допускает s у ciel во множественном числе."
+  - q: "Des ___ prolongés."
+    options: ["weeks-ends","week-ends"]
+    answer: 1
+    explain: "В заимствовании week-end множественное число отмечаем в конце."

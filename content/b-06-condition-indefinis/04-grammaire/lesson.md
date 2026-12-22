@@ -3,6 +3,7 @@ title: "Согласование participe passé с прямым дополне
 book: [604, 606, 610]
 also: {book-grammar: [739]}
 sources:
+  - {title: "Lingolia · Passé composé", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-passe-compose/exercices"}
   - {title: "Tex's French Grammar — Passé composé with avoir", url: "https://www.laits.utexas.edu/tex/gr/tap2.html"}
   - {title: "Le Point du FLE — Participes passés", url: "https://www.lepointdufle.net/p/participespasses.htm"}
 ---
@@ -91,4 +92,13 @@ explain: "*Que* = *la campagne* (ж. р. ед. ч.), стоит перед *avoi
 ```
 
 ```exercise b06-accord-order
+```
+
+```exercise b06-04-grammaire-contrast
+```
+
+```exercise b06-04-grammaire-recall
+```
+
+```exercise b06-04-grammaire-editor
 ```

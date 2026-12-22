@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Demain, je part à pied."
+    answers: ["Demain, je pars à pied."]
+    explain: "Настоящее может обозначать запланированное будущее."
+  - q: "En 1789, le peuple prends les armes."
+    answers: ["En 1789, le peuple prend les armes."]
+    explain: "Историческое настоящее сохраняет обычные окончания présent."
+  - q: "Je vous remercies sincèrement."
+    answers: ["Je vous remercie sincèrement."]
+    explain: "В речевой формуле глагол согласуется с je, vous здесь дополнение."
+  - q: "La Lune tournes autour de la Terre."
+    answers: ["La Lune tourne autour de la Terre."]
+    explain: "Общую закономерность выражает présent."
+  - q: "Je vit là depuis un an."
+    answers: ["Je vis là depuis un an."]
+    explain: "Продолжающееся состояние с depuis допускает présent."

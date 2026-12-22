@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Le banc sur ___ je lis. (lequel)"
+    answers: ["lequel"]
+    explain: "Мужской род даёт lequel, после de — duquel."
+  - q: "Les règles ___ je tiens. (à + lesquelles)"
+    answers: ["auxquelles"]
+    explain: "Форма auxquels или auxquelles зависит от рода."
+  - q: "La règle ___ il obéit. (à + laquelle)"
+    answers: ["à laquelle"]
+    explain: "В женском роде единственного числа à и laquelle пишутся отдельно."
+  - q: "Le jour ___ tout a changé. (когда)"
+    answers: ["où"]
+    explain: "В относительном où обязателен акцент."
+  - q: "Le dossier ___ tu as besoin. (относительное)"
+    answers: ["dont"]
+    explain: "Dont заменяет дополнение с de."

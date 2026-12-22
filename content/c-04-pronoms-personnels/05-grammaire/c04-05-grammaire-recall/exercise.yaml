@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Nous nous ___ allons. (уходим)"
+    answers: ["en"]
+    explain: "En входит в устойчивое s'en aller."
+  - q: "Il ___ a assez. (ему надоело)"
+    answers: ["en"]
+    explain: "В этих выражениях предела нужен en."
+  - q: "Des piles ? Il ___ faut huit. (их)"
+    answers: ["en"]
+    explain: "При числительном сохраняем количество и ставим en."
+  - q: "Le dossier ? Tu ___ gardes ? (его)"
+    answers: ["le"]
+    explain: "Конкретный прямой объект мужского рода заменяем на le."
+  - q: "De ce choix ? J'___ doute. (в нём)"
+    answers: ["en"]
+    explain: "En заменяет дополнение с de."

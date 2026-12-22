@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Quand tu ___ fini, appelle."
+    options: ["auras","aura"]
+    answer: 0
+    explain: "В futur antérieur с tu берём auras."
+  - q: "Dès qu'elle sera ___, on fermera."
+    options: ["parti","partie"]
+    answer: 1
+    explain: "С être согласуем причастие в женском роде."
+  - q: "Ils ___ fini avant nous."
+    options: ["aurons","auront"]
+    answer: 1
+    explain: "С ils и elles будущее avoir заканчивается на -ont."
+  - q: "Nous ___ rentrés avant six heures."
+    options: ["seront","serons"]
+    answer: 1
+    explain: "С nous будущее être заканчивается на -ons."
+  - q: "Vous aurez ___ le nécessaire."
+    options: ["fais","fait"]
+    answer: 1
+    explain: "После будущего avoir нужна форма причастия."

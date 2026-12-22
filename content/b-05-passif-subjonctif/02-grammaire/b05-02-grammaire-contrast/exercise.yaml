@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il faut que tu ___ mieux."
+    options: ["fais","fasses"]
+    answer: 1
+    explain: "После il faut que ставим subjonctif от основы fass-."
+  - q: "Je veux qu'il ___."
+    options: ["vienne","vient"]
+    answer: 0
+    explain: "Воля требует subjonctif с основой vienn-."
+  - q: "Il faut que nous ___ prêts."
+    options: ["sommes","soyons"]
+    answer: 1
+    explain: "У être во множественном числе запоминаем soyons и soyez."
+  - q: "Je doute qu'il ___ raison. (subjonctif)"
+    options: ["a","ait"]
+    answer: 1
+    explain: "У avoir формы aies и ait."
+  - q: "Il faut qu'ils ___ agir."
+    options: ["peuvent","puissent"]
+    answer: 1
+    explain: "Основа pouvoir в subjonctif — puiss-."

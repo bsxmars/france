@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Une discussion ___ (franc, откровенная)."
+    answers: ["franche"]
+    explain: "В значении искренности franc даёт franche."
+  - q: "Une phrase ___ (ambigu)."
+    answers: ["ambiguë","ambigüe"]
+    explain: "В женском роде нужна трема, её место зависит от орфографической нормы."
+  - q: "Une peau ___ (sec)."
+    answers: ["sèche"]
+    explain: "В женском роде sec меняет гласную и окончание."
+  - q: "Une texture ___ (doux)."
+    answers: ["douce"]
+    explain: "Женская форма doux — douce."
+  - q: "Une école ___ (public)."
+    answers: ["publique"]
+    explain: "У public женская форма publique."

@@ -3,6 +3,7 @@ title: "Un, une, des; il y a"
 book: [1301, 1302]
 also: {book-grammar: [201, 202, 203]}
 sources:
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Indefinite articles", url: "https://www.laits.utexas.edu/tex/gr/det4.html"}
   - {title: "Tex's French Grammar — voilà vs. il y a", url: "https://www.laits.utexas.edu/tex/gr/no4.html"}
   - {title: "Le Point du FLE — Les articles", url: "https://www.lepointdufle.net/p/articles.htm"}
@@ -96,4 +97,13 @@ explain: "После отрицания *il n'y a pas* неопределённ�
 ```
 
 ```exercise a13-il-y-a-traduction
+```
+
+```exercise a13-01-grammaire-contrast
+```
+
+```exercise a13-01-grammaire-recall
+```
+
+```exercise a13-01-grammaire-editor
 ```

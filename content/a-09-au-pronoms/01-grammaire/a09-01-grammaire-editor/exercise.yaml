@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle fait beau."
+    answers: ["Il fait beau."]
+    explain: "О погоде говорим с безличным il."
+  - q: "Il faux attendre."
+    answers: ["Il faut attendre."]
+    explain: "Безличная форма falloir пишется с t."
+  - q: "Elle répond à les élèves."
+    answers: ["Elle répond aux élèves."]
+    explain: "À и les сливаются в aux."
+  - q: "Tu vas à le marché."
+    answers: ["Tu vas au marché."]
+    explain: "À и le дают au."
+  - q: "On marche jusque à la gare."
+    answers: ["On marche jusqu'à la gare."]
+    explain: "Перед à конечное e в jusque выпадает."

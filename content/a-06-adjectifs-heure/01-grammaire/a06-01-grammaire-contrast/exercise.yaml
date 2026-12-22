@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ est midi."
+    options: ["Elle","Il"]
+    answer: 1
+    explain: "Время сообщаем с безличным il."
+  - q: "Il est une ___."
+    options: ["heure","heures"]
+    answer: 0
+    explain: "После une берём единственное число, после trois и cinq — множественное."
+  - q: "La robe est ___."
+    options: ["vert","verte"]
+    answer: 1
+    explain: "В женском роде к vert добавляем e."
+  - q: "Mes chats sont ___."
+    options: ["noir","noirs"]
+    answer: 1
+    explain: "Мужской род во множественном числе получает s."
+  - q: "Une ___ maison."
+    options: ["petite","petit"]
+    answer: 0
+    explain: "Petit обычно ставим перед существительным и согласуем в роде."

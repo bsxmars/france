@@ -2,6 +2,7 @@
 title: "Ударные местоимения и soi"
 book: [403, 404]
 sources:
+  - {title: "Lingolia · Pronoms personnels", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels/exercices"}
   - {title: "Tex's French Grammar — Disjunctive pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro4.html"}
   - {title: "Le Point du FLE — Pronoms toniques", url: "https://www.lepointdufle.net/p/pronoms_toniques.htm"}
 ---
@@ -95,4 +96,13 @@ explain: "После *c'est / ce sont* — ударная форма: **eux** (*
 ```
 
 ```exercise c04-soi-gap
+```
+
+```exercise c04-03-grammaire-contrast
+```
+
+```exercise c04-03-grammaire-recall
+```
+
+```exercise c04-03-grammaire-editor
 ```

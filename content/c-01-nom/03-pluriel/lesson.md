@@ -2,6 +2,7 @@
 title: "Множественное число: исключения и двойные формы"
 book: [103]
 sources:
+  - {title: "Lingolia · Pluriel", url: "https://francais.lingolia.com/fr/grammaire/noms/pluriel/exercices"}
   - {title: "Tex's French Grammar — Number: singular, plural", url: "https://www.laits.utexas.edu/tex/gr/no2.html"}
   - {title: "Le Point du FLE — Les noms", url: "https://www.lepointdufle.net/p/noms.htm"}
 ---
@@ -103,4 +104,13 @@ explain: "В живописи и о погоде — ***des ciels***. *Les cieux
 ```
 
 ```exercise c01-pluriel-choice
+```
+
+```exercise c01-03-pluriel-contrast
+```
+
+```exercise c01-03-pluriel-recall
+```
+
+```exercise c01-03-pluriel-editor
 ```

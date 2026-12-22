@@ -22,7 +22,7 @@ it('checks typed answers, flags accents and saves the attempt', async () => {
   await inputs[1]!.setValue('jouais');
   await w.find('button.check').trigger('click');
   const items = w.findAll('.item');
-  expect(items[0]!.classes()).toContain('bad');
+  await vi.waitFor(() => expect(items[0]!.classes()).toContain('bad'));
   expect(items[0]!.text()).toContain('ошибка только в акцентах');
   expect(items[0]!.html()).toContain('<strong>être</strong>');
   expect(items[1]!.classes()).toContain('ok');
@@ -34,7 +34,7 @@ it('checks typed answers, flags accents and saves the attempt', async () => {
   await inputs[0]!.setValue('sommes allés');
   expect(items[0]!.classes()).not.toContain('bad');
   await w.find('button.check').trigger('click');
-  expect(w.text()).toContain('2 из 2 — засчитано');
+  await vi.waitFor(() => expect(w.text()).toContain('2 из 2 — засчитано'));
   expect(useProgress().solved.has('gap1')).toBe(true);
 });
 
@@ -47,7 +47,7 @@ it('builds an order answer from the word chips', async () => {
   expect((w.find('input.answer').element as HTMLInputElement).value).toBe('Je suis à la gare');
   expect(w.findAll('button.word').every((b) => b.attributes('disabled') !== undefined)).toBe(true);
   await w.find('button.check').trigger('click');
-  expect(w.find('.item').classes()).toContain('ok');
+  await vi.waitFor(() => expect(w.find('.item').classes()).toContain('ok'));
 });
 
 it('restores answers from the draft', async () => {

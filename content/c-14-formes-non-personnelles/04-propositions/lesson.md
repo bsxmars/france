@@ -2,6 +2,7 @@
 title: "Proposition participe и proposition infinitive"
 book: [740, 741]
 sources:
+  - {title: "Lingolia · Proposition participiale", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/la-proposition-participiale/exercices"}
   - {title: "Tex's French Grammar — Infinitive constructions, including past", url: "https://www.laits.utexas.edu/tex/gr/vinf1.html"}
   - {title: "Le Point du FLE — Participe présent, gérondif, adjectif verbal", url: "https://www.lepointdufle.net/p/participepresent.htm"}
 ---
@@ -91,4 +92,13 @@ explain: "*Que* = *les chanteuses* — они сами репетируют (п�
 ```
 
 ```exercise c14-infinitive-order
+```
+
+```exercise c14-04-propositions-contrast
+```
+
+```exercise c14-04-propositions-recall
+```
+
+```exercise c14-04-propositions-editor
 ```

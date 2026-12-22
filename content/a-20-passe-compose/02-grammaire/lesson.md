@@ -3,6 +3,7 @@ title: "Множественное число на -x и -aux; глагол conn
 book: [2003, 2004, 2005]
 also: {book-grammar: [103, 304, 1106]}
 sources:
+  - {title: "Lingolia · Pluriel", url: "https://francais.lingolia.com/fr/grammaire/noms/pluriel/exercices"}
   - {title: "Tex's French Grammar — Number: singular, plural", url: "https://www.laits.utexas.edu/tex/gr/no2.html"}
   - {title: "Tex's French Grammar — Irregular adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj4.html"}
   - {title: "Tex's French Grammar — Savoir vs. connaître", url: "https://www.laits.utexas.edu/tex/gr/virr10.html"}
@@ -103,4 +104,13 @@ explain: "Знать человека — *connaître*: *vous **connaissez***. �
 ```
 
 ```exercise a20-connaitre-error
+```
+
+```exercise a20-02-grammaire-contrast
+```
+
+```exercise a20-02-grammaire-recall
+```
+
+```exercise a20-02-grammaire-editor
 ```

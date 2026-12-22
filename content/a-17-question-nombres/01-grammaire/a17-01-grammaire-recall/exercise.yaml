@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Qu'est-ce ___ brille ? (что)"
+    answers: ["qui"]
+    explain: "О предмете-подлежащем спрашиваем через qui после qu'est-ce."
+  - q: "Elle ___ le train. (attendre)"
+    answers: ["attend"]
+    explain: "В третьем лице attendre заканчивается на d."
+  - q: "Vous ___ le pont ? (voir)"
+    answers: ["voyez"]
+    explain: "Перед -ons и -ez у voir пишем y."
+  - q: "Trois ___ dix. (100, словом)"
+    answers: ["cent"]
+    explain: "Умноженное cent получает s только в конце числительного."
+  - q: "___ appelle ? (кто, одно слово)"
+    answers: ["Qui"]
+    explain: "Qui как подлежащее требует единственного числа."

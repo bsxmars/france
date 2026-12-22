@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "J'___ aimé savoir."
+    options: ["aurais","aurait"]
+    answer: 0
+    explain: "Для je и tu вспомогательный avoir даёт aurais."
+  - q: "Elle serait ___ avec toi."
+    options: ["venue","venu"]
+    answer: 0
+    explain: "Причастие с être получает род и число подлежащего."
+  - q: "Il ___ préféré rester. (conditionnel, вторая форма)"
+    options: ["eut","eût"]
+    answer: 1
+    explain: "Книжное il eût agi соответствует il aurait agi."
+  - q: "Elle ___ partie. (conditionnel, вторая форма)"
+    options: ["fut","fût"]
+    answer: 1
+    explain: "Во второй форме у fût есть акцент, а причастие согласуется."
+  - q: "Nous aurions ___ attendre."
+    options: ["pu","pus"]
+    answer: 0
+    explain: "После avoir здесь нужны неизменные причастия pu, dû и voulu."

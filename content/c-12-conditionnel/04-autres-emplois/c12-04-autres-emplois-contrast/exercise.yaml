@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Selon lui, elle ___ absente."
+    options: ["serait","serais"]
+    answer: 0
+    explain: "Непроверенные сведения можно передать через conditionnel."
+  - q: "___-tu vérifier ?"
+    options: ["Pourrait","Pourrais"]
+    answer: 1
+    explain: "Вежливый вопрос использует conditionnel с инверсией."
+  - q: "J'___ proposer ceci."
+    options: ["aimerait","aimerais"]
+    answer: 1
+    explain: "Желание в первом и втором лице имеет окончание -ais."
+  - q: "On ___ un rêve."
+    options: ["dirait","dirais"]
+    answer: 0
+    explain: "On dirait передаёт впечатление."
+  - q: "Il ___ quitté Paris. (по слухам)"
+    options: ["aurais","aurait"]
+    answer: 1
+    explain: "Неподтверждённое событие прошлого допускает conditionnel passé."

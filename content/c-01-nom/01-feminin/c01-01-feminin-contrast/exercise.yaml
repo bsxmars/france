@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Une ___ accepte."
+    options: ["héritere","héritière"]
+    answer: 1
+    explain: "В женском роде -ier переходит в -ière."
+  - q: "La ___ chasse."
+    options: ["lionne","lione"]
+    answer: 0
+    explain: "Конечное n удваивается перед e."
+  - q: "Une ___ témoigne."
+    options: ["lectrice","lecteuse"]
+    answer: 0
+    explain: "В этой группе -teur переходит в -trice."
+  - q: "Une ___ écrit."
+    options: ["veufe","veuve"]
+    answer: 1
+    explain: "Конечное f меняется на v перед женским e."
+  - q: "Une ___ enquête."
+    options: ["journalisteuse","journaliste"]
+    answer: 1
+    explain: "У существительных на -iste пол выражается определителем."

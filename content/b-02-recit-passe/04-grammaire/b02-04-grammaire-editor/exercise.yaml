@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle serait resté ici."
+    answers: ["Elle serait restée ici."]
+    explain: "С serait причастие согласуем с подлежащим."
+  - q: "S'ils était restés, tout aurait changé."
+    answers: ["S'ils étaient restés, tout aurait changé."]
+    explain: "В условии с глаголами движения вспомогательный être ставим в imparfait."
+  - q: "Nous auriez pu venir."
+    answers: ["Nous aurions pu venir."]
+    explain: "После nous в conditionnel пишем -ions."
+  - q: "Si j'avais vu ça, j'aurait ri."
+    answers: ["Si j'avais vu ça, j'aurais ri."]
+    explain: "В результате с je вспомогательный avoir даёт aurais."
+  - q: "Si tu avait insisté, il aurait cédé."
+    answers: ["Si tu avais insisté, il aurait cédé."]
+    explain: "В условии о несбывшемся прошлом после si нужен plus-que-parfait."

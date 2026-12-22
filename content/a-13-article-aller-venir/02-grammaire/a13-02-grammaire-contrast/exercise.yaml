@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je ___ à Caen."
+    options: ["vais","vas"]
+    answer: 0
+    explain: "Первая форма aller — vais."
+  - q: "Nous ___ au lac."
+    options: ["allons","allez"]
+    answer: 0
+    explain: "С nous у aller основа all- и окончание -ons."
+  - q: "Ils ___ au stade."
+    options: ["vont","va"]
+    answer: 0
+    explain: "Третье лицо множественного числа aller — vont."
+  - q: "Tu ___ aussi ?"
+    options: ["viens","vient"]
+    answer: 0
+    explain: "С je и tu пишем viens."
+  - q: "Elles ___ demain."
+    options: ["venent","viennent"]
+    answer: 1
+    explain: "Во множественном числе viennent пишется с двумя n."

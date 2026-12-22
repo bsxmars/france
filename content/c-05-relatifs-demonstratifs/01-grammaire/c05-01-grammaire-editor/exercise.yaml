@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ce à que je renonce est précieux."
+    answers: ["Ce à quoi je renonce est précieux."]
+    explain: "После предлога при нейтральном ce используем quoi."
+  - q: "Ce que compte ici, c'est toi."
+    answers: ["Ce qui compte ici, c'est toi."]
+    explain: "Место подлежащего занимает ce qui."
+  - q: "Ce que il a peur est rare."
+    answers: ["Ce dont il a peur est rare."]
+    explain: "Avoir besoin, rêver и avoir peur требуют de."
+  - q: "Le sujet que elle parle est sensible."
+    answers: ["Le sujet dont elle parle est sensible."]
+    explain: "Зависимое de заменяем на dont."
+  - q: "Le jour ou il partit fut triste."
+    answers: ["Le jour où il partit fut triste."]
+    explain: "Место и время вводит où с акцентом."

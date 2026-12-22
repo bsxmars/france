@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il faisais froid quand il est venu."
+    answers: ["Il faisait froid quand il est venu."]
+    explain: "Фоновую ситуацию передаём через imparfait."
+  - q: "Vous étions en vacances."
+    answers: ["Vous étiez en vacances."]
+    explain: "С основой ét- различаем окончания -iez и -ions."
+  - q: "Tout à coup, elle a tombée."
+    answers: ["Tout à coup, elle est tombée."]
+    explain: "Разовое событие в разговорном рассказе передаём через passé composé."
+  - q: "Nous avez terminé hier."
+    answers: ["Nous avons terminé hier."]
+    explain: "Завершённое событие передаёт passé composé с avons."
+  - q: "Enfant, elle chantaient souvent."
+    answers: ["Enfant, elle chantait souvent."]
+    explain: "Для прошлой привычки у il и elle в imparfait пишем -ait."

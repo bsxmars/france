@@ -107,3 +107,12 @@ explain: "*Annoncer qch à qn* — прямое дополнение (вся н�
 
 ```exercise c04-le-neutre-transform
 ```
+
+```exercise c04-02-grammaire-contrast
+```
+
+```exercise c04-02-grammaire-recall
+```
+
+```exercise c04-02-grammaire-editor
+```

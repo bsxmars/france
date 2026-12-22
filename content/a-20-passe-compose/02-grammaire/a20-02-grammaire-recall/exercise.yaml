@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Les ___ (château) sont hauts."
+    answers: ["châteaux"]
+    explain: "Слова на -eau получают x."
+  - q: "Des ___ (genou)."
+    answers: ["genoux"]
+    explain: "Bijou и genou входят в исключения на -oux."
+  - q: "Des ___ (festival)."
+    answers: ["festivals"]
+    explain: "Bal и festival образуют множественное число с s."
+  - q: "Tu ___ Paul ? (connaître)"
+    answers: ["connais"]
+    explain: "С je и tu у connaître пишем connais."
+  - q: "Des ___ (journal)."
+    answers: ["journaux"]
+    explain: "У cheval и journal окончание -al переходит в -aux."

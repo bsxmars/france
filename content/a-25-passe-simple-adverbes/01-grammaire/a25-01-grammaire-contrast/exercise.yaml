@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il ___ sans bruit."
+    options: ["entrit","entra"]
+    answer: 1
+    explain: "В passé simple у -er с il ставим -a."
+  - q: "Ils ___ ensemble."
+    options: ["partirent","partèrent"]
+    answer: 0
+    explain: "Partir в passé simple относится к ряду на i."
+  - q: "Elle ___ surprise. (passé simple)"
+    options: ["fut","fût"]
+    answer: 0
+    explain: "В passé simple у fut нет циркумфлекса."
+  - q: "Il ___ peur. (passé simple)"
+    options: ["eut","eût"]
+    answer: 0
+    explain: "У avoir форма passé simple eut без акцента."
+  - q: "Elle ___ seule."
+    options: ["vint","venit"]
+    answer: 0
+    explain: "У venir в passé simple основа vin-."

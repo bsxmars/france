@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je sors alors que il pleut."
+    answers: ["Je sors alors qu'il pleut."]
+    explain: "Alors que сопоставляет ситуации, перед гласной нужна элизия."
+  - q: "Même si il neige, je sors."
+    answers: ["Même s'il neige, je sors."]
+    explain: "Même si вводит условную уступку, перед il теряет i."
+  - q: "Malgré que le bruit, il dort."
+    answers: ["Malgré le bruit, il dort."]
+    explain: "Malgré присоединяет именную группу напрямую."
+  - q: "Bien que tu es prêt, attends."
+    answers: ["Bien que tu sois prêt, attends."]
+    explain: "После bien que в учебной норме ставим subjonctif."
+  - q: "Tu as beau essaies, rien ne change."
+    answers: ["Tu as beau essayer, rien ne change."]
+    explain: "После avoir beau нужен инфинитив."

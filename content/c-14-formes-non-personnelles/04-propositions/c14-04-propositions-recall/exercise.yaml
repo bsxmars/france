@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Les lettres ___ (envoyer), elle sortit."
+    answers: ["envoyées"]
+    explain: "В завершённом обороте учитываем число и род его субъекта."
+  - q: "J'entends ___ (sonner, infinitif) les cloches."
+    answers: ["sonner"]
+    explain: "Субъект инфинитива может стоять до или после него."
+  - q: "La séance ___ (terminer), tous partirent."
+    answers: ["terminée"]
+    explain: "В самостоятельном обороте причастие согласуется со своим субъектом."
+  - q: "Nous voyons le train ___ (partir, infinitif)."
+    answers: ["partir"]
+    explain: "После глагола восприятия действие объекта выражает инфинитив."
+  - q: "Le vent ___ (tomber, participe présent), on sortit."
+    answers: ["tombant"]
+    explain: "Настоящее причастие в самостоятельном обороте неизменно."

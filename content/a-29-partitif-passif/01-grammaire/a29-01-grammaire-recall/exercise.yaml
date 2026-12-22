@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Le pont est construit ___ Paul. (исполнитель)"
+    answers: ["par"]
+    explain: "В пассиве par вводит исполнителя, причастие согласуется с объектом действия."
+  - q: "La vitre est ___ par Léa. (casser)"
+    answers: ["cassée"]
+    explain: "В пассиве причастие согласуем с подлежащим."
+  - q: "Il mange ___ soupe. (частичный)"
+    answers: ["de la"]
+    explain: "Женский род перед согласной требует de la."
+  - q: "Il mange ___ riz. (частичный)"
+    answers: ["du"]
+    explain: "Мужской род требует частичного du."
+  - q: "Il reste ___huile. (частичный)"
+    answers: ["de l'"]
+    explain: "Перед гласной ставим de l'."

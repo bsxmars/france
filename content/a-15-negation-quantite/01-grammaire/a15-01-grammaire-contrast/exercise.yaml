@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je n'ai pas ___ monnaie."
+    options: ["de","du"]
+    answer: 0
+    explain: "После полного отрицания неопределённый артикль заменяется на de."
+  - q: "Beaucoup ___ gens arrivent. (вообще)"
+    options: ["des","de"]
+    answer: 1
+    explain: "Количество перед неопределённым веществом или группой требует de."
+  - q: "Combien ___ chats ?"
+    options: ["de","à"]
+    answer: 0
+    explain: "Перед названием считаемых предметов употребляем combien de."
+  - q: "Tu ___ faim ?"
+    options: ["a","as"]
+    answer: 1
+    explain: "С tu глагол avoir пишется as."
+  - q: "___ suffit."
+    options: ["Ceux","Cela"]
+    answer: 1
+    explain: "Нейтральное cela требует единственного числа."

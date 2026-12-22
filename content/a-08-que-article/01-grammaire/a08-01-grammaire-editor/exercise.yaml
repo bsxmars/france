@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "La porte de le salon est ouverte."
+    answers: ["La porte du salon est ouverte."]
+    explain: "De и le сливаются в du."
+  - q: "Que aimes-tu ?"
+    answers: ["Qu'aimes-tu ?"]
+    explain: "Que спрашивает о предмете и сокращается перед гласной."
+  - q: "C'est un avocate."
+    answers: ["C'est une avocate."]
+    explain: "Сравни профессию без артикля после il est и с артиклем после c'est."
+  - q: "Qu'est-ce qui tu veux ?"
+    answers: ["Qu'est-ce que tu veux ?"]
+    explain: "Если подлежащее уже есть, прямое дополнение выражает que."
+  - q: "Le jardin de les voisins est petit."
+    answers: ["Le jardin des voisins est petit."]
+    explain: "De и les дают des."

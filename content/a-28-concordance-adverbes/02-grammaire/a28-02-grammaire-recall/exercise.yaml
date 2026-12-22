@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Tu ___ la gare. (apercevoir)"
+    answers: ["aperçois"]
+    explain: "У apercevoir с je и tu пишем -çois."
+  - q: "Il marche ___ (lent)."
+    answers: ["lentement"]
+    explain: "К женской форме lente добавляем -ment."
+  - q: "Nous ___ la ville. (connaître)"
+    answers: ["connaissons"]
+    explain: "В форме nous появляется -iss- после conna-."
+  - q: "Ferme ___ (doux)."
+    answers: ["doucement"]
+    explain: "Основа douce сохраняет c."
+  - q: "Ils ___ en mai. (naître)"
+    answers: ["naissent"]
+    explain: "В единственном числе naît, во множественном naissent."

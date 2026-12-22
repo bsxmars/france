@@ -2,6 +2,7 @@
 title: "Уступка: bien que, quoique, si… que, quel que, qui que, quoi que, où que"
 book: [730]
 sources:
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Conjunctions that take the subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas5.html"}
   - {title: "Le Point du FLE — Relations logiques", url: "https://www.lepointdufle.net/p/relationslogiques.htm"}
 ---
@@ -101,4 +102,13 @@ explain: "*Quel que* согласуется с подлежащим, стоящ�
 ```
 
 ```exercise c13-concession-transform
+```
+
+```exercise c13-05-grammaire-contrast
+```
+
+```exercise c13-05-grammaire-recall
+```
+
+```exercise c13-05-grammaire-editor
 ```

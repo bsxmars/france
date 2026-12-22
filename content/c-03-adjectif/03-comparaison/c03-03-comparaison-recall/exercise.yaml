@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Aussi solide ___ prévu. (как)"
+    answers: ["que"]
+    explain: "Равенство признаков передаёт aussi … que."
+  - q: "Le ___ scénario. (mauvais, на P)"
+    answers: ["pire"]
+    explain: "Pire уже выражает сравнение, plus избыточно."
+  - q: "Un ___ choix. (bon, лучше)"
+    answers: ["meilleur"]
+    explain: "Сравнительная степень bon имеет собственную основу."
+  - q: "Sans le ___ bruit. (малейший, на M)"
+    answers: ["moindre"]
+    explain: "Moindre в переносном значении указывает на минимальную степень."
+  - q: "Il est inférieur ___ ce seuil. (предлог)"
+    answers: ["à"]
+    explain: "Прилагательные supérieur и inférieur требуют à."

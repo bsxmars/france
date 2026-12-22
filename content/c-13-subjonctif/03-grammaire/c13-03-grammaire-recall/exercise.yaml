@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Une offre qui ___ claire. (être, subjonctif)"
+    answers: ["soit"]
+    explain: "Желаемый объект описываем через soit."
+  - q: "Le plus beau site que tu ___ vu. (avoir, subjonctif)"
+    answers: ["aies"]
+    explain: "После превосходной степени возможен subjonctif passé с avoir."
+  - q: "Je connais un expert qui ___ lire ces cartes. (savoir, indicatif)"
+    answers: ["sait"]
+    explain: "Для известных людей употребляем indicatif с согласованием по числу."
+  - q: "Personne qui ___ venir. (pouvoir, subjonctif)"
+    answers: ["puisse"]
+    explain: "Отсутствие подходящего лица мотивирует subjonctif."
+  - q: "La seule qui ___ nager. (savoir, subjonctif)"
+    answers: ["sache"]
+    explain: "Исключительность допускает subjonctif в третьем лице."

@@ -3,6 +3,8 @@ title: "Частичный артикль и страдательный зало
 book: [2901, 2902]
 also: {book-grammar: [202, 203, 204, 702]}
 sources:
+  - {title: "Lingolia · Passif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/passif/exercices"}
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Partitive articles", url: "https://www.laits.utexas.edu/tex/gr/det5.html"}
   - {title: "Tex's French Grammar — Expressions of quantity", url: "https://www.laits.utexas.edu/tex/gr/det8.html"}
   - {title: "Le Point du FLE — Articles", url: "https://www.lepointdufle.net/p/articles.htm"}
@@ -126,4 +128,13 @@ explain: "Пассив в passé composé: *ont été* + причастие, с�
 ```
 
 ```exercise a29-traduction
+```
+
+```exercise a29-01-grammaire-contrast
+```
+
+```exercise a29-01-grammaire-recall
+```
+
+```exercise a29-01-grammaire-editor
 ```

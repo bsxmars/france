@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elles se sont ___ par la cour."
+    options: ["enfui","enfuies"]
+    answer: 1
+    explain: "У s'enfuir согласуем причастие с подлежащим."
+  - q: "Elles se sont ___ de lui."
+    options: ["souvenues","souvenu"]
+    answer: 0
+    explain: "У se souvenir причастие согласуется с субъектом."
+  - q: "Les billets se sont ___."
+    options: ["vendu","vendus"]
+    answer: 1
+    explain: "В местоимённом пассиве причастие согласуется с предметом."
+  - q: "Ces expressions s'___ peu."
+    options: ["emploie","emploient"]
+    answer: 1
+    explain: "В местоимённом пассиве форму глагола задаёт подлежащее."
+  - q: "Elles se sont ___ de ses conseils."
+    options: ["méfié","méfiées"]
+    answer: 1
+    explain: "У se méfier согласование идёт с субъектом."

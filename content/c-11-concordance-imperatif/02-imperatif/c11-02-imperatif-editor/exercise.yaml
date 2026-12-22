@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Saches dire non !"
+    answers: ["Sache dire non !"]
+    explain: "В императиве savoir имеет основу sach-."
+  - q: "Veuiller entrer."
+    answers: ["Veuillez entrer."]
+    explain: "Формальную просьбу вводит veuillez с инфинитивом."
+  - q: "Aies du courage !"
+    answers: ["Aie du courage !"]
+    explain: "В команде на ты у avoir пишем aie."
+  - q: "Aies terminé avant mon retour !"
+    answers: ["Aie terminé avant mon retour !"]
+    explain: "Прошедший императив требует императива вспомогательного и причастия."
+  - q: "Soit sage !"
+    answers: ["Sois sage !"]
+    explain: "У être в императиве формы sois, soyons и soyez."

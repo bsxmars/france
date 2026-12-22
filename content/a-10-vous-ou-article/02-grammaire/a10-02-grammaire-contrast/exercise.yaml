@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Luc adore ___ fromage."
+    options: ["le","la"]
+    answer: 0
+    explain: "Общее предпочтение выражаем с определённым артиклем."
+  - q: "___ le monde rit."
+    options: ["Tout","Toute"]
+    answer: 0
+    explain: "Перед le выбираем tout."
+  - q: "___ la nuit !"
+    options: ["Toute","Tout"]
+    answer: 0
+    explain: "Перед la ставим toute."
+  - q: "___ les jours !"
+    options: ["Tout","Tous"]
+    answer: 1
+    explain: "Мужское множественное — tous."
+  - q: "Il arrive ___ Paris. (из)"
+    options: ["de","du"]
+    answer: 0
+    explain: "Исходный город вводит de, направление — à."

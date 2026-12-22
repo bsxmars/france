@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Aujourd'hui → ce jour-___. (тогда)"
+    answers: ["là"]
+    explain: "При дистанцировании добавляем -là с акцентом."
+  - q: "Hier → la ___. (накануне)"
+    answers: ["veille"]
+    explain: "Относительно прошлого различаем la veille и le lendemain."
+  - q: "Il a dit qu'il ___ (dormir, imparfait)."
+    answers: ["dormait"]
+    explain: "Одновременность с прошлым сообщением передаёт imparfait."
+  - q: "Il a promis qu'il ___ (revenir, будущее в прошлом)."
+    answers: ["reviendrait"]
+    explain: "Будущее при сдвиге получает форму conditionnel."
+  - q: "Elle a dit qu'elle ___ vu Luc. (avoir, imparfait)"
+    answers: ["avait"]
+    explain: "Для более раннего факта используем plus-que-parfait."

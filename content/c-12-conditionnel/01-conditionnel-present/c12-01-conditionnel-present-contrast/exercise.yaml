@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Si j'___ le choix, je partirais."
+    options: ["avais","aurais"]
+    answer: 0
+    explain: "В гипотезе о настоящем после si нужен imparfait."
+  - q: "Si elle pouvait, elle ___."
+    options: ["viendrais","viendrait"]
+    answer: 1
+    explain: "В результате с il или elle берём viendrait."
+  - q: "Nous ___ mieux sans bruit."
+    options: ["feriez","ferions"]
+    answer: 1
+    explain: "У faire в conditionnel основа fer-."
+  - q: "Je ___ essayer."
+    options: ["devrais","devrait"]
+    answer: 0
+    explain: "Для je и tu у devoir форма devrais."
+  - q: "S'il ___ libre, il viendrait."
+    options: ["serait","était"]
+    answer: 1
+    explain: "В условной части формы imparfait согласуем по числу."

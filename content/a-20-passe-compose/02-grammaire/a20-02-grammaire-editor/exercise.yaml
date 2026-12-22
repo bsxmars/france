@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je connaît cet auteur."
+    answers: ["Je connais cet auteur."]
+    explain: "С je и tu у connaître пишем connais."
+  - q: "Les festivaux commencent."
+    answers: ["Les festivals commencent."]
+    explain: "Bal и festival образуют множественное число с s."
+  - q: "Ces chevals galopent."
+    answers: ["Ces chevaux galopent."]
+    explain: "У cheval и journal окончание -al переходит в -aux."
+  - q: "Mes bijous sont ici."
+    answers: ["Mes bijoux sont ici."]
+    explain: "Bijou и genou входят в исключения на -oux."
+  - q: "Les bateaus partent."
+    answers: ["Les bateaux partent."]
+    explain: "Слова на -eau получают x."

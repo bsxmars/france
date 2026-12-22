@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Mon sac et ___ de Jo."
+    options: ["celle","celui"]
+    answer: 1
+    explain: "Мужской род единственного числа требует celui."
+  - q: "Ma clé et ___ de Léa."
+    options: ["celui","celle"]
+    answer: 1
+    explain: "Женский род единственного числа требует celle."
+  - q: "Mes gants et ___ de Jo."
+    options: ["ceux","celles"]
+    answer: 0
+    explain: "Мужское множественное — ceux."
+  - q: "Tes idées et ___ de Jo."
+    options: ["ceux","celles"]
+    answer: 1
+    explain: "Женское множественное — celles."
+  - q: "___ est neuf."
+    options: ["Celui ci","Celui-ci"]
+    answer: 1
+    explain: "Частицы -ci и -là присоединяем дефисом."

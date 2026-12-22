@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Plusieur pistes existent."
+    answers: ["Plusieurs pistes existent."]
+    explain: "У plusieurs всегда конечное s."
+  - q: "Chacun candidat parle."
+    answers: ["Chaque candidat parle."]
+    explain: "Chaque стоит перед существительным в единственном числе."
+  - q: "Chaque veut gagner."
+    answers: ["Chacun veut gagner."]
+    explain: "Самостоятельная форма мужского рода — chacun."
+  - q: "Certain députés protestent."
+    answers: ["Certains députés protestent."]
+    explain: "Certain согласуется с существительным."
+  - q: "Aucun réponse ne suffit."
+    answers: ["Aucune réponse ne suffit."]
+    explain: "Перед женским родом нужна aucune."

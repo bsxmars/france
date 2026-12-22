@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Quels que soient les règles, joue."
+    answers: ["Quelles que soient les règles, joue."]
+    explain: "Quel перед que согласуется с последующим подлежащим."
+  - q: "Bien que tu as faim, attends."
+    answers: ["Bien que tu aies faim, attends."]
+    explain: "Bien que и quoique требуют subjonctif."
+  - q: "Ou que tu sois, écoute."
+    answers: ["Où que tu sois, écoute."]
+    explain: "В уступке о месте où пишется с акцентом."
+  - q: "Si tard qu'il sois, appelle."
+    answers: ["Si tard qu'il soit, appelle."]
+    explain: "В уступке si + признак + que возможен subjonctif."
+  - q: "Quoi que tu fais, souris."
+    answers: ["Quoi que tu fasses, souris."]
+    explain: "В значении «что бы ни» пишем два слова и ставим subjonctif."

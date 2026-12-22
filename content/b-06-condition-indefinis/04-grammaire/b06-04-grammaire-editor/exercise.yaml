@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Cette lettre, je l'ai écrit."
+    answers: ["Cette lettre, je l'ai écrite."]
+    explain: "Перед avoir местоимение l' здесь заменяет женское существительное."
+  - q: "Les livres que j'ai lu plaisent."
+    answers: ["Les livres que j'ai lus plaisent."]
+    explain: "Прямое дополнение мужского множественного перед avoir требует s."
+  - q: "Elle a perdue sa montre."
+    answers: ["Elle a perdu sa montre."]
+    explain: "Прямое дополнение после глагола не вызывает согласования."
+  - q: "Les robes que j'ai vu coûtent cher."
+    answers: ["Les robes que j'ai vues coûtent cher."]
+    explain: "Que перед avoir переносит женское множественное на причастие."
+  - q: "Les gens à qui j'ai répondus partent."
+    answers: ["Les gens à qui j'ai répondu partent."]
+    explain: "Косвенное дополнение с à не влияет на причастие."

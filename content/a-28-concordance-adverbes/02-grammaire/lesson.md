@@ -3,6 +3,7 @@ title: "Наречия на -ment, глаголы на -aître, apercevoir"
 book: [2803, 2804, 2805]
 also: {book-grammar: [501, 502, 1106, 1115]}
 sources:
+  - {title: "Lingolia · Dérivation des adverbes", url: "https://francais.lingolia.com/fr/grammaire/les-adverbes/la-derivation/exercices"}
   - {title: "Tex's French Grammar — Adverbs: formation and placement", url: "https://www.laits.utexas.edu/tex/gr/adv2.html"}
   - {title: "Le Point du FLE — Adverbes", url: "https://www.lepointdufle.net/p/adverbes.htm"}
   - {title: "Tex's French Grammar — savoir vs. connaître", url: "https://www.laits.utexas.edu/tex/gr/virr10.html"}
@@ -141,4 +142,13 @@ explain: "3-е лицо мн. ч.: основа *-çoiv-* → **aperçoivent**. 
 ```
 
 ```exercise a28-grammaire-error
+```
+
+```exercise a28-02-grammaire-contrast
+```
+
+```exercise a28-02-grammaire-recall
+```
+
+```exercise a28-02-grammaire-editor
 ```

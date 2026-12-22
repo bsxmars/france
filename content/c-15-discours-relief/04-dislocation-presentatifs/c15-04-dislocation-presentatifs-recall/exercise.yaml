@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "On ne voit ___ la mer. (только)"
+    answers: ["que"]
+    explain: "Ne … que выделяет единственный объект."
+  - q: "Ce ___ je me souviens, c'est le silence. (местоимение)"
+    answers: ["dont"]
+    explain: "Конструкция с de требует ce dont."
+  - q: "Voilà Marie ___ revient. (связка)"
+    answers: ["qui"]
+    explain: "В voilà … qui субъект действия определяет форму глагола."
+  - q: "Ce ___ me gêne, c'est le bruit. (связка)"
+    answers: ["qui"]
+    explain: "Ce qui выполняет роль подлежащего."
+  - q: "Ce ___ nous voulons, c'est agir. (связка)"
+    answers: ["que"]
+    explain: "Если подлежащее выражено, прямое дополнение вводим через ce que."

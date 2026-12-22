@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je vois Paul entre."
+    answers: ["Je vois Paul entrer."]
+    explain: "После глагола восприятия действие объекта выражает инфинитив."
+  - q: "La porte fermé, il partit."
+    answers: ["La porte fermée, il partit."]
+    explain: "В самостоятельном обороте причастие согласуется со своим субъектом."
+  - q: "J'entends le chien aboie."
+    answers: ["J'entends le chien aboyer."]
+    explain: "Субъект инфинитива может стоять до или после него."
+  - q: "Les comptes closes, on partit."
+    answers: ["Les comptes clos, on partit."]
+    explain: "В завершённом обороте учитываем число и род его субъекта."
+  - q: "Les délais le permettants, on agira."
+    answers: ["Les délais le permettant, on agira."]
+    explain: "Настоящее причастие в самостоятельном обороте неизменно."

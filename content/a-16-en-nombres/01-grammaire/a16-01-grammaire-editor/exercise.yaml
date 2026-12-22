@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Seise personnes arrivent."
+    answers: ["Seize personnes arrivent."]
+    explain: "Различай seize и soixante по написанию и значению."
+  - q: "Quarente élèves jouent."
+    answers: ["Quarante élèves jouent."]
+    explain: "Числа от двадцати до шестидесяти девяти строим от названия десятка."
+  - q: "Nous êtes amis."
+    answers: ["Nous sommes amis."]
+    explain: "У être разные основы для nous и vous."
+  - q: "Paul mets son manteau."
+    answers: ["Paul met son manteau."]
+    explain: "В третьем лице единственного числа mettre теряет второе t и s."
+  - q: "Je ne en ai que cinq."
+    answers: ["Je n'en ai que cinq."]
+    explain: "При количестве en заменяет существительное."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Avant que tu ___, signe."
+    options: ["partes","pars"]
+    answer: 0
+    explain: "Avant que требует subjonctif, возможно факультативное ne."
+  - q: "Après qu'il ___ signé, il est sorti. (норма)"
+    options: ["a","ait"]
+    answer: 0
+    explain: "По нормативному правилу после après que ставим indicatif."
+  - q: "Dès ___ tu arrives, préviens-moi."
+    options: ["qui","que"]
+    answer: 1
+    explain: "Dès que означает «как только» и требует элизии перед гласной."
+  - q: "Pendant ___ tu lis, je cuisine."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Pendant que связывает одновременные действия."
+  - q: "Avant ___ sortir, vérifie."
+    options: ["à","de"]
+    answer: 1
+    explain: "При общем субъекте используем avant de с инфинитивом."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Un ___. (бывший)"
+    options: ["ancien collègue","collègue ancien"]
+    answer: 0
+    explain: "Перед существительным ancien значит «бывший» и согласуется с ним."
+  - q: "Une ___. (старинная)"
+    options: ["ancienne maison","maison ancienne"]
+    answer: 1
+    explain: "После существительного ancien указывает на возраст предмета."
+  - q: "Son ___. (собственный)"
+    options: ["propre bureau","bureau propre"]
+    answer: 0
+    explain: "Propre перед существительным подчёркивает принадлежность."
+  - q: "Une ___. (без компании)"
+    options: ["femme seule","seule femme"]
+    answer: 0
+    explain: "После существительного seul означает одиночество."
+  - q: "Un ___. (выдающийся)"
+    options: ["homme grand","grand homme"]
+    answer: 1
+    explain: "Перед названием человека grand может указывать на заслуги."

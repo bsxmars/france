@@ -3,6 +3,8 @@ title: "Предложение, виды слов, артикль"
 book: [101, 102, 103]
 also: {book-grammar: [201, 202, 203]}
 sources:
+  - {title: "Lingolia · Genre", url: "https://francais.lingolia.com/fr/grammaire/noms/genre/exercices"}
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Definite articles", url: "https://www.laits.utexas.edu/tex/gr/det2.html"}
   - {title: "Tex's French Grammar — Indefinite articles", url: "https://www.laits.utexas.edu/tex/gr/det4.html"}
   - {title: "Tex's French Grammar — Gender of nouns", url: "https://www.laits.utexas.edu/tex/gr/no3.html"}
@@ -83,4 +85,13 @@ explain: "Перед именем человека артикля нет, и п�
 ```
 
 ```exercise a01-traduction
+```
+
+```exercise a01-01-grammaire-contrast
+```
+
+```exercise a01-01-grammaire-recall
+```
+
+```exercise a01-01-grammaire-editor
 ```

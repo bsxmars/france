@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "C'est il qui vient."
+    answers: ["C'est lui qui vient."]
+    explain: "После c'est употребляем ударное местоимение."
+  - q: "Chacun pense à se."
+    answers: ["Chacun pense à soi.","Chacun pense à lui-même."]
+    explain: "В обобщении к неопределённому субъекту отсылает soi."
+  - q: "Eux-même le savent."
+    answers: ["Eux-mêmes le savent."]
+    explain: "После множественного местоимения même получает s."
+  - q: "Entre vous et je, c'est faux."
+    answers: ["Entre vous et moi, c'est faux."]
+    explain: "В сочинённой группе после предлога используем ударные формы."
+  - q: "Je pars avec ils."
+    answers: ["Je pars avec eux."]
+    explain: "После предлога нужна ударная форма."

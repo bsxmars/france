@@ -2,6 +2,7 @@
 title: "Lequel, auquel, duquel: относительные местоимения после предлогов"
 book: [408]
 sources:
+  - {title: "Lingolia · Pronoms relatifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-relatifs/exercices"}
   - {title: "Tex's French Grammar — Relative pronouns: dont, où, lequel", url: "https://www.laits.utexas.edu/tex/gr/pror3.html"}
   - {title: "Le Point du FLE — Pronoms relatifs", url: "https://www.lepointdufle.net/p/pronomsrelatifs.htm"}
 ---
@@ -121,4 +122,13 @@ explain: "*Faire attention **à** la règle* — предмет ж. р. → **à
 ```
 
 ```exercise c05-relatifs-error
+```
+
+```exercise c05-02-grammaire-contrast
+```
+
+```exercise c05-02-grammaire-recall
+```
+
+```exercise c05-02-grammaire-editor
 ```

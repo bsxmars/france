@@ -2,6 +2,7 @@
 title: "Повелительное наклонение: формы, значения, passé de l'impératif"
 book: [721]
 sources:
+  - {title: "Lingolia · Impératif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/imperatif/exercices"}
   - {title: "Tex's French Grammar — Imperative mood", url: "https://www.laits.utexas.edu/tex/gr/tai1.html"}
   - {title: "Le Point du FLE — Impératif", url: "https://www.lepointdufle.net/p/imperatif.htm"}
 ---
@@ -107,4 +108,13 @@ explain: "Императив + *et* = условие: «Если двинете�
 ```
 
 ```exercise c11-imperatif-transform
+```
+
+```exercise c11-02-imperatif-contrast
+```
+
+```exercise c11-02-imperatif-recall
+```
+
+```exercise c11-02-imperatif-editor
 ```

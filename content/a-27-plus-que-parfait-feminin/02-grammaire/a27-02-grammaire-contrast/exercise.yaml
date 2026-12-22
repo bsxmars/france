@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Une ___ sourit."
+    options: ["vendeure","vendeuse"]
+    answer: 1
+    explain: "У этих названий профессий -eur переходит в -euse."
+  - q: "Une ___ arrive."
+    options: ["actrice","acteuse"]
+    answer: 0
+    explain: "В этой группе -teur меняется на -trice."
+  - q: "La directrice est ___."
+    options: ["sportive","sportife"]
+    answer: 0
+    explain: "В женском роде -f переходит в -ve."
+  - q: "La nappe est ___."
+    options: ["blanc","blanche"]
+    answer: 1
+    explain: "Особая женская форма blanc — blanche."
+  - q: "Une ___ amie."
+    options: ["bone","bonne"]
+    answer: 1
+    explain: "Перед женским e в bonne удваиваем n."

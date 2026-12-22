@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il comprend ___."
+    options: ["meilleur","mieux"]
+    answer: 1
+    explain: "Сравнение действия передаёт mieux."
+  - q: "Elle répond ___ mieux."
+    options: ["la","le"]
+    answer: 1
+    explain: "У превосходной степени наречия артикль le неизменен."
+  - q: "Il a ___ douté."
+    options: ["souvente","souvent"]
+    answer: 1
+    explain: "Souvent неизменно и обычно следует за вспомогательным."
+  - q: "Il lit autant ___ toi."
+    options: ["de","que"]
+    answer: 1
+    explain: "Сравнение двух действий связываем через que."
+  - q: "Il est déjà ___."
+    options: ["parti","partir"]
+    answer: 0
+    explain: "Déjà обычно разделяет вспомогательный и согласованное причастие с être."

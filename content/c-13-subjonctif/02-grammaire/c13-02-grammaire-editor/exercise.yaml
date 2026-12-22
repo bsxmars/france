@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Je doute qu'il puisses gagner."
+    answers: ["Je doute qu'il puisse gagner."]
+    explain: "Сомнение сочетается с основой puiss-."
+  - q: "Il est essentiel que nous avons du temps."
+    answers: ["Il est essentiel que nous ayons du temps."]
+    explain: "Необходимость выражаем через ayons и ayez."
+  - q: "Il vaut mieux que vous partez."
+    answers: ["Il vaut mieux que vous partiez."]
+    explain: "После оценки il vaut mieux que нужен subjonctif."
+  - q: "Je suis ravi que tu es prêt."
+    answers: ["Je suis ravi que tu sois prêt."]
+    explain: "Выражение эмоции требует subjonctif."
+  - q: "J'exige qu'elle répond ici."
+    answers: ["J'exige qu'elle réponde ici."]
+    explain: "Требование с другим субъектом вводит subjonctif."

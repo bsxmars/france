@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il espérait qu'elle aurais réussi."
+    answers: ["Il espérait qu'elle aurait réussi."]
+    explain: "Завершённость к будущей точке прошлого передаём через aurait и причастие."
+  - q: "Quand elle auras compris, elle agira."
+    answers: ["Quand elle aura compris, elle agira."]
+    explain: "Будущее завершённое действие требует вспомогательного в futur simple."
+  - q: "Il aura rater le train."
+    answers: ["Il aura raté le train."]
+    explain: "Futur antérieur может выражать предположение о прошлом."
+  - q: "Ils seront rentré avant minuit."
+    answers: ["Ils seront rentrés avant minuit."]
+    explain: "В futur antérieur с être сохраняем согласование."
+  - q: "Il croyait qu'elle serait venu."
+    answers: ["Il croyait qu'elle serait venue."]
+    explain: "С serait или seraient согласуем причастие с подлежащим."

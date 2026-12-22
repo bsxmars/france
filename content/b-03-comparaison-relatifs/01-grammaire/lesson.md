@@ -3,6 +3,7 @@ title: "Сравнение и иерархия: comparatif и superlatif"
 book: [301, 305, 310]
 also: {book-grammar: [305, 503]}
 sources:
+  - {title: "Lingolia · Comparatif et superlatif", url: "https://francais.lingolia.com/fr/grammaire/les-adjectifs/le-comparatif-et-le-superlatif/exercices"}
   - {title: "Tex's French Grammar — Comparisons with adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj6.html"}
   - {title: "Tex's French Grammar — Superlative of adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj7.html"}
   - {title: "Tex's French Grammar — bon/meilleur vs. bien/mieux", url: "https://www.laits.utexas.edu/tex/gr/adj8.html"}
@@ -98,4 +99,13 @@ explain: "*Pas la moindre envie* — «ни малейшего желания»:
 ```
 
 ```exercise b03-comparaison-error
+```
+
+```exercise b03-01-grammaire-contrast
+```
+
+```exercise b03-01-grammaire-recall
+```
+
+```exercise b03-01-grammaire-editor
 ```

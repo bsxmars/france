@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il a resté silencieux."
+    answers: ["Il est resté silencieux."]
+    explain: "Devenir и rester образуют passé composé с être."
+  - q: "Elle a répondue aux critiques."
+    answers: ["Elle a répondu aux critiques."]
+    explain: "Косвенное дополнение с à не вызывает согласования причастия."
+  - q: "Elle a rentrée seule."
+    answers: ["Elle est rentrée seule."]
+    explain: "Непереходные sortir, partir и rentrer здесь требуют être."
+  - q: "Elle est descendu les stores."
+    answers: ["Elle a descendu les stores."]
+    explain: "С прямым дополнением эти глаголы берут avoir."
+  - q: "Nous sommes marché."
+    answers: ["Nous avons marché."]
+    explain: "Само движение не определяет выбор être, эти глаголы требуют avoir."

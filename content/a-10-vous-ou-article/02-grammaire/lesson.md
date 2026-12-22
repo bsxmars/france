@@ -3,6 +3,7 @@ title: "Определённый артикль, tout, à — de"
 book: [1003, 1004, 1005]
 also: {book-grammar: [202, 203, 414]}
 sources:
+  - {title: "Lingolia · Prépositions", url: "https://francais.lingolia.com/fr/grammaire/les-prepositions/exercices"}
   - {title: "Tex's French Grammar — Definite articles", url: "https://www.laits.utexas.edu/tex/gr/det2.html"}
   - {title: "Tex's French Grammar — tout", url: "https://www.laits.utexas.edu/tex/gr/det9.html"}
   - {title: "Le Point du FLE — Les articles", url: "https://www.lepointdufle.net/p/articles.htm"}
@@ -84,4 +85,13 @@ explain: "Откуда → *de*; *de* + *le stade* = **du** stade."
 ```
 
 ```exercise a10-tout-error
+```
+
+```exercise a10-02-grammaire-contrast
+```
+
+```exercise a10-02-grammaire-recall
+```
+
+```exercise a10-02-grammaire-editor
 ```

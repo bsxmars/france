@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Les lettres qu'il a ___ sont là."
+    options: ["écrites","écrit"]
+    answer: 0
+    explain: "Прямое дополнение женского множественного перед avoir даёт -es."
+  - q: "Elle a ___ la fenêtre."
+    options: ["ouverte","ouvert"]
+    answer: 1
+    explain: "Дополнение после причастия не вызывает согласования с avoir."
+  - q: "Elles se sont ___."
+    options: ["parlées","parlé"]
+    answer: 1
+    explain: "У этих глаголов se — косвенное дополнение с à."
+  - q: "Elles sont ___ tard."
+    options: ["arrivées","arrivés"]
+    answer: 0
+    explain: "При être ориентируемся на род и число подлежащего."
+  - q: "La chanson que tu as ___ plaît."
+    options: ["entendu","entendue"]
+    answer: 1
+    explain: "Предшествующее прямое дополнение женского рода требует e."

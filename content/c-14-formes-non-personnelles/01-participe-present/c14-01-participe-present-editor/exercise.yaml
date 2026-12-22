@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ayants conclu, ils se retirent."
+    answers: ["Ayant conclu, ils se retirent."]
+    explain: "Сложное причастие с ayant выражает предшествование."
+  - q: "Les gens fabriquants ces objets partent."
+    answers: ["Les gens fabriquant ces objets partent."]
+    explain: "Participe présent сохраняет глагольную основу и не согласуется."
+  - q: "Étant parti tard, elles courent."
+    answers: ["Étant parties tard, elles courent."]
+    explain: "В форме с étant второе причастие согласуется."
+  - q: "Ces avis sont divergeants."
+    answers: ["Ces avis sont divergents."]
+    explain: "У прилагательного divergent окончание -ent."
+  - q: "Ces gestes sont provoquants."
+    answers: ["Ces gestes sont provocants."]
+    explain: "У прилагательного provocant пишем c и согласуем окончание."

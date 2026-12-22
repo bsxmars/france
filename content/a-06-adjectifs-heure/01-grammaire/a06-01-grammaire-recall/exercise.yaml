@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il est trois ___ (heure)."
+    answers: ["heures"]
+    explain: "После une берём единственное число, после trois и cinq — множественное."
+  - q: "Une ___ rue. (petit)"
+    answers: ["petite"]
+    explain: "Petit обычно ставим перед существительным и согласуем в роде."
+  - q: "Ses sacs sont ___ (noir)."
+    answers: ["noirs"]
+    explain: "Мужской род во множественном числе получает s."
+  - q: "___ est minuit. (безличное)"
+    answers: ["Il"]
+    explain: "Время сообщаем с безличным il."
+  - q: "La veste est ___ (vert)."
+    answers: ["verte"]
+    explain: "В женском роде к vert добавляем e."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___, la loi paraît."
+    options: ["Une fois signé","Une fois signée"]
+    answer: 1
+    explain: "Обособленное причастие согласуем с la loi."
+  - q: "Les documents ___ sont lisibles."
+    options: ["joints","joint"]
+    answer: 0
+    explain: "После существительного joint согласуется с ним."
+  - q: "___ la situation, partons."
+    options: ["Vu","Vue"]
+    answer: 0
+    explain: "В позиции предлога перед существительным vu неизменно."
+  - q: "___ les annexes, tout est prêt."
+    options: ["Excepté","Exceptées"]
+    answer: 0
+    explain: "Перед группой существительного excepté выступает предлогом."
+  - q: "Les taxes ___, tout est payé."
+    options: ["compris","comprises"]
+    answer: 1
+    explain: "После существительного причастие compris подчиняется обычному согласованию."

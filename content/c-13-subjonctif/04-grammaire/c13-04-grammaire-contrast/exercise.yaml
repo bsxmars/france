@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Attends que je ___."
+    options: ["revienne","reviens"]
+    answer: 0
+    explain: "Ожидаемое событие после attendre que требует subjonctif."
+  - q: "Je parle pour que tu ___."
+    options: ["comprennes","comprends"]
+    answer: 0
+    explain: "Цель после pour que и afin que требует subjonctif."
+  - q: "Non qu'il ___ faible, mais il hésite."
+    options: ["est","soit"]
+    answer: 1
+    explain: "Отвергаемую причину после non que выражаем в subjonctif."
+  - q: "Nous irons pourvu qu'il ___ beau."
+    options: ["fait","fasse"]
+    answer: 1
+    explain: "Условие с pourvu que требует subjonctif."
+  - q: "Trop tard pour qu'il ___ agir."
+    options: ["puisse","peut"]
+    answer: 0
+    explain: "После trop или assez с pour que употребляем subjonctif."

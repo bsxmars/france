@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Tout avait ___ avant son retour."
+    options: ["changé","changer"]
+    answer: 0
+    explain: "Более раннее прошлое выражаем через imparfait вспомогательного и причастие."
+  - q: "Il venait ___ conclure."
+    options: ["de","à"]
+    answer: 0
+    explain: "Venir в imparfait с de обозначает только что завершённое действие."
+  - q: "Quand il ___ fini, il sortit."
+    options: ["eût","eut"]
+    answer: 1
+    explain: "В passé antérieur употребляем eut без акцента."
+  - q: "Quand elle fut ___, il lut la lettre."
+    options: ["partie","parti"]
+    answer: 0
+    explain: "После fut и furent в passé antérieur причастие согласуется."
+  - q: "À peine ___ fini qu'on frappa."
+    options: ["eut-il","eut-t-il"]
+    answer: 0
+    explain: "После начального à peine в книжной речи возможна инверсия без лишнего t."

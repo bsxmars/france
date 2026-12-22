@@ -2,6 +2,7 @@
 title: "Imparfait или passé composé / simple: не по русскому виду"
 book: [714]
 sources:
+  - {title: "Lingolia · Imparfait/Passé composé", url: "https://francais.lingolia.com/fr/grammaire/les-temps/imparfaitpasse-compose/exercices"}
   - {title: "Tex's French Grammar — Narration: passé composé vs. imparfait", url: "https://www.laits.utexas.edu/tex/gr/tap8.html"}
   - {title: "Le Point du FLE — Passé composé / Imparfait", url: "https://www.lepointdufle.net/p/passecomposeimparfait.htm"}
 ---
@@ -91,4 +92,13 @@ explain: "*Vouloir* в passé composé с отрицанием — однокр�
 ```
 
 ```exercise c10-aspect-error
+```
+
+```exercise c10-03-aspect-contrast
+```
+
+```exercise c10-03-aspect-recall
+```
+
+```exercise c10-03-aspect-editor
 ```

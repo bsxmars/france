@@ -2,6 +2,8 @@
 title: "Conditionnel présent и условие si + imparfait"
 book: [722]
 sources:
+  - {title: "Lingolia · Proposition conditionnelle", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/proposition-conditionnelle/exercices"}
+  - {title: "Lingolia · Conditionnel", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/conditionnel/exercices"}
   - {title: "Tex's French Grammar — Conditional", url: "https://www.laits.utexas.edu/tex/gr/tac1.html"}
   - {title: "Le Point du FLE — Conditionnel", url: "https://www.lepointdufle.net/p/conditionnel.htm"}
 ---
@@ -91,4 +93,13 @@ explain: "Основа futur *courr-* (два *r*) + *-ais*: ***je courrais***. 
 ```
 
 ```exercise c12-si-imparfait-transform
+```
+
+```exercise c12-01-conditionnel-present-contrast
+```
+
+```exercise c12-01-conditionnel-present-recall
+```
+
+```exercise c12-01-conditionnel-present-editor
 ```

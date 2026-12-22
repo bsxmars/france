@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Si tu ___, écris."
+    options: ["pars","partiras"]
+    answer: 0
+    explain: "Реальное условие перед приказом вводит présent."
+  - q: "Si tu ___, tu rirais."
+    options: ["saurais","savais"]
+    answer: 1
+    explain: "В гипотезе о настоящем условие ставим в imparfait."
+  - q: "Si elle ___ vu, elle aurait crié."
+    options: ["aurait","avait"]
+    answer: 1
+    explain: "В нереальном прошлом условие требует plus-que-parfait."
+  - q: "Je me demande ___il viendra."
+    options: ["s'","si"]
+    answer: 0
+    explain: "В косвенном вопросе si допускает будущее и сокращается перед il и ils."
+  - q: "Même ___ tu viens, je reste."
+    options: ["si","que"]
+    answer: 0
+    explain: "Même si вводит уступку и сохраняет indicatif."

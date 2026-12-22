@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ lis-tu ? (что)"
+    options: ["Que","Qui"]
+    answer: 0
+    explain: "Que спрашивает о предмете и сокращается перед гласной."
+  - q: "Qu'est-ce ___ tu vois ?"
+    options: ["qui","que"]
+    answer: 1
+    explain: "Если подлежащее уже есть, прямое дополнение выражает que."
+  - q: "C'est le vélo ___ garçon."
+    options: ["de le","du"]
+    answer: 1
+    explain: "De и le сливаются в du."
+  - q: "La salle ___ professeurs est ici."
+    options: ["de les","des"]
+    answer: 1
+    explain: "De и les дают des."
+  - q: "Elle ___ dentiste."
+    options: ["est","es"]
+    answer: 0
+    explain: "Сравни профессию без артикля после il est и с артиклем после c'est."

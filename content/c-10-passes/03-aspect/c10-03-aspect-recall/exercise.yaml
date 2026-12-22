@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elle a ___ (savoir) le résultat à midi."
+    answers: ["su"]
+    explain: "В значении «узнать» возможен passé composé с причастием su."
+  - q: "Elle ___ (écrire, фон) quand il entra."
+    answers: ["écrivait"]
+    explain: "Для фона выбираем imparfait с окончанием -ait."
+  - q: "Soudain, elle ___ (crier, passé simple)."
+    answers: ["cria"]
+    explain: "Отдельное событие в книжном рассказе передаёт passé simple."
+  - q: "Il ___ (pleuvoir, passé composé) toute la nuit."
+    answers: ["a plu"]
+    explain: "Даже длительное событие может быть завершённым и стоять в passé composé."
+  - q: "Je ___ (savoir, imparfait) son nom."
+    answers: ["savais"]
+    explain: "Знание как состояние в прошлом выражает imparfait."

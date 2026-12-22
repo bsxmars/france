@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il est moins âgé ___ moi."
+    options: ["de","que"]
+    answer: 1
+    explain: "Второй член сравнения вводит que."
+  - q: "Plutôt ___ de fuir, il reste."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Альтернативу с инфинитивом можно ввести через plutôt que de."
+  - q: "Je préfère que tu ___ là."
+    options: ["es","sois"]
+    answer: 1
+    explain: "Предпочтение требует subjonctif."
+  - q: "C'est le mieux ___ je puisse faire."
+    options: ["qui","que"]
+    answer: 1
+    explain: "При подлежащем je или tu прямое дополнение выражается через que."
+  - q: "Il a autant ___ voix que toi."
+    options: ["de","que"]
+    answer: 0
+    explain: "Количество существительных сравниваем с помощью de."

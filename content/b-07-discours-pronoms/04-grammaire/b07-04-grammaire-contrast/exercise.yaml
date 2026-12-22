@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Donne-___ !"
+    options: ["moi-le","le-moi"]
+    answer: 1
+    explain: "В утвердительном приказе прямое дополнение идёт перед moi."
+  - q: "Ne ___ dis pas !"
+    options: ["me le","le me"]
+    answer: 0
+    explain: "В отрицательной команде me стоит первым."
+  - q: "Donne-___ deux !"
+    options: ["moi-en","m'en"]
+    answer: 1
+    explain: "Перед en местоимение moi сокращается до m'."
+  - q: "___-y !"
+    options: ["Vas","Va"]
+    answer: 0
+    explain: "Перед y в этих формах появляется s."
+  - q: "___-en !"
+    options: ["Parles","Parle"]
+    answer: 0
+    explain: "В утвердительной команде перед en восстанавливаем s."

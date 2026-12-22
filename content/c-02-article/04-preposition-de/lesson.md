@@ -2,6 +2,7 @@
 title: "Артикль и предлог de"
 book: [204]
 sources:
+  - {title: "Lingolia · Articles", url: "https://francais.lingolia.com/fr/grammaire/articles/exercices"}
   - {title: "Tex's French Grammar — Expressions of quantity", url: "https://www.laits.utexas.edu/tex/gr/det8.html"}
   - {title: "Tex's French Grammar — Partitive articles", url: "https://www.laits.utexas.edu/tex/gr/det5.html"}
   - {title: "Le Point du FLE — Les articles", url: "https://www.lepointdufle.net/p/articles.htm"}
@@ -113,4 +114,13 @@ explain: "Прилагательное перед существительным
 ```
 
 ```exercise c02-de-traduction
+```
+
+```exercise c02-04-preposition-de-contrast
+```
+
+```exercise c02-04-preposition-de-recall
+```
+
+```exercise c02-04-preposition-de-editor
 ```

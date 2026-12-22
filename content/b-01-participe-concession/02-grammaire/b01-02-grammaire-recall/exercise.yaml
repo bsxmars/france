@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elles ___ déjà dormi. (avoir, futur)"
+    answers: ["auront"]
+    explain: "С ils и elles будущее avoir заканчивается на -ont."
+  - q: "Il aura ___ (prendre) sa décision."
+    answers: ["pris"]
+    explain: "После будущего avoir нужна форма причастия."
+  - q: "Elle sera ___ (arriver) avant midi."
+    answers: ["arrivée"]
+    explain: "С être согласуем причастие в женском роде."
+  - q: "Dès que tu ___ lu, écris. (avoir, futur)"
+    answers: ["auras"]
+    explain: "В futur antérieur с tu берём auras."
+  - q: "Nous ___ partis avant toi. (être, futur)"
+    answers: ["serons"]
+    explain: "С nous будущее être заканчивается на -ons."

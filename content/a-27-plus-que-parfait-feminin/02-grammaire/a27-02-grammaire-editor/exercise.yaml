@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Cette acteuse joue bien."
+    answers: ["Cette actrice joue bien."]
+    explain: "В этой группе -teur меняется на -trice."
+  - q: "La réponse est bone."
+    answers: ["La réponse est bonne."]
+    explain: "Перед женским e в bonne удваиваем n."
+  - q: "La vendeure revient."
+    answers: ["La vendeuse revient."]
+    explain: "У этих названий профессий -eur переходит в -euse."
+  - q: "Cette fille est sportife."
+    answers: ["Cette fille est sportive."]
+    explain: "В женском роде -f переходит в -ve."
+  - q: "Cette fleur est blanc."
+    answers: ["Cette fleur est blanche."]
+    explain: "Особая женская форма blanc — blanche."

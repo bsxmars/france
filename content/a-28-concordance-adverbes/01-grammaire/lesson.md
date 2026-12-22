@@ -139,3 +139,12 @@ explain: "Основа будущего *finir-* + окончание imparfait 
 
 ```exercise a28-traduction
 ```
+
+```exercise a28-01-grammaire-contrast
+```
+
+```exercise a28-01-grammaire-recall
+```
+
+```exercise a28-01-grammaire-editor
+```

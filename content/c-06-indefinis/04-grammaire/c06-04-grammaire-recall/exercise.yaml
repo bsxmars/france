@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Elle est ___ émue. (совсем)"
+    answers: ["tout"]
+    explain: "Перед гласной и немым h наречие tout неизменно."
+  - q: "___ ont signé. (все, м.)"
+    answers: ["Tous"]
+    explain: "Самостоятельная форма мужского множественного — tous."
+  - q: "___ les rues. (все)"
+    answers: ["Toutes"]
+    explain: "Женское множественное при существительном — toutes."
+  - q: "Elles sont ___ petites. (совсем)"
+    answers: ["toutes"]
+    explain: "Перед женским прилагательным на согласную наречие tout согласуется."
+  - q: "___ va bien. (всё)"
+    answers: ["Tout"]
+    explain: "Нейтральное tout требует единственного числа."

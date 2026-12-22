@@ -3,6 +3,7 @@ title: "Глаголы III группы; lire и écrire"
 book: [1203, 1204]
 also: {book-grammar: [704, 1128, 1124]}
 sources:
+  - {title: "Lingolia · Présent", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-present/exercices"}
   - {title: "Tex's French Grammar — dire, lire, écrire", url: "https://www.laits.utexas.edu/tex/gr/virr11.html"}
   - {title: "Tex's French Grammar — -ir verbs (irregular) like partir", url: "https://www.laits.utexas.edu/tex/gr/vir3.html"}
   - {title: "Le Point du FLE — Le présent", url: "https://www.lepointdufle.net/p/present.htm"}
@@ -96,4 +97,13 @@ explain: "Полная основа *écrire* — **écriv-**: *nous écrivons*.
 ```
 
 ```exercise a12-traduction
+```
+
+```exercise a12-02-grammaire-contrast
+```
+
+```exercise a12-02-grammaire-recall
+```
+
+```exercise a12-02-grammaire-editor
 ```

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ parle ? (кто)"
+    options: ["Que","Qui"]
+    answer: 1
+    explain: "Qui как подлежащее требует третьего лица единственного числа."
+  - q: "Elle ___ le journal."
+    options: ["lit","lis"]
+    answer: 0
+    explain: "У lire в единственном числе окончания -s, -s, -t."
+  - q: "Je ___ le train."
+    options: ["prend","prends"]
+    answer: 1
+    explain: "Prendre с je и tu сохраняет s."
+  - q: "___ son vélo."
+    options: ["Paul regardent","Paul regarde"]
+    answer: 1
+    explain: "После имени одного человека ставим глагол в третьем лице единственного числа."
+  - q: "Elle ___ du vélo."
+    options: ["fait","fais"]
+    answer: 0
+    explain: "В третьем лице faire имеет форму fait."

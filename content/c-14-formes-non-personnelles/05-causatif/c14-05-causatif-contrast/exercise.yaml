@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je fais ___ le vélo."
+    options: ["réparé","réparer"]
+    answer: 1
+    explain: "Каузативное faire требует инфинитива."
+  - q: "Les robes que j'ai ___ refaire sont là."
+    options: ["fait","faites"]
+    answer: 0
+    explain: "Fait перед инфинитивом неизменно."
+  - q: "Elle s'est ___ couper les cheveux."
+    options: ["fait","faite"]
+    answer: 0
+    explain: "Даже в возвратной форме fait перед инфинитивом не согласуется."
+  - q: "Je les laisse ___."
+    options: ["choisissent","choisir"]
+    answer: 1
+    explain: "После laisser действие выражается инфинитивом."
+  - q: "Je ___ fais lire ce roman."
+    options: ["leurs","leur"]
+    answer: 1
+    explain: "При наличии прямого объекта исполнителя выражаем через lui или leur."

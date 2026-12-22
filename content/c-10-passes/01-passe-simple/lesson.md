@@ -2,6 +2,7 @@
 title: "Passé simple: формы, смысл, граница с passé composé"
 book: [711, 712]
 sources:
+  - {title: "Lingolia · Passé simple", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-passe-simple/exercices"}
   - {title: "Tex's French Grammar — Passé simple", url: "https://www.laits.utexas.edu/tex/gr/tap10.html"}
   - {title: "Le Point du FLE — Passé simple", url: "https://www.lepointdufle.net/p/passesimple.htm"}
 ---
@@ -94,4 +95,13 @@ explain: "Прямая речь — живой разговор, связанн�
 ```
 
 ```exercise c10-ps-pc-choice
+```
+
+```exercise c10-01-passe-simple-contrast
+```
+
+```exercise c10-01-passe-simple-recall
+```
+
+```exercise c10-01-passe-simple-editor
 ```

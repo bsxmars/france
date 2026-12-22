@@ -2,6 +2,7 @@
 title: "Прилагательные в роли наречий. Quel вопросительное и восклицательное"
 book: [306, 307, 308]
 sources:
+  - {title: "Lingolia · Pronoms et déterminants interrogatifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-interrogatifs/exercices"}
   - {title: "Tex's French Grammar — Interrogative and exclamative quel", url: "https://www.laits.utexas.edu/tex/gr/int4.html"}
   - {title: "Tex's French Grammar — Introduction to adjectives", url: "https://www.laits.utexas.edu/tex/gr/adj1.html"}
   - {title: "Le Point du FLE — Les adjectifs", url: "https://www.lepointdufle.net/p/adjectifs.htm"}
@@ -110,4 +111,13 @@ explain: "Уступительное *quel que soit*: *quel* согласует�
 ```
 
 ```exercise c03-quel-gap
+```
+
+```exercise c03-05-adverbes-quel-contrast
+```
+
+```exercise c03-05-adverbes-quel-recall
+```
+
+```exercise c03-05-adverbes-quel-editor
 ```

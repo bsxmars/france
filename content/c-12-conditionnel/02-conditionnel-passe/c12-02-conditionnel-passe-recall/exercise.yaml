@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Vous auriez ___ partir. (devoir)"
+    answers: ["dû"]
+    explain: "После avoir здесь нужны неизменные причастия pu, dû и voulu."
+  - q: "Il ___ voulu agir. (avoir, conditionnel passé II)"
+    answers: ["eût"]
+    explain: "Книжное il eût agi соответствует il aurait agi."
+  - q: "Tu ___ pu prévenir. (avoir, conditionnel)"
+    answers: ["aurais"]
+    explain: "Для je и tu вспомогательный avoir даёт aurais."
+  - q: "Ils seraient ___ (rester) ici."
+    answers: ["restés"]
+    explain: "Причастие с être получает род и число подлежащего."
+  - q: "Elle ___ venue. (être, conditionnel passé II)"
+    answers: ["fût"]
+    explain: "Во второй форме у fût есть акцент, а причастие согласуется."

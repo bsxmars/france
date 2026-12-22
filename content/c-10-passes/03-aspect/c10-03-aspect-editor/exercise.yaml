@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Il a plut sans arrêt."
+    answers: ["Il a plu sans arrêt."]
+    explain: "Даже длительное событие может быть завершённым и стоять в passé composé."
+  - q: "Il dormais quand on appela."
+    answers: ["Il dormait quand on appela."]
+    explain: "Для фона выбираем imparfait с окончанием -ait."
+  - q: "Il a sut la vérité hier."
+    answers: ["Il a su la vérité hier."]
+    explain: "В значении «узнать» возможен passé composé с причастием su."
+  - q: "Il tombât alors à genoux."
+    answers: ["Il tomba alors à genoux."]
+    explain: "Отдельное событие в книжном рассказе передаёт passé simple."
+  - q: "Je savait tout cela."
+    answers: ["Je savais tout cela."]
+    explain: "Знание как состояние в прошлом выражает imparfait."

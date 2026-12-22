@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "C'est Léa ___ répond."
+    options: ["qui","que"]
+    answer: 0
+    explain: "Выделенное подлежащее присоединяем через qui."
+  - q: "C'est Luc ___ tu vois."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Для прямого дополнения ставим que."
+  - q: "C'est moi qui ___ appelé."
+    options: ["a","ai"]
+    answer: 1
+    explain: "Лицо глагола определяется словом перед qui."
+  - q: "Ce ___ compte, c'est toi."
+    options: ["que","qui"]
+    answer: 1
+    explain: "Ce qui служит подлежащим."
+  - q: "Si je reste, c'est ___ tu insistes."
+    options: ["parce que","parce qui"]
+    answer: 0
+    explain: "Причину вводит c'est parce que с элизией перед гласной."

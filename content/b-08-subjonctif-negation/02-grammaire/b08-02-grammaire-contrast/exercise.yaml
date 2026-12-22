@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Je pense qu'il ___ prêt. (факт)"
+    options: ["es","est"]
+    answer: 1
+    explain: "Уверенное мнение обычно выражаем через indicatif."
+  - q: "Je ne crois pas qu'il ___ là."
+    options: ["soit","sois"]
+    answer: 0
+    explain: "Сомнение допускает subjonctif, форма il — soit."
+  - q: "Crois-tu qu'il ___ raison ?"
+    options: ["ait","aies"]
+    answer: 0
+    explain: "У avoir в третьем лице subjonctif пишем ait."
+  - q: "Je trouve que tu ___ raison."
+    options: ["a","as"]
+    answer: 1
+    explain: "После утвердительного мнения у tu форма as."
+  - q: "Je doute qu'ils ___."
+    options: ["vienne","viennent"]
+    answer: 1
+    explain: "В subjonctif глагол согласуется с подлежащим придаточного."

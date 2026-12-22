@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Le lac près de lequel je vis est grand."
+    answers: ["Le lac près duquel je vis est grand."]
+    explain: "Мужской род даёт lequel, после de — duquel."
+  - q: "La revue auquel je suis abonné paraît lundi."
+    answers: ["La revue à laquelle je suis abonné paraît lundi."]
+    explain: "В женском роде единственного числа à и laquelle пишутся отдельно."
+  - q: "La rue ou je dors est calme."
+    answers: ["La rue où je dors est calme."]
+    explain: "В относительном où обязателен акцент."
+  - q: "Les tests auxquelles il participe sont longs."
+    answers: ["Les tests auxquels il participe sont longs."]
+    explain: "Форма auxquels или auxquelles зависит от рода."
+  - q: "Le pays que je rêve est loin."
+    answers: ["Le pays dont je rêve est loin."]
+    explain: "Dont заменяет дополнение с de."

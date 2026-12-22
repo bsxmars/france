@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "La ___ photo."
+    options: ["mêmes","même"]
+    answer: 1
+    explain: "Même перед существительным согласуется в числе."
+  - q: "___ les enfants savent. (даже)"
+    options: ["Même","Mêmes"]
+    answer: 0
+    explain: "Наречие même неизменно."
+  - q: "Un ___ arbre."
+    options: ["bel","beau"]
+    answer: 0
+    explain: "Перед гласной и немым h форма beau меняется на bel."
+  - q: "Je ___ bientôt."
+    options: ["pars","part"]
+    answer: 0
+    explain: "С je и tu у partir пишем pars."
+  - q: "Nous ___ ce soir."
+    options: ["sortons","sortissons"]
+    answer: 0
+    explain: "У sortir и partir нет вставки -iss-."

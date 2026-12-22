@@ -2,6 +2,7 @@
 title: "Subjonctif после союзов: время, цель, отрицаемая причина, условие, следствие"
 book: [730]
 sources:
+  - {title: "Lingolia · Subjonctif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/subjonctif/exercices"}
   - {title: "Tex's French Grammar — Conjunctions that take the subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas5.html"}
   - {title: "Tex's French Grammar — Ways to avoid the subjunctive", url: "https://www.laits.utexas.edu/tex/gr/tas8.html"}
   - {title: "Le Point du FLE — Relations logiques", url: "https://www.lepointdufle.net/p/relationslogiques.htm"}
@@ -104,4 +105,13 @@ explain: "*Après que* + indicatif. Главное предложение в pas
 ```
 
 ```exercise c13-conjonctions-error
+```
+
+```exercise c13-04-grammaire-contrast
+```
+
+```exercise c13-04-grammaire-recall
+```
+
+```exercise c13-04-grammaire-editor
 ```

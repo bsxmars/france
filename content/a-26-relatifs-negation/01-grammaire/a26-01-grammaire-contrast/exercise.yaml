@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Le chien ___ aboie est noir."
+    options: ["que","qui"]
+    answer: 1
+    explain: "Относительное подлежащее — qui."
+  - q: "Le bus ___ tu prends arrive."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Прямое дополнение выражает que."
+  - q: "La robe ___elle porte est bleue."
+    options: ["qu'","que"]
+    answer: 0
+    explain: "Перед гласной que сокращаем."
+  - q: "Tu ___ ça ?"
+    options: ["permet","permets"]
+    answer: 1
+    explain: "У permettre с je и tu пишем -ts."
+  - q: "Ils ___ trop."
+    options: ["promètent","promettent"]
+    answer: 1
+    explain: "Во множественном числе сохраняем двойное t."

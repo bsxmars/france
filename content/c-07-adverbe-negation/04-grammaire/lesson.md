@@ -87,3 +87,12 @@ explain: "Сравнение неравенства при утвердител�
 
 ```exercise c07-registre-gap
 ```
+
+```exercise c07-04-grammaire-contrast
+```
+
+```exercise c07-04-grammaire-recall
+```
+
+```exercise c07-04-grammaire-editor
+```

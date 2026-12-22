@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Les élèves ___ ici réussissent."
+    options: ["travaillant","travaillants"]
+    answer: 0
+    explain: "Причастие с дополнением или обстоятельством неизменно."
+  - q: "Des tâches ___."
+    options: ["fatigantes","fatiguantes"]
+    answer: 0
+    explain: "В прилагательном fatigant нет u, окончание зависит от рода и числа."
+  - q: "Des arguments ___."
+    options: ["convainquants","convaincants"]
+    answer: 1
+    explain: "В прилагательном convaincant пишем c."
+  - q: "___ terminé, ils sortent."
+    options: ["Ayant","Ayants"]
+    answer: 0
+    explain: "В сложном причастии ayant неизменно."
+  - q: "Étant ___, elles téléphonent."
+    options: ["arrivé","arrivées"]
+    answer: 1
+    explain: "С étant согласуем второе причастие с субъектом."

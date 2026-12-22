@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Nous ___ vite. (finir)"
+    answers: ["finissons"]
+    explain: "В формах множественного числа finir появляется -iss-."
+  - q: "Le ___ mois. (9-й)"
+    answers: ["neuvième"]
+    explain: "В cinquième добавляем u после q, в neuvième меняем f на v."
+  - q: "Je ___ lire. (savoir)"
+    answers: ["sais"]
+    explain: "У savoir с je и tu пишем sais."
+  - q: "Le ___ étage. (первый)"
+    answers: ["premier"]
+    explain: "Premier меняется по родам."
+  - q: "Une boîte ___ thé. (содержимое)"
+    answers: ["de"]
+    explain: "Единица количества требует de."

@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Voici ___ banc. (неопред.)"
+    answers: ["un"]
+    explain: "Мужской род требует un."
+  - q: "Voici ___ plage. (неопред.)"
+    answers: ["une"]
+    explain: "Для женского рода нужен une."
+  - q: "Il ___ une erreur. (имеется, два слова)"
+    answers: ["y a"]
+    explain: "В безличной конструкции y предшествует a."
+  - q: "Il y ___ un lac. (avoir)"
+    answers: ["a"]
+    explain: "Il y a не меняется по числам."
+  - q: "Il y a ___ fleurs. (неопред.)"
+    answers: ["des"]
+    explain: "Множественное число неопределённого артикля — des."

@@ -2,6 +2,7 @@
 title: "Множественное число составных существительных и заимствований"
 book: [101, 103]
 sources:
+  - {title: "Lingolia · Pluriel", url: "https://francais.lingolia.com/fr/grammaire/noms/pluriel/exercices"}
   - {title: "Tex's French Grammar — Number: singular, plural", url: "https://www.laits.utexas.edu/tex/gr/no2.html"}
   - {title: "Tex's French Grammar — Introduction to nouns", url: "https://www.laits.utexas.edu/tex/gr/no1.html"}
   - {title: "Le Point du FLE — Les noms", url: "https://www.lepointdufle.net/p/noms.htm"}
@@ -93,4 +94,13 @@ explain: "Глагол *gratter* не изменяется никогда. По 
 ```
 
 ```exercise c01-pluriel-traduction
+```
+
+```exercise c01-04-composes-contrast
+```
+
+```exercise c01-04-composes-recall
+```
+
+```exercise c01-04-composes-editor
 ```

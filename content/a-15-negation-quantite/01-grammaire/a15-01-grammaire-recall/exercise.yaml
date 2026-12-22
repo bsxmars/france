@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Trop ___ sucre ! (количество)"
+    answers: ["de"]
+    explain: "Количество перед неопределённым веществом или группой требует de."
+  - q: "Tu ___ peur ? (avoir)"
+    answers: ["as"]
+    explain: "С tu глагол avoir пишется as."
+  - q: "___ dépend. (это, полная форма на C)"
+    answers: ["Cela"]
+    explain: "Нейтральное cela требует единственного числа."
+  - q: "Combien ___ places reste-t-il ?"
+    answers: ["de"]
+    explain: "Перед названием считаемых предметов употребляем combien de."
+  - q: "Il n'a pas ___ carnet. (не имеет ни одного)"
+    answers: ["de"]
+    explain: "После полного отрицания неопределённый артикль заменяется на de."

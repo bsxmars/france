@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Lise est français."
+    answers: ["Lise est française."]
+    explain: "Прилагательное национальности согласуется с подлежащим."
+  - q: "C'est une serveur."
+    answers: ["C'est un serveur."]
+    explain: "После c'est перед названием профессии нужен артикль."
+  - q: "Tu est canadien."
+    answers: ["Tu es canadien."]
+    explain: "В единственном числе être меняет основу и окончание."
+  - q: "C'est un chanteuse."
+    answers: ["C'est une chanteuse."]
+    explain: "В женском роде ставим une."
+  - q: "Elle habites à Dijon."
+    answers: ["Elle habite à Dijon."]
+    explain: "У habiter с il или elle окончание -e, с tu — -es."

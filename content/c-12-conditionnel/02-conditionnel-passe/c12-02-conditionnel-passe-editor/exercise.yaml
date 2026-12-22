@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "S'il avait su, il aurais agi."
+    answers: ["S'il avait su, il aurait agi."]
+    explain: "Книжное il eût agi соответствует il aurait agi."
+  - q: "Elle fût resté volontiers."
+    answers: ["Elle fût restée volontiers."]
+    explain: "Во второй форме у fût есть акцент, а причастие согласуется."
+  - q: "Elle serait sorti seule."
+    answers: ["Elle serait sortie seule."]
+    explain: "Причастие с être получает род и число подлежащего."
+  - q: "Ils auraient voulus rester."
+    answers: ["Ils auraient voulu rester."]
+    explain: "После avoir здесь нужны неизменные причастия pu, dû и voulu."
+  - q: "J'aurait dû venir."
+    answers: ["J'aurais dû venir."]
+    explain: "Для je и tu вспомогательный avoir даёт aurais."

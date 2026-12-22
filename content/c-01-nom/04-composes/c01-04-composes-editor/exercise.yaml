@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ces timbres-postes sont rares."
+    answers: ["Ces timbres-poste sont rares."]
+    explain: "Poste здесь уточняет назначение и остаётся неизменным."
+  - q: "Nos weeks-ends sont courts."
+    answers: ["Nos week-ends sont courts.","Nos weekends sont courts."]
+    explain: "В заимствовании week-end множественное число отмечаем в конце."
+  - q: "Les chou-fleurs cuisent."
+    answers: ["Les choux-fleurs cuisent."]
+    explain: "В этих сложных словах обе части получают показатель множественного числа."
+  - q: "Les chefs-d'œuvres voyagent."
+    answers: ["Les chefs-d'œuvre voyagent."]
+    explain: "В сочетании с предлогом меняется главное слово."
+  - q: "Les grattes-ciels dominent la baie."
+    answers: ["Les gratte-ciel dominent la baie.","Les gratte-ciels dominent la baie."]
+    explain: "Глагольная часть неизменна. Новая орфография допускает s у ciel во множественном числе."

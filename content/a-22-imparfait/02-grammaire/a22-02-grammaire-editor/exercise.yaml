@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Tu peut essayer."
+    answers: ["Tu peux essayer."]
+    explain: "С je и tu пишем peux."
+  - q: "Luc veux lire."
+    answers: ["Luc veut lire."]
+    explain: "Третье лицо единственного числа — veut."
+  - q: "Je ce sais déjà."
+    answers: ["Je le sais déjà."]
+    explain: "Нейтральное le заменяет целое сообщение."
+  - q: "Pourquois pleures-tu ?"
+    answers: ["Pourquoi pleures-tu ?"]
+    explain: "О причине спрашиваем через pourquoi."
+  - q: "Je viens parce que il insiste."
+    answers: ["Je viens parce qu'il insiste."]
+    explain: "Перед гласной que в parce que сокращается."

@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Quel chance !"
+    answers: ["Quelle chance !"]
+    explain: "Перед женским единственным нужно quelle."
+  - q: "Les roses sentent bonnes."
+    answers: ["Les roses sentent bon."]
+    explain: "В sentir bon слово bon неизменно."
+  - q: "Quels nouvelles !"
+    answers: ["Quelles nouvelles !"]
+    explain: "Во множественном числе различаем quels и quelles."
+  - q: "Elles crient fortes."
+    answers: ["Elles crient fort."]
+    explain: "Наречное fort не согласуется."
+  - q: "Les places coûtent chers."
+    answers: ["Les places coûtent cher."]
+    explain: "После coûter слово cher характеризует действие."

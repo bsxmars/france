@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il refuse ___ (gentil)."
+    answers: ["gentiment"]
+    explain: "Особая форма от gentil теряет l."
+  - q: "Elle répond ___ (prudent)."
+    answers: ["prudemment"]
+    explain: "От prudent образуем prudemment через -emment."
+  - q: "C'est ___ utile. (vrai)"
+    answers: ["vraiment"]
+    explain: "После гласной в vrai сразу добавляем -ment."
+  - q: "Ils parlent ___ (bruyant)."
+    answers: ["bruyamment"]
+    explain: "Bruyant даёт bruyamment с a и двойным m."
+  - q: "Il lit ___ (courant)."
+    answers: ["couramment"]
+    explain: "У courant меняем -ant на -amment."

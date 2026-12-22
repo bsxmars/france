@@ -2,6 +2,8 @@
 title: "Степени сравнения и место наречия"
 book: [503]
 sources:
+  - {title: "Lingolia · Degrés de comparaison des adverbes", url: "https://francais.lingolia.com/fr/grammaire/les-adverbes/degres-de-comparaison-des-adverbes/exercices"}
+  - {title: "Lingolia · Place des adverbes", url: "https://francais.lingolia.com/fr/grammaire/les-adverbes/la-place-des-adverbes/exercices"}
   - {title: "Tex's French Grammar — Comparative and superlative of adverbs", url: "https://www.laits.utexas.edu/tex/gr/adv4.html"}
   - {title: "Tex's French Grammar — Placement of adverbs with the passé composé", url: "https://www.laits.utexas.edu/tex/gr/adv3.html"}
   - {title: "Le Point du FLE — Comparaison", url: "https://www.lepointdufle.net/p/comparaison.htm"}
@@ -84,4 +86,13 @@ explain: "*Le plus* + наречие + неизменяемое **possible**."
 ```
 
 ```exercise c07-place-order
+```
+
+```exercise c07-02-grammaire-contrast
+```
+
+```exercise c07-02-grammaire-recall
+```
+
+```exercise c07-02-grammaire-editor
 ```

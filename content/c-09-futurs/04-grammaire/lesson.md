@@ -2,6 +2,7 @@
 title: "Futur antérieur и futur antérieur dans le passé"
 book: [709, 710]
 sources:
+  - {title: "Lingolia · Futur antérieur", url: "https://francais.lingolia.com/fr/grammaire/les-temps/le-futur-anterieur/exercices"}
   - {title: "Tex's French Grammar — Futur antérieur", url: "https://www.laits.utexas.edu/tex/gr/taf5.html"}
   - {title: "Le Point du FLE — Futur", url: "https://www.lepointdufle.net/p/futur.htm"}
 ---
@@ -103,4 +104,13 @@ explain: "Главный глагол в прошедшем → **futur antérie
 ```
 
 ```exercise c09-anterieur-choice
+```
+
+```exercise c09-04-grammaire-contrast
+```
+
+```exercise c09-04-grammaire-recall
+```
+
+```exercise c09-04-grammaire-editor
 ```

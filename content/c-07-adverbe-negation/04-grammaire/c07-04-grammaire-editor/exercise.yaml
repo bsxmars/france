@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle ne sort guères."
+    answers: ["Elle ne sort guère."]
+    explain: "Guère означает «почти не» и не получает s."
+  - q: "Je crains qu'elle ne vient."
+    answers: ["Je crains qu'elle ne vienne."]
+    explain: "После craindre возможен ne explétif с subjonctif."
+  - q: "Je ne sais pointe lire."
+    answers: ["Je ne sais point lire."]
+    explain: "Книжное point заменяет pas и не меняется."
+  - q: "Avant que il ne pleuve, rentrons."
+    answers: ["Avant qu'il ne pleuve, rentrons."]
+    explain: "Перед il и elle союз que сокращается даже при факультативном ne."
+  - q: "Il n'ose vient."
+    answers: ["Il n'ose venir."]
+    explain: "Oser допускает книжное ne без pas перед инфинитивом."

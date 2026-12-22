@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elles envoyeront un colis."
+    answers: ["Elles enverront un colis."]
+    explain: "У envoyer в будущем основа enverr-."
+  - q: "Tu receveras une lettre."
+    answers: ["Tu recevras une lettre."]
+    explain: "У recevoir основа будущего — recevr-."
+  - q: "Elle poura essayer."
+    answers: ["Elle pourra essayer."]
+    explain: "Будущая основа pouvoir — pourr-."
+  - q: "Je verai cela ce soir."
+    answers: ["Je verrai cela ce soir."]
+    explain: "В основе verr- пишем двойное r."
+  - q: "On va fermé."
+    answers: ["On va fermer."]
+    explain: "После aller в futur proche нужен инфинитив."

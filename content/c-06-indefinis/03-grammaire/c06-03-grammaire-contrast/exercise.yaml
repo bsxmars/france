@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Les ___ mots reviennent."
+    options: ["même","mêmes"]
+    answer: 1
+    explain: "Прилагательное même меняется по числу."
+  - q: "___ les juges rient."
+    options: ["Même","Mêmes"]
+    answer: 0
+    explain: "В значении «даже» même неизменно."
+  - q: "Eux-___ hésitent."
+    options: ["mêmes","même"]
+    answer: 0
+    explain: "При множественном местоимении пишем mêmes."
+  - q: "Elle-___ refuse."
+    options: ["mêmes","même"]
+    answer: 1
+    explain: "При единственном лице нет s."
+  - q: "Ce sont les ___."
+    options: ["mêmes","même"]
+    answer: 0
+    explain: "В самостоятельном употреблении форму определяет артикль."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Un kilo ___ poires."
+    options: ["de","du"]
+    answer: 0
+    explain: "Единица количества требует de."
+  - q: "La ___ page."
+    options: ["première","premier"]
+    answer: 0
+    explain: "Premier меняется по родам."
+  - q: "Le ___ jour."
+    options: ["cinquième","cinquiéme"]
+    answer: 0
+    explain: "В cinquième добавляем u после q, в neuvième меняем f на v."
+  - q: "Ils ___ tard."
+    options: ["finent","finissent"]
+    answer: 1
+    explain: "В формах множественного числа finir появляется -iss-."
+  - q: "Tu ___ nager ?"
+    options: ["sais","sait"]
+    answer: 0
+    explain: "У savoir с je и tu пишем sais."

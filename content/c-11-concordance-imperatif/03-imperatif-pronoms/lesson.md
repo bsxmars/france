@@ -2,6 +2,8 @@
 title: "Императив и местоимения"
 book: [721]
 sources:
+  - {title: "Lingolia · Impératif", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/imperatif/exercices"}
+  - {title: "Lingolia · Pronoms personnels", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels/exercices"}
   - {title: "Tex's French Grammar — Order of object pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro9.html"}
   - {title: "Tex's French Grammar — Imperative mood", url: "https://www.laits.utexas.edu/tex/gr/tai1.html"}
 ---
@@ -104,4 +106,13 @@ explain: "*Les* — дополнение к *chercher*, поэтому стои�
 ```
 
 ```exercise c11-pronoms-error
+```
+
+```exercise c11-03-imperatif-pronoms-contrast
+```
+
+```exercise c11-03-imperatif-pronoms-recall
+```
+
+```exercise c11-03-imperatif-pronoms-editor
 ```

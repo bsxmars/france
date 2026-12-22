@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "La champione sourit."
+    answers: ["La championne sourit."]
+    explain: "Конечное n удваивается перед e."
+  - q: "Cette pianisteuse joue ce soir."
+    answers: ["Cette pianiste joue ce soir."]
+    explain: "У существительных на -iste пол выражается определителем."
+  - q: "L'héritier est venue."
+    answers: ["L'héritière est venue."]
+    explain: "В женском роде -ier переходит в -ière."
+  - q: "Cette fondateuse innove."
+    answers: ["Cette fondatrice innove."]
+    explain: "В этой группе -teur переходит в -trice."
+  - q: "Cette veufe témoigne."
+    answers: ["Cette veuve témoigne."]
+    explain: "Конечное f меняется на v перед женским e."

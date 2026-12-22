@@ -2,6 +2,7 @@
 title: "Même: прилагательное, местоимение, наречие"
 book: [413]
 sources:
+  - {title: "Lingolia · Pronoms et déterminants indéfinis", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-indefinis/exercices"}
   - {title: "Tex's French Grammar — Indefinite determiners", url: "https://www.laits.utexas.edu/tex/gr/det10.html"}
   - {title: "Tex's French Grammar — Indefinite pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro10.html"}
 ---
@@ -105,4 +106,13 @@ explain: "Прилагательное перед существительным
 ```
 
 ```exercise c06-meme-choice
+```
+
+```exercise c06-03-grammaire-contrast
+```
+
+```exercise c06-03-grammaire-recall
+```
+
+```exercise c06-03-grammaire-editor
 ```

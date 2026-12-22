@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Nos avis sont les même."
+    answers: ["Nos avis sont les mêmes."]
+    explain: "В самостоятельном употреблении форму определяет артикль."
+  - q: "J'ai vérifié moi-mêmes."
+    answers: ["J'ai vérifié moi-même."]
+    explain: "При единственном лице нет s."
+  - q: "Ces même motifs reviennent."
+    answers: ["Ces mêmes motifs reviennent."]
+    explain: "Прилагательное même меняется по числу."
+  - q: "Ils ont agi eux-même."
+    answers: ["Ils ont agi eux-mêmes."]
+    explain: "При множественном местоимении пишем mêmes."
+  - q: "Mêmes les murs tremblent."
+    answers: ["Même les murs tremblent."]
+    explain: "В значении «даже» même неизменно."

@@ -2,6 +2,9 @@
 title: "Притяжательные и вопросительные местоимения: le mien, qu'est-ce qui, lequel"
 book: [410, 411]
 sources:
+  - {title: "Lingolia · Pronoms et déterminants interrogatifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-interrogatifs/exercices"}
+  - {title: "Lingolia · Pronoms et déterminants possessifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms/exercices"}
+  - {title: "Lingolia · Pronoms et déterminants", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/exercices"}
   - {title: "Tex's French Grammar — Possessive pronouns", url: "https://www.laits.utexas.edu/tex/gr/pro12.html"}
   - {title: "Tex's French Grammar — Interrogative pronouns", url: "https://www.laits.utexas.edu/tex/gr/int5.html"}
   - {title: "Tex's French Grammar — Interrogative pronoun lequel", url: "https://www.laits.utexas.edu/tex/gr/int6.html"}
@@ -127,4 +130,13 @@ explain: "Выбор из известных вариантов без суще�
 ```
 
 ```exercise c05-interrogatifs-choice
+```
+
+```exercise c05-04-grammaire-contrast
+```
+
+```exercise c05-04-grammaire-recall
+```
+
+```exercise c05-04-grammaire-editor
 ```

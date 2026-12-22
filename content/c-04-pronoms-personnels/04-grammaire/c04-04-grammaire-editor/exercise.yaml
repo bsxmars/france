@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "On ny arrive plus."
+    answers: ["On n'y arrive plus."]
+    explain: "Y в arriver à faire отсылает к задаче."
+  - q: "Il avait y foule."
+    answers: ["Il y avait foule."]
+    explain: "Y входит в безличное il y a во всех временах."
+  - q: "Il ne y consent pas."
+    answers: ["Il n'y consent pas."]
+    explain: "Y заменяет à с предметом или идеей."
+  - q: "On ne y va plus."
+    answers: ["On n'y va plus."]
+    explain: "Y заменяет место назначения или нахождения."
+  - q: "Je le réponds demain."
+    answers: ["Je lui réponds demain."]
+    explain: "Для адресата-человека выбираем lui."

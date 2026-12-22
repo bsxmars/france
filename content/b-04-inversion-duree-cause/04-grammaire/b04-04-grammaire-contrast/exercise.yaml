@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Il a plu, si bien ___ tout glisse."
+    options: ["que","qui"]
+    answer: 0
+    explain: "Следствие вводит si bien que."
+  - q: "Elle est ___ lasse qu'elle dort."
+    options: ["si","tant"]
+    answer: 0
+    explain: "Si усиливает признак перед que."
+  - q: "Il y a tellement ___ bruit que je pars."
+    options: ["à","de"]
+    answer: 1
+    explain: "Перед существительным после tant и tellement нужен de."
+  - q: "C'est ___ je reste."
+    options: ["pourquoi","pourquois"]
+    answer: 0
+    explain: "C'est pourquoi вводит следствие."
+  - q: "Il court, ___ il transpire."
+    options: ["donc","dont"]
+    answer: 0
+    explain: "Союз donc отличается от относительного dont."

@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "À Paris ? J'___ vais."
+    options: ["y","en"]
+    answer: 0
+    explain: "Место с à заменяем на y."
+  - q: "De Lyon ? J'___ viens."
+    options: ["en","y"]
+    answer: 0
+    explain: "Группа с de заменяется на en."
+  - q: "___ pars-tu ?"
+    options: ["Quand","Quant"]
+    answer: 0
+    explain: "Вопрос о времени пишется quand."
+  - q: "___ ça va ?"
+    options: ["Combien","Comment"]
+    answer: 1
+    explain: "О способе или состоянии спрашиваем через comment."
+  - q: "Nous ___ du ski."
+    options: ["faissons","faisons"]
+    answer: 1
+    explain: "У faire различаем формы faisons и font."

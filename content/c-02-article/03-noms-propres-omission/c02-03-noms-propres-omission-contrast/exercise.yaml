@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "___ Seine traverse Paris."
+    options: ["La","Le"]
+    answer: 0
+    explain: "Эти названия рек женского рода употребляются с артиклем."
+  - q: "Elle vient ___ Canada."
+    options: ["de le","du"]
+    answer: 1
+    explain: "Происхождение из страны мужского рода на согласную выражает du."
+  - q: "Il vit ___ Pays-Bas."
+    options: ["aux","à les"]
+    answer: 0
+    explain: "Со странами во множественном числе à и les дают aux."
+  - q: "Elle voyage ___ Belgique."
+    options: ["à la","en"]
+    answer: 1
+    explain: "С женским названием страны и перед гласной обычно нужен en."
+  - q: "Ils vont ___ Havre."
+    options: ["à Le","au"]
+    answer: 1
+    explain: "Артикль Le в названии города сливается с à и de."

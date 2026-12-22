@@ -2,6 +2,7 @@
 title: "Собственно местоимённые глаголы и местоимённый пассив"
 book: [703]
 sources:
+  - {title: "Lingolia · Verbes pronominaux", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/verbes-pronominaux/exercices"}
   - {title: "Tex's French Grammar — Pronominal verbs", url: "https://www.laits.utexas.edu/tex/gr/vpr1.html"}
   - {title: "Le Point du FLE — Passif, actif", url: "https://www.lepointdufle.net/p/passif.htm"}
 ---
@@ -107,4 +108,13 @@ explain: "Норма, без агента → местоимённый пасс�
 ```
 
 ```exercise c08-pronominaux-choice
+```
+
+```exercise c08-04-grammaire-contrast
+```
+
+```exercise c08-04-grammaire-recall
+```
+
+```exercise c08-04-grammaire-editor
 ```

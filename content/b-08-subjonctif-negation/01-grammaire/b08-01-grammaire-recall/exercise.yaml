@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Une salle qui ___ libre. (être, subjonctif)"
+    answers: ["soit"]
+    explain: "Для желаемого свойства используем soit."
+  - q: "Je vois un gars qui ___ du ski. (faire, présent indicatif)"
+    answers: ["fait"]
+    explain: "Когда известен конкретный объект, уместен indicatif."
+  - q: "Il me faut un guide qui ___ lire. (savoir, subjonctif)"
+    answers: ["sache"]
+    explain: "Неопределённый искомый объект допускает subjonctif от savoir."
+  - q: "Des gens qui ___ du courage. (avoir, subjonctif)"
+    answers: ["aient"]
+    explain: "Множественный антецедент требует aient."
+  - q: "Un expert qui ___ venir. (pouvoir, subjonctif)"
+    answers: ["puisse"]
+    explain: "У pouvoir в subjonctif основа puiss-."

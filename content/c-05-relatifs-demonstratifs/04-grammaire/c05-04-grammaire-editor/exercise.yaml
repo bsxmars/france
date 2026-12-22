@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Lequel de ces robes préfères-tu ?"
+    answers: ["Laquelle de ces robes préfères-tu ?"]
+    explain: "Вопросительное местоимение согласуется с подразумеваемым предметом."
+  - q: "Qu'est-ce que bloque tout ?"
+    answers: ["Qu'est-ce qui bloque tout ?"]
+    explain: "Вопрос к подлежащему требует qui."
+  - q: "Ce manteau est la mienne."
+    answers: ["Ce manteau est le mien."]
+    explain: "Притяжательное местоимение согласуется с заменяемым предметом."
+  - q: "Ces billets sont les leur."
+    answers: ["Ces billets sont les leurs."]
+    explain: "Самостоятельная форма les leurs получает s."
+  - q: "Cette veste est le tien."
+    answers: ["Cette veste est la tienne."]
+    explain: "Для женского рода второго лица нужна la tienne."

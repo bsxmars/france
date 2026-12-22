@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Tu ___ bien."
+    options: ["chante","chantes"]
+    answer: 1
+    explain: "У глаголов на -er с tu пишем -es."
+  - q: "Elle ___ vite."
+    options: ["parles","parle"]
+    answer: 1
+    explain: "В третьем лице единственного числа окончание -e."
+  - q: "___ la mer !"
+    options: ["Regardes","Regarde"]
+    answer: 1
+    explain: "В команде на ты у глагола на -er убираем s."
+  - q: "Les ___ de Marc arrivent."
+    options: ["amis","ami"]
+    answer: 0
+    explain: "Обычный показатель множественного числа — s."
+  - q: "Ils ___ ici."
+    options: ["danse","dansent"]
+    answer: 1
+    explain: "С ils и elles окончание -ent обычно не слышно."

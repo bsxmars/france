@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ils aurons tout vendu."
+    answers: ["Ils auront tout vendu."]
+    explain: "С ils и elles будущее avoir заканчивается на -ont."
+  - q: "Quand tu aura payé, pars."
+    answers: ["Quand tu auras payé, pars."]
+    explain: "В futur antérieur с tu берём auras."
+  - q: "Tu auras écris la fin."
+    answers: ["Tu auras écrit la fin."]
+    explain: "После будущего avoir нужна форма причастия."
+  - q: "Léa sera rentré avant nous."
+    answers: ["Léa sera rentrée avant nous."]
+    explain: "С être согласуем причастие в женском роде."
+  - q: "Nous seront arrivés avant eux."
+    answers: ["Nous serons arrivés avant eux."]
+    explain: "С nous будущее être заканчивается на -ons."

@@ -3,6 +3,9 @@ title: "Мой, этот; глагол être; c'est"
 book: [201, 202, 203]
 also: {book-grammar: [1104]}
 sources:
+  - {title: "Lingolia · Avoir/Être", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/avoir-etre/exercices"}
+  - {title: "Lingolia · Pronoms et déterminants démonstratifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms-demonstratifs/exercices"}
+  - {title: "Lingolia · Pronoms et déterminants possessifs", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/determinants-et-pronoms/exercices"}
   - {title: "Tex's French Grammar — Possessive determiners", url: "https://www.laits.utexas.edu/tex/gr/det6.html"}
   - {title: "Tex's French Grammar — Demonstrative determiners", url: "https://www.laits.utexas.edu/tex/gr/det7.html"}
   - {title: "Tex's French Grammar — être", url: "https://www.laits.utexas.edu/tex/gr/virr1.html"}
@@ -105,4 +108,13 @@ explain: "*école* — женского рода → **cette** (форма *cet*
 ```
 
 ```exercise a02-traduction
+```
+
+```exercise a02-01-grammaire-contrast
+```
+
+```exercise a02-01-grammaire-recall
+```
+
+```exercise a02-01-grammaire-editor
 ```

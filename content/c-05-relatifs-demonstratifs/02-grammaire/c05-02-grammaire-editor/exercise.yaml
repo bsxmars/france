@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Les murs près de lesquels il peint sont gris."
+    answers: ["Les murs près desquels il peint sont gris."]
+    explain: "De и lesquels дают desquels."
+  - q: "La cause pour lequel il lutte est juste."
+    answers: ["La cause pour laquelle il lutte est juste."]
+    explain: "Форма laquelle согласуется с женским существительным."
+  - q: "Le projet à lequel je contribue avance."
+    answers: ["Le projet auquel je contribue avance."]
+    explain: "À и lequel дают auquel."
+  - q: "Le pont près de lequel il pêche est vieux."
+    answers: ["Le pont près duquel il pêche est vieux."]
+    explain: "В составном предлоге de и lequel дают duquel."
+  - q: "Les règles auxquels il tient changent."
+    answers: ["Les règles auxquelles il tient changent."]
+    explain: "В женском множественном после à пишем auxquelles."

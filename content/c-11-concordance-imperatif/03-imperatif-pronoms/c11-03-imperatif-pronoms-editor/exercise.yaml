@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Ne le me donne pas !"
+    answers: ["Ne me le donne pas !"]
+    explain: "В отрицательном императиве действует обычный порядок перед глаголом."
+  - q: "Charge-toi-en !"
+    answers: ["Charge-t'en !"]
+    explain: "Перед en ударная форма toi переходит в t'."
+  - q: "Garde-en un !"
+    answers: ["Gardes-en un !"]
+    explain: "Перед en восстанавливаем s."
+  - q: "Montre-lui-le !"
+    answers: ["Montre-le-lui !"]
+    explain: "Прямой объект идёт перед lui или leur."
+  - q: "Prêtes-le-nous !"
+    answers: ["Prête-le-nous !"]
+    explain: "Перед le или la у глагола на -er в команде на ты нет s."

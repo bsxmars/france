@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Il ___ hésité. (a + souvent)"
+    answers: ["a souvent"]
+    explain: "Souvent неизменно и обычно следует за вспомогательным."
+  - q: "Il voyage moins ___ nous. (чем)"
+    answers: ["que"]
+    explain: "Сравнение двух действий связываем через que."
+  - q: "Elle ___ partie. (est + déjà)"
+    answers: ["est déjà"]
+    explain: "Déjà обычно разделяет вспомогательный и согласованное причастие с être."
+  - q: "Elle dort ___ (лучше)."
+    answers: ["mieux"]
+    explain: "Сравнение действия передаёт mieux."
+  - q: "Elles lisent ___ plus vite. (артикль)"
+    answers: ["le"]
+    explain: "У превосходной степени наречия артикль le неизменен."

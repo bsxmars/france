@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Les garçons parlent ___ (fort)."
+    answers: ["fort"]
+    explain: "Наречное fort не согласуется."
+  - q: "___ raisons ? (quel)"
+    answers: ["Quelles"]
+    explain: "Во множественном числе различаем quels и quelles."
+  - q: "Ces lampes coûtent ___ (cher)."
+    answers: ["cher"]
+    explain: "После coûter слово cher характеризует действие."
+  - q: "Ces fruits sentent ___ (bon)."
+    answers: ["bon"]
+    explain: "В sentir bon слово bon неизменно."
+  - q: "___ surprise ! (quel)"
+    answers: ["Quelle"]
+    explain: "Перед женским единственным нужно quelle."

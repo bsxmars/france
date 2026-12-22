@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Un ___ avis."
+    options: ["autres","autre"]
+    answer: 1
+    explain: "В единственном числе autre не получает s."
+  - q: "D'___ options existent."
+    options: ["autres","autre"]
+    answer: 0
+    explain: "Во множественном числе пишем autres."
+  - q: "___ mesures coûtent cher."
+    options: ["Certaines","Certains"]
+    answer: 0
+    explain: "Certain получает -es в женском множественном."
+  - q: "___ pistes émergent."
+    options: ["Divers","Diverses"]
+    answer: 1
+    explain: "Divers согласуется с существительным."
+  - q: "De ___ propos choquent."
+    options: ["telles","tels"]
+    answer: 1
+    explain: "Tel принимает род и число определяемого слова."

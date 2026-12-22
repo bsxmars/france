@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "___ vélos sont prêts. (наши)"
+    answers: ["Nos"]
+    explain: "Nos относится к нескольким предметам."
+  - q: "___ avion part. (этот)"
+    answers: ["Cet"]
+    explain: "В мужском роде перед гласной и немым h нужно cet."
+  - q: "___ fils arrive. (наш)"
+    answers: ["Notre"]
+    explain: "Notre определяет один предмет."
+  - q: "___ maison est loin. (их)"
+    answers: ["Leur"]
+    explain: "У нескольких владельцев один предмет — leur."
+  - q: "___ clés sont ici. (их)"
+    answers: ["Leurs"]
+    explain: "Перед множественным числом пишем leurs."

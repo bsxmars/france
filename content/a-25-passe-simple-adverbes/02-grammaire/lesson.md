@@ -3,6 +3,7 @@ title: "Степени сравнения наречий"
 book: [2502]
 also: {book-grammar: [503, 305]}
 sources:
+  - {title: "Lingolia · Degrés de comparaison des adverbes", url: "https://francais.lingolia.com/fr/grammaire/les-adverbes/degres-de-comparaison-des-adverbes/exercices"}
   - {title: "Tex's French Grammar — Comparative and superlative of adverbs", url: "https://www.laits.utexas.edu/tex/gr/adv4.html"}
   - {title: "Tex's French Grammar — bon/meilleur vs. bien/mieux", url: "https://www.laits.utexas.edu/tex/gr/adj8.html"}
   - {title: "Le Point du FLE — Comparatifs et superlatifs", url: "https://www.lepointdufle.net/p/comparaison.htm"}
@@ -79,4 +80,13 @@ explain: "В превосходной степени наречия артикл
 ```
 
 ```exercise a25-comparaison-order
+```
+
+```exercise a25-02-grammaire-contrast
+```
+
+```exercise a25-02-grammaire-recall
+```
+
+```exercise a25-02-grammaire-editor
 ```

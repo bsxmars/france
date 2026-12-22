@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Je doute que tu ___ le temps. (avoir, subjonctif)"
+    answers: ["aies"]
+    explain: "У avoir формы aies и ait."
+  - q: "Il faut que vous ___ là. (être)"
+    answers: ["soyez"]
+    explain: "У être во множественном числе запоминаем soyons и soyez."
+  - q: "Je veux qu'elle ___ lire. (pouvoir)"
+    answers: ["puisse"]
+    explain: "Основа pouvoir в subjonctif — puiss-."
+  - q: "Je veux que tu ___ (venir)."
+    answers: ["viennes"]
+    explain: "Воля требует subjonctif с основой vienn-."
+  - q: "Il faut qu'il ___ vite. (faire)"
+    answers: ["fasse"]
+    explain: "После il faut que ставим subjonctif от основы fass-."

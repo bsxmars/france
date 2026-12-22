@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Tu ___ demain."
+    options: ["partira","partiras"]
+    answer: 1
+    explain: "У tu в futur simple окончание -as."
+  - q: "Je ___ là."
+    options: ["serai","seras"]
+    answer: 0
+    explain: "Будущая основа être — ser-."
+  - q: "Nous ___ bientôt fini. (будущее)"
+    options: ["aurons","avons eu"]
+    answer: 0
+    explain: "Будущая основа avoir — aur-."
+  - q: "Ils ___ loin."
+    options: ["iront","alleront"]
+    answer: 0
+    explain: "Будущее aller строится от ir-."
+  - q: "Si tu ___, je resterai."
+    options: ["viens","viendras"]
+    answer: 0
+    explain: "В условии с будущим результатом после si ставим présent."

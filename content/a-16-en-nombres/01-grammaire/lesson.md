@@ -3,6 +3,8 @@ title: "En, числа до 69, être и mettre"
 book: [1601, 1602, 1603, 1604]
 also: {book-grammar: [407, 1104]}
 sources:
+  - {title: "Lingolia · Pronoms adverbiaux", url: "https://francais.lingolia.com/fr/grammaire/les-pronoms/pronoms-adverbiaux/exercices"}
+  - {title: "Lingolia · Avoir/Être", url: "https://francais.lingolia.com/fr/grammaire/les-verbes/avoir-etre/exercices"}
   - {title: "Tex's French Grammar — Pronoun en", url: "https://www.laits.utexas.edu/tex/gr/pro7.html"}
   - {title: "Tex's French Grammar — être", url: "https://www.laits.utexas.edu/tex/gr/virr1.html"}
   - {title: "Tex's French Grammar — -re verbs (irregular) like mettre", url: "https://www.laits.utexas.edu/tex/gr/vre3.html"}
@@ -144,4 +146,13 @@ explain: "Повелительное от *être* на «вы» — ***soyez***.
 ```
 
 ```exercise a16-error
+```
+
+```exercise a16-01-grammaire-contrast
+```
+
+```exercise a16-01-grammaire-recall
+```
+
+```exercise a16-01-grammaire-editor
 ```

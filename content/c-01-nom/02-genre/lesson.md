@@ -2,6 +2,7 @@
 title: "Род неодушевлённых существительных: ловушки и омонимы"
 book: [101, 102]
 sources:
+  - {title: "Lingolia · Genre", url: "https://francais.lingolia.com/fr/grammaire/noms/genre/exercices"}
   - {title: "Tex's French Grammar — Gender: masculine, feminine", url: "https://www.laits.utexas.edu/tex/gr/no3.html"}
   - {title: "Le Point du FLE — Les noms", url: "https://www.lepointdufle.net/p/noms.htm"}
 ---
@@ -97,4 +98,13 @@ explain: "Прилагательное **перед** *gens* ставится в
 ```
 
 ```exercise c01-genre-error
+```
+
+```exercise c01-02-genre-contrast
+```
+
+```exercise c01-02-genre-recall
+```
+
+```exercise c01-02-genre-editor
 ```

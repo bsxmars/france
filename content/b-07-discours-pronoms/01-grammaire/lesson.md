@@ -3,6 +3,8 @@ title: "Косвенная речь в настоящем: que, si, ce que, de +
 book: [701, 705, 710]
 also: {book-grammar: [801, 901]}
 sources:
+  - {title: "Lingolia · Discours indirect", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/le-discours-indirect/exercices"}
+  - {title: "Lingolia · Interrogation indirecte", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/interrogation-indirecte/exercices"}
   - {title: "Tex's French Grammar — Reported speech in the present", url: "https://www.laits.utexas.edu/tex/gr/tad1.html"}
   - {title: "Le Point du FLE — Discours rapporté, discours indirect", url: "https://www.lepointdufle.net/p/discoursrapporte.htm"}
 ---
@@ -118,4 +120,13 @@ explain: "Общий вопрос → **si**; сокращается тольк�
 ```
 
 ```exercise b07-interrogation-choice
+```
+
+```exercise b07-01-grammaire-contrast
+```
+
+```exercise b07-01-grammaire-recall
+```
+
+```exercise b07-01-grammaire-editor
 ```

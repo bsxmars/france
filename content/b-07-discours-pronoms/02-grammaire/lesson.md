@@ -3,6 +3,7 @@ title: "Косвенная речь в прошлом: согласование 
 book: [701, 705, 710]
 also: {book-grammar: [801, 720, 706, 901]}
 sources:
+  - {title: "Lingolia · Discours indirect", url: "https://francais.lingolia.com/fr/grammaire/la-phrase/le-discours-indirect/exercices"}
   - {title: "Tex's French Grammar — Reported speech in the past", url: "https://www.laits.utexas.edu/tex/gr/tad2.html"}
   - {title: "Le Point du FLE — Discours rapporté, discours indirect", url: "https://www.lepointdufle.net/p/discoursrapporte.htm"}
 ---
@@ -100,4 +101,13 @@ explain: "Futur simple → conditionnel présent: **j'irais**. После воп
 ```
 
 ```exercise b07-indirect-error
+```
+
+```exercise b07-02-grammaire-contrast
+```
+
+```exercise b07-02-grammaire-recall
+```
+
+```exercise b07-02-grammaire-editor
 ```

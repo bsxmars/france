@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Un ___ (старинный предмет мебели, meuble)."
+    answers: ["meuble ancien"]
+    explain: "После существительного ancien указывает на возраст предмета."
+  - q: "Ses ___ (собственные идеи, propre)."
+    answers: ["propres idées"]
+    explain: "Propre перед существительным подчёркивает принадлежность."
+  - q: "Un ___ (великий писатель, grand)."
+    answers: ["grand écrivain"]
+    explain: "Перед названием человека grand может указывать на заслуги."
+  - q: "Une ___ (бывшая коллега, ancien)."
+    answers: ["ancienne collègue"]
+    explain: "Перед существительным ancien значит «бывший» и согласуется с ним."
+  - q: "Une ___ (одинокий человек, personne + seul)."
+    answers: ["personne seule"]
+    explain: "После существительного seul означает одиночество."

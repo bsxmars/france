@@ -1,0 +1,20 @@
+title: "Вспомни без вариантов"
+type: gap
+optional: true
+intro: "Впиши пропущенное слово или выражение. Учитывай подсказки в скобках и французские акценты."
+items:
+  - q: "Deux ___ (timbre-poste)."
+    answers: ["timbres-poste"]
+    explain: "Poste здесь уточняет назначение и остаётся неизменным."
+  - q: "Trois ___ (week-end)."
+    answers: ["week-ends","weekends"]
+    explain: "В заимствовании week-end множественное число отмечаем в конце."
+  - q: "Des ___ (gratte-ciel)."
+    answers: ["gratte-ciel","gratte-ciels"]
+    explain: "Глагольная часть неизменна. Новая орфография допускает s у ciel во множественном числе."
+  - q: "Des ___ (coffre-fort)."
+    answers: ["coffres-forts"]
+    explain: "В этих сложных словах обе части получают показатель множественного числа."
+  - q: "Deux ___ (chef-d'œuvre)."
+    answers: ["chefs-d'œuvre"]
+    explain: "В сочетании с предлогом меняется главное слово."

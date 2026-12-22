@@ -1,0 +1,20 @@
+title: "Найди и исправь ошибку"
+type: error
+optional: true
+intro: "В каждой фразе одна ошибка. Исправь её, сохранив смысл, время, род и число. Оставь в поле всю фразу."
+items:
+  - q: "Elle es journaliste."
+    answers: ["Elle est journaliste."]
+    explain: "Профессию после être без уточнения называем без артикля."
+  - q: "Zoé voit sa fils."
+    answers: ["Zoé voit son fils."]
+    explain: "Притяжательное слово согласуется с предметом или лицом после него. Frère, père и fils мужского рода."
+  - q: "Je habite ici."
+    answers: ["J'habite ici."]
+    explain: "Перед гласной или немым h форма je сокращается до j'."
+  - q: "Marc aime son ville."
+    answers: ["Marc aime sa ville."]
+    explain: "Женский род перед согласной требует sa независимо от пола владельца."
+  - q: "Ma adresse est ici."
+    answers: ["Mon adresse est ici."]
+    explain: "Перед гласной даже в женском роде выбираем mon."

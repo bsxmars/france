@@ -1,0 +1,25 @@
+title: "Сравни варианты"
+type: choice
+optional: true
+intro: "Выбери вариант по смыслу и грамматике. Попробуй объяснить свой выбор до проверки."
+items:
+  - q: "Elle chante ___ que moi."
+    options: ["meilleure","mieux"]
+    answer: 1
+    explain: "Сравнительная степень bien — mieux."
+  - q: "Il court plus vite ___ toi."
+    options: ["de","que"]
+    answer: 1
+    explain: "Сопоставление вводит que."
+  - q: "Aussi vite ___ Paul."
+    options: ["que","comme"]
+    answer: 0
+    explain: "Равенство передаёт aussi … que."
+  - q: "Elle court ___ plus vite."
+    options: ["la","le"]
+    answer: 1
+    explain: "Перед наречием в превосходной степени le неизменно."
+  - q: "Il travaille ___ que moi."
+    options: ["autant","aussi"]
+    answer: 0
+    explain: "При сравнении количества действия используем autant."
